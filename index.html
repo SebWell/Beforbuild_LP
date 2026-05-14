@@ -706,6 +706,203 @@
       color: var(--brand);
     }
 
+    /* -- PRICING (3 tiers + offre découverte) -- */
+    .pricing-toggle {
+      display: inline-flex;
+      background: var(--muted-bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+      margin: 0 auto;
+    }
+
+    .pricing-toggle-btn {
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pricing-toggle-btn:hover { color: var(--fg); }
+
+    .pricing-toggle-btn.active {
+      background: var(--bg);
+      color: var(--fg);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .badge-discount {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brand);
+      background: var(--brand-light);
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: start;
+      max-width: 1100px;
+      margin: 40px auto 0;
+    }
+
+    .pricing-card {
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      /* Override .card { overflow: hidden } pour que le badge "Le plus
+         choisi" qui dépasse au-dessus (top: -12px) ne soit pas coupé. */
+      overflow: visible;
+    }
+
+    .pricing-card.highlight {
+      border-color: var(--brand);
+      border-width: 2px;
+    }
+
+    .badge-popular {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--brand);
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .pricing-tagline {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .pricing-price {
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--fg);
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .pricing-price .period {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .pricing-price-detail {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      min-height: 18px;
+    }
+
+    .pricing-cta { margin-top: 24px; }
+
+    .pricing-card .pack-includes { flex: 1; }
+
+    .pricing-disclaimer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 720px;
+      margin: 32px auto 0;
+      line-height: 1.6;
+    }
+
+    .pricing-custom {
+      max-width: 720px;
+      margin: 32px auto 0;
+      padding: 24px 28px;
+      background: var(--muted-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .pricing-custom-text {
+      font-size: 14px;
+      color: var(--fg);
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .pricing-custom-text strong { font-weight: 600; }
+
+    /* Offre découverte — bandeau hero au-dessus des 3 tiers */
+    .pricing-discovery {
+      max-width: 720px;
+      margin: 40px auto 0;
+      padding: 24px 28px;
+      background: linear-gradient(135deg, var(--brand-light) 0%, hsl(0 0% 100%) 100%);
+      border: 2px solid var(--brand);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 16px rgba(23, 132, 89, 0.08);
+    }
+
+    .pricing-discovery-content {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .pricing-discovery-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .pricing-discovery-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--fg);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .pricing-discovery-title strong { color: var(--brand); }
+
+    .pricing-discovery-desc {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
     /* -- FAQ -- */
     .faq-container {
       max-width: 800px;
@@ -858,6 +1055,11 @@
         max-width: 500px;
       }
 
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+      }
+
       .painpoints-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1004,10 +1206,47 @@
         "image": "https://beforbuild.com/photos/og-image.png",
         "author": { "@id": "#sebastien-mignot" },
         "offers": {
-          "@type": "Offer",
-          "name": "BeForBuild Pro",
-          "description": "Tarification sur devis, adaptée à votre portefeuille de projets. Tous les modules et l'IA inclus. Démonstration sur rendez-vous.",
-          "url": "https://beforbuild.com/#contact"
+          "@type": "AggregateOffer",
+          "priceCurrency": "EUR",
+          "lowPrice": "1",
+          "highPrice": "199",
+          "offerCount": "4",
+          "description": "Offre découverte 1 € pour 7 jours + 3 forfaits Solo / Team / Pro par projet, prix TTC mensuels, sans engagement. Remise -15 % en annuel et jusqu'à -50 % multi-projets.",
+          "url": "https://beforbuild.com/#pricing",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "BeForBuild Découverte",
+              "price": "1",
+              "priceCurrency": "EUR",
+              "description": "Essai 7 jours à 1 €. Accès complet aux 6 modules et à l'agent IA, sans engagement.",
+              "url": "https://app.beforbuild.com/register?trial=discovery"
+            },
+            {
+              "@type": "Offer",
+              "name": "BeForBuild Solo",
+              "price": "29",
+              "priceCurrency": "EUR",
+              "description": "Indépendants et études foncières. 500 requêtes IA / mois, 50 signatures par projet, 2 invités en lecture seule.",
+              "url": "https://app.beforbuild.com/register?tier=solo"
+            },
+            {
+              "@type": "Offer",
+              "name": "BeForBuild Team",
+              "price": "69",
+              "priceCurrency": "EUR",
+              "description": "PME promotion, équipes 2-10. 4 000 requêtes IA / mois, 100 signatures par projet, invités illimités.",
+              "url": "https://app.beforbuild.com/register?tier=team"
+            },
+            {
+              "@type": "Offer",
+              "name": "BeForBuild Pro",
+              "price": "199",
+              "priceCurrency": "EUR",
+              "description": "Promoteurs multi-opérations. 15 000 requêtes IA / mois, agent illimité, 200 signatures par projet, support prioritaire.",
+              "url": "https://app.beforbuild.com/register?tier=pro"
+            }
+          ]
         },
         "featureList": [
           "Foncier : prospection, pipeline, DVF, lettres d'intention, compromis",
@@ -1579,32 +1818,142 @@
       <div class="container">
         <div class="section-header" style="text-align: center;">
           <h2>Tarification logiciel promoteur immobilier</h2>
+          <p style="max-width: 640px; margin: 12px auto 0; color: var(--muted);">
+            Un abonnement <strong>par projet en étude</strong>. Sans engagement, annulez à tout moment.
+            Au-delà de 5 projets actifs, remise automatique jusqu'à -50 %.
+          </p>
         </div>
 
-        <div class="packs-grid" style="max-width: 500px;">
-
-          <div class="card pack-card highlight">
-            <span class="pack-name">BeForBuild Pro</span>
-            <div class="pack-price">Sur devis</div>
-            <div class="pack-price-detail">Tarification adaptée à votre portefeuille de projets</div>
-            <div class="pack-desc">Tous les modules, toute l'IA, sans limite. Un seul abonnement pour piloter l'ensemble de vos opérations.</div>
-            <div class="pack-includes">
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>6 modules inclus (Foncier, Bilan, Contrats, Planning, Documents, Commercial)</span></div>
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>IA intégrée (recherche intelligente, lecture automatique, assistant)</span></div>
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Stockage documents illimité</span></div>
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Utilisateurs illimités par projet</span></div>
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>API complète et connexions MCP pour agents IA</span></div>
-              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Support prioritaire</span></div>
+        <!-- Offre découverte 1 € / 7 jours -->
+        <div class="pricing-discovery">
+          <div class="pricing-discovery-content">
+            <div class="pricing-discovery-eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Offre découverte
             </div>
-            <div style="margin-top: 20px;">
-              <a href="https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com" class="btn-primary" style="width: 100%; justify-content: center;">
-                Demander une démo
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <div class="pricing-discovery-title">
+              <strong>7 jours pour 1 €</strong> — testez toute la plateforme
+            </div>
+            <p class="pricing-discovery-desc">
+              Accès complet aux 6 modules et à l'agent IA. Sans engagement, annulez en un clic avant la fin de la période.
+            </p>
+          </div>
+          <a href="https://app.beforbuild.com/register?trial=discovery" class="btn-primary">
+            Commencer pour 1 €
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Toggle mensuel / annuel (pour les 3 tiers ci-dessous) -->
+        <div style="text-align: center;">
+          <p style="font-size: 13px; color: var(--muted); margin: 32px 0 12px;">Ou choisissez directement votre forfait :</p>
+          <div class="pricing-toggle" role="tablist" aria-label="Choix de la période de facturation">
+            <button type="button" class="pricing-toggle-btn active" data-period="monthly" role="tab" aria-selected="true">Mensuel</button>
+            <button type="button" class="pricing-toggle-btn" data-period="annual" role="tab" aria-selected="false">
+              Annuel <span class="badge-discount">-15 %</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Tier Solo -->
+          <div class="card pricing-card">
+            <span class="pack-name">Solo</span>
+            <p class="pricing-tagline">Indépendants &amp; études foncières</p>
+            <div class="pricing-price">
+              <span data-price="solo-monthly">29 €</span>
+              <span data-price="solo-annual" hidden>24,65 €</span>
+              <span class="period">/mois TTC</span>
+            </div>
+            <p class="pricing-price-detail">
+              <span data-period-visible="monthly">par projet, sans engagement</span>
+              <span data-period-visible="annual" hidden>par projet, facturé annuellement (295,80 € TTC)</span>
+            </p>
+            <div class="pack-includes">
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Les 6 modules + signature électronique</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>500 requêtes IA &amp; 300 messages agent / mois</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>50 signatures incluses par projet</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>2 invités en lecture seule</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>7 jours d'essai gratuit</span></div>
+            </div>
+            <div class="pricing-cta">
+              <a href="https://app.beforbuild.com/register?tier=solo&amp;period=monthly" class="btn-outline" data-cta-tier="solo" style="width: 100%; justify-content: center;">
+                Démarrer en Solo
               </a>
             </div>
-            <p style="text-align: center; font-size: 13px; color: var(--muted); margin-top: 12px;">Démonstration personnalisée sur rendez-vous</p>
           </div>
 
+          <!-- Tier Team (highlight) -->
+          <div class="card pricing-card highlight">
+            <span class="badge-popular">Le plus choisi</span>
+            <span class="pack-name">Team</span>
+            <p class="pricing-tagline">PME promotion · équipes 2-10</p>
+            <div class="pricing-price">
+              <span data-price="team-monthly">69 €</span>
+              <span data-price="team-annual" hidden>58,65 €</span>
+              <span class="period">/mois TTC</span>
+            </div>
+            <p class="pricing-price-detail">
+              <span data-period-visible="monthly">par projet, sans engagement</span>
+              <span data-period-visible="annual" hidden>par projet, facturé annuellement (703,80 € TTC)</span>
+            </p>
+            <div class="pack-includes">
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Tout Solo, plus :</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>4 000 requêtes IA &amp; 5 000 messages agent / mois</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>100 signatures incluses par projet</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Invités en lecture seule illimités</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Membres internes &amp; externes par projet</span></div>
+            </div>
+            <div class="pricing-cta">
+              <a href="https://app.beforbuild.com/register?tier=team&amp;period=monthly" class="btn-primary" data-cta-tier="team" style="width: 100%; justify-content: center;">
+                Démarrer en Team
+              </a>
+            </div>
+          </div>
+
+          <!-- Tier Pro -->
+          <div class="card pricing-card">
+            <span class="pack-name">Pro</span>
+            <p class="pricing-tagline">Promoteurs multi-opérations</p>
+            <div class="pricing-price">
+              <span data-price="pro-monthly">199 €</span>
+              <span data-price="pro-annual" hidden>169,15 €</span>
+              <span class="period">/mois TTC</span>
+            </div>
+            <p class="pricing-price-detail">
+              <span data-period-visible="monthly">par projet, sans engagement</span>
+              <span data-period-visible="annual" hidden>par projet, facturé annuellement (2 029,80 € TTC)</span>
+            </p>
+            <div class="pack-includes">
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Tout Team, plus :</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>15 000 requêtes IA &amp; messages agent illimités / mois</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>200 signatures incluses par projet</span></div>
+              <div class="pack-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Support prioritaire</span></div>
+            </div>
+            <div class="pricing-cta">
+              <a href="https://app.beforbuild.com/register?tier=pro&amp;period=monthly" class="btn-outline" data-cta-tier="pro" style="width: 100%; justify-content: center;">
+                Démarrer en Pro
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="pricing-disclaimer">
+          Prix TTC par projet (TVA française 20 % incluse). Paiement sécurisé Stripe.
+          Au-delà des quotas, des packs ponctuels sont disponibles à la demande (signatures, requêtes IA).
+        </p>
+
+        <div class="pricing-custom">
+          <p class="pricing-custom-text">
+            <strong>Plus de 10 projets actifs ou besoin d'un accompagnement dédié ?</strong>
+            Bénéficiez automatiquement de remises jusqu'à -50 %, et discutons d'un onboarding sur mesure.
+          </p>
+          <a href="https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com" class="btn-outline">
+            Parler à l'équipe
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -1771,6 +2120,40 @@
         navbar.style.borderBottomColor = '';
       }
     });
+
+    // Pricing toggle (mensuel / annuel) — swap les prix affichés + les CTAs
+    (function() {
+      var toggleBtns = document.querySelectorAll('.pricing-toggle-btn');
+      if (!toggleBtns.length) return;
+
+      function setPeriod(period) {
+        toggleBtns.forEach(function(b) {
+          var isActive = b.dataset.period === period;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-price]').forEach(function(el) {
+          var matches = el.dataset.price.endsWith('-' + period);
+          if (matches) el.removeAttribute('hidden');
+          else el.setAttribute('hidden', '');
+        });
+        document.querySelectorAll('[data-period-visible]').forEach(function(el) {
+          if (el.dataset.periodVisible === period) el.removeAttribute('hidden');
+          else el.setAttribute('hidden', '');
+        });
+        document.querySelectorAll('[data-cta-tier]').forEach(function(a) {
+          var tier = a.dataset.ctaTier;
+          a.setAttribute('href', 'https://app.beforbuild.com/register?tier=' + tier + '&period=' + period);
+        });
+      }
+
+      toggleBtns.forEach(function(b) {
+        b.addEventListener('click', function() { setPeriod(b.dataset.period); });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('period') === 'annual') setPeriod('annual');
+    })();
 
     // Deferred non-critical init (accordion, fade-in)
     var deferInit = function() {

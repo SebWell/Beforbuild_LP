@@ -55,9 +55,16 @@ Grille de prix dynamique, suivi des réservations et actes, documents commerciau
 
 ## Tarification
 
-- Sur devis, adapté à votre portefeuille de projets
-- 6 modules inclus, IA intégrée, stockage illimité, utilisateurs illimités, support prioritaire
-- Démonstration personnalisée sur rendez-vous
+Abonnement par projet en étude. Prix TTC (TVA française 20 % incluse), sans engagement, annulation à tout moment. Remise -15 % en facturation annuelle. Au-delà de 5 projets actifs, remise automatique jusqu'à -50 %.
+
+- **Découverte** — 1 € pour 7 jours. Accès complet aux 6 modules et à l'agent IA, sans engagement, annulable en un clic avant la fin de la période. Idéal pour tester la plateforme en conditions réelles. Inscription : https://app.beforbuild.com/register?trial=discovery
+- **Solo** — 29 € TTC / mois par projet. Indépendants et études foncières. 500 requêtes IA / mois, 300 messages agent / mois, 50 signatures incluses par projet, 2 invités en lecture seule.
+- **Team** — 69 € TTC / mois par projet. PME promotion, équipes 2-10. 4 000 requêtes IA / mois, 5 000 messages agent / mois, 100 signatures par projet, invités en lecture seule illimités, membres internes et externes par projet.
+- **Pro** — 199 € TTC / mois par projet. Promoteurs multi-opérations. 15 000 requêtes IA / mois, agent illimité, 200 signatures par projet, support prioritaire.
+
+Tous les tiers incluent les 6 modules (Foncier, Bilan, Contrats, Planning, Documents, Commercial), la signature électronique, l'agent IA transversal et l'hébergement sécurisé en France (Supabase EU + Cloudflare). Au-delà des quotas, des packs ponctuels (signatures, requêtes IA) sont disponibles à la demande.
+
+Inscription directe : https://app.beforbuild.com/register?tier=solo (ou team / pro). Plus de 10 projets actifs ou besoin d'un accompagnement dédié : démonstration sur rendez-vous via https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com
 
 ## Expertise
 
