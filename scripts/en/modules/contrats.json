@@ -9,12 +9,30 @@
     "desc": "Everything a property developer needs to structure contract management and secure every step of its projects."
   },
   "features": [
-    {"title": "Contract, phase and amendment tracking", "desc": "Centralise all your works contracts, design contracts and professional services in a single dashboard. Each contract is split into phases with progress tracking, committed amounts and a full amendment history. You keep a clear view of the contractual state of each project."},
-    {"title": "Service orders (OS) and invoicing orders (OF)", "desc": "Issue your service orders in a few clicks: phase start, suspension, resumption. Generate the associated invoicing orders with amounts, retention guarantees and any penalties. Every OS and OF is time-stamped, electronically signed and linked to the corresponding contract for full traceability."},
-    {"title": "Reusable templates and clauses", "desc": "Build a library of contract templates and standard clauses adapted to property development: penalty clauses, termination, decennial liability, subcontracting. Assemble your contracts in minutes by selecting the relevant clauses, without starting from scratch on every project."},
-    {"title": "Built-in electronic signature", "desc": "Have your contracts, amendments and service orders signed directly from the platform thanks to the built-in electronic signature. Each signatory receives a secure link, the signing status is tracked in real time, and the signed document is automatically archived in the project file."},
-    {"title": "Deadline alerts", "desc": "Never miss a critical date again: end of preparation period, phase deadline, amendment cut-off, warranty expiry. BeForBuild sends automatic alerts as each deadline approaches so you can anticipate and act before it is too late."},
-    {"title": "Stakeholders and delegations", "desc": "Manage all the stakeholders on your projects: design lead, contractors, engineering firms, technical inspectors, subcontractors. Assign roles, define signature delegations and give each stakeholder secure access to the documents that concern them."}
+    {
+      "title": "Contract, phase and amendment tracking",
+      "desc": "Centralise all your works contracts, design contracts and professional services in a single dashboard. Each contract is split into phases with progress tracking, committed amounts and a full amendment history. You keep a clear view of the contractual state of each project."
+    },
+    {
+      "title": "Service orders (OS) and invoicing orders (OF)",
+      "desc": "Issue your service orders in a few clicks: phase start, suspension, resumption. Validate the works progress statements and generate the associated invoicing orders (OF), with amounts, retention guarantees and any penalties. Each OS and OF is time-stamped, electronically signed and linked to the contract. The validated amounts feed your financial plan and prepare the invoices issued in your accounting software."
+    },
+    {
+      "title": "Reusable templates and clauses",
+      "desc": "Build a library of contract templates and standard clauses adapted to property development: penalty clauses, termination, decennial liability, subcontracting. Assemble your contracts in minutes by selecting the relevant clauses, without starting from scratch on every project."
+    },
+    {
+      "title": "Built-in electronic signature",
+      "desc": "Have your contracts, amendments and service orders signed directly from the platform thanks to the built-in electronic signature. Each signatory receives a secure link, the signing status is tracked in real time, and the signed document is automatically archived in the project file."
+    },
+    {
+      "title": "Deadline alerts",
+      "desc": "Never miss a critical date again: end of preparation period, phase deadline, amendment cut-off, warranty expiry. BeForBuild sends automatic alerts as each deadline approaches so you can anticipate and act before it is too late."
+    },
+    {
+      "title": "Stakeholders and delegations",
+      "desc": "Manage all the stakeholders on your projects: design lead, contractors, engineering firms, technical inspectors, subcontractors. Assign roles, define signature delegations and give each stakeholder secure access to the documents that concern them."
+    }
   ],
   "why": {
     "title": "Why digitalise your contract management?",
@@ -26,10 +44,22 @@
   },
   "faq_title": "Frequently asked questions — Contrats module",
   "faqs": [
-    ["How does the electronic signature work?", "BeForBuild integrates an electronic signature solution directly into the platform. When you create a contract, amendment or service order, you can send it for signature in one click. Each signatory receives a secure link by email, signs online, and the signed document is automatically archived in the project."],
-    ["Can I create my own contract templates?", "Yes. You can create as many templates as you need: works contracts, design contracts, CCAP, CCTP, etc. Each template is made up of reusable clauses you can assemble freely. You save considerable time on drafting by never starting from a blank page."],
-    ["Are contractual commitments linked to the financial plan?", "Yes. The Contrats module is connected to the Bilan module. Every signed contract, validated amendment or issued invoicing order automatically updates the committed expenses in the project profit plan. You always have an up-to-date financial view, without double entry."],
-    ["How do I manage external stakeholders and delegations?", "You can invite each stakeholder (architect, contractor, engineering firm, OPC...) to the platform with restricted access to the contracts and documents that concern them. Signature delegations let you define who can sign what, with configurable validation levels according to your organisation."]
+    [
+      "How does the electronic signature work?",
+      "BeForBuild integrates an electronic signature solution directly into the platform. When you create a contract, amendment or service order, you can send it for signature in one click. Each signatory receives a secure link by email, signs online, and the signed document is automatically archived in the project."
+    ],
+    [
+      "Can I create my own contract templates?",
+      "Yes. You can create as many templates as you need: works contracts, design contracts, CCAP, CCTP, etc. Each template is made up of reusable clauses you can assemble freely. You save considerable time on drafting by never starting from a blank page."
+    ],
+    [
+      "Are contractual commitments linked to the financial plan?",
+      "Yes. The Contrats module is connected to the Bilan module. Every signed contract, validated amendment or issued invoicing order automatically updates the committed expenses in the project profit plan. You always have an up-to-date financial view, without double entry."
+    ],
+    [
+      "How do I manage external stakeholders and delegations?",
+      "You can invite each stakeholder (architect, contractor, engineering firm, OPC...) to the platform with restricted access to the contracts and documents that concern them. Signature delegations let you define who can sign what, with configurable validation levels according to your organisation."
+    ]
   ],
   "cta": {
     "title": "Zero missed deadline",
@@ -38,6 +68,11 @@
   "card": {
     "subtitle": "Contract management",
     "benefit": "Zero missed deadline. Complete traceability.",
-    "features": ["Contract, phase and amendment tracking", "Service orders (OS) and invoicing orders (OF)", "Reusable templates and clauses", "Electronic signatures"]
+    "features": [
+      "Contract, phase and amendment tracking",
+      "Service orders (OS) and invoicing orders (OF)",
+      "Reusable templates and clauses",
+      "Electronic signatures"
+    ]
   }
 }

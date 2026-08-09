@@ -37,7 +37,7 @@
     },
     {
       "title": "Renovation tracking and works budget",
-      "desc": "Plan the renovation, track progress, commit and invoice each works package to keep control of your margin."
+      "desc": "Plan the renovation, track progress, commit each works package and validate the progress statements to keep control of your margin."
     },
     {
       "title": "Resale CRM",
@@ -60,7 +60,7 @@
     ],
     [
       "Is renovation tracking suitable?",
-      "Yes. The Planning module tracks your packages and deadlines (plumbing, electrics, painting...), the Contrats module manages contractor quotes and invoices, and the Documents module centralises all supporting documents. BeForBuild is built for renovation as much as for new build."
+      "Yes. The Planning module tracks your packages and deadlines (plumbing, electrics, painting...), the Contrats module manages quotes and validates contractor progress statements, and the Documents module centralises all supporting documents. BeForBuild is built for renovation as much as for new build."
     ],
     [
       "Does it replace my Excel?",

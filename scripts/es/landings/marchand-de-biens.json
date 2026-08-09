@@ -37,7 +37,7 @@
     },
     {
       "title": "Seguimiento de reforma y presupuesto de obra",
-      "desc": "Planifique la reforma, siga el avance, comprometa y facture cada lote de obra para mantener el control de su margen."
+      "desc": "Planifique la reforma, siga el avance, comprometa cada lote y valide las certificaciones de obras para mantener el control de su margen."
     },
     {
       "title": "CRM de reventa",
@@ -60,7 +60,7 @@
     ],
     [
       "¿El seguimiento de obra es adecuado para la reforma?",
-      "Sí. El módulo Planning sigue sus lotes y plazos (fontanería, electricidad, pintura...), el módulo Contrats gestiona los presupuestos y facturas de las empresas, y el módulo Documents centraliza todos los justificantes. BeForBuild está pensado tanto para la reforma como para la construcción."
+      "Sí. El módulo Planning sigue sus lotes y plazos (fontanería, electricidad, pintura...), el módulo Contrats gestiona los presupuestos y valida las certificaciones de obras de las empresas, y el módulo Documents centraliza todos los justificantes. BeForBuild está pensado tanto para la reforma como para la construcción."
     ],
     [
       "¿Sustituye a mi Excel?",

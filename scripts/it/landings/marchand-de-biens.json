@@ -37,7 +37,7 @@
     },
     {
       "title": "Monitoraggio ristrutturazione e budget lavori",
-      "desc": "Pianificate la ristrutturazione, monitorate l'avanzamento, impegnate e fatturate ogni lotto lavori per mantenere il controllo del margine."
+      "desc": "Pianificate la ristrutturazione, monitorate l'avanzamento, impegnate ogni lotto e validate gli stati avanzamento lavori per mantenere il controllo del margine."
     },
     {
       "title": "CRM di rivendita",
@@ -60,7 +60,7 @@
     ],
     [
       "Il monitoraggio lavori è adatto alla ristrutturazione?",
-      "Sì. Il modulo Planning segue i vostri lotti e le scadenze (idraulica, elettricità, pittura...), il modulo Contrats gestisce preventivi e fatture delle imprese, e il modulo Documents centralizza tutti i giustificativi. BeForBuild è pensato sia per la ristrutturazione sia per la costruzione."
+      "Sì. Il modulo Planning segue i vostri lotti e le scadenze (idraulica, elettricità, pittura...), il modulo Contrats gestisce i preventivi e valida gli stati avanzamento lavori delle imprese, e il modulo Documents centralizza tutti i giustificativi. BeForBuild è pensato sia per la ristrutturazione sia per la costruzione."
     ],
     [
       "Sostituisce il mio Excel?",

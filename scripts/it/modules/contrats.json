@@ -14,8 +14,8 @@
       "desc": "Centralizzate tutti i vostri contratti d'appalto, di direzione lavori e prestazioni intellettuali in un'unica dashboard. Ogni contratto è suddiviso in fasi con monitoraggio dell'avanzamento, importi impegnati e storico completo delle varianti. Mantenete una visione chiara dello stato contrattuale di ogni operazione."
     },
     {
-      "title": "Ordini di servizio (OS) e fatturazione (OF)",
-      "desc": "Emettete i vostri ordini di servizio in pochi clic: avvio di fase, sospensione, ripresa. Generate gli ordini di fatturazione associati con importi, ritenute di garanzia ed eventuali penali. Ogni OS e OF è datato, firmato elettronicamente e collegato al contratto corrispondente per una tracciabilità totale."
+      "title": "Ordini di servizio (OS) e ordini di fatturazione (OF)",
+      "desc": "Emettete i vostri ordini di servizio in pochi clic: avvio di fase, sospensione, ripresa. Validare gli stati avanzamento lavori e generate gli ordini di fatturazione (OF) associati, con importi, ritenute di garanzia e penali. Ogni OS e OF è datato, firmato elettronicamente e collegato al contratto. Gli importi validati alimentano il bilancio e preparano le fatture emesse nel vostro software contabile."
     },
     {
       "title": "Modelli e clausole riutilizzabili",

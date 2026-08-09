@@ -37,7 +37,7 @@
     },
     {
       "title": "Sanierungsverfolgung und Sanierungsbudget",
-      "desc": "Planen Sie die Sanierung, verfolgen Sie den Fortschritt, beauftragen und fakturieren Sie jedes Gewerk, um Ihre Marge im Griff zu behalten."
+      "desc": "Planen Sie die Sanierung, verfolgen Sie den Fortschritt, beauftragen Sie jedes Gewerk und validieren Sie die Baufortschrittsmeldungen, um Ihre Marge im Griff zu behalten."
     },
     {
       "title": "Wiederverkaufs-CRM",
@@ -60,7 +60,7 @@
     ],
     [
       "Eignet sich die Baustellenverfolgung für Sanierungen?",
-      "Ja. Das Planning-Modul verfolgt Ihre Gewerke und Fristen (Sanitär, Elektrik, Maler...), das Contrats-Modul verwaltet Angebote und Rechnungen der Unternehmen, und das Documents-Modul bündelt alle Nachweise. BeForBuild ist sowohl für Sanierung als auch für Neubau konzipiert."
+      "Ja. Das Planning-Modul verfolgt Ihre Gewerke und Fristen (Sanitär, Elektrik, Maler...), das Contrats-Modul verwaltet Angebote und validiert die Baufortschrittsmeldungen der Unternehmen, und das Documents-Modul bündelt alle Nachweise. BeForBuild ist sowohl für Sanierung als auch für Neubau konzipiert."
     ],
     [
       "Ersetzt es mein Excel?",

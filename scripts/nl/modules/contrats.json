@@ -15,7 +15,7 @@
     },
     {
       "title": "Opdrachtorders (OS) en facturatieopdrachten (OF)",
-      "desc": "Stel uw opdrachtorders op in enkele klikken: fasestart, opschorting, hervatting. Genereer de bijbehorende facturatieopdrachten met bedragen, waarborginhoudingen en eventuele boetes. Elke OS en OF wordt getimestampd, elektronisch ondertekend en gekoppeld aan het betreffende contract voor volledige traceerbaarheid."
+      "desc": "Stel uw opdrachtorders op in enkele klikken: fasestart, opschorting, hervatting. Valideer de vorderingsstaten en genereer de bijbehorende facturatieopdrachten (OF) met bedragen, waarborginhoudingen en boetes. Elke OS en OF wordt getimestampd, elektronisch ondertekend en gekoppeld aan het contract. De gevalideerde bedragen voeden uw begroting en bereiden de facturen voor die in uw boekhoudsoftware worden uitgestuurd."
     },
     {
       "title": "Herbruikbare sjablonen en clausules",

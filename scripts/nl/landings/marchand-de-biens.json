@@ -37,7 +37,7 @@
     },
     {
       "title": "Renovatieopvolging en werkbudget",
-      "desc": "Plan de renovatie, volg de voortgang, leg elk werk vast en factureer het om uw marge onder controle te houden."
+      "desc": "Plan de renovatie, volg de voortgang, leg elk werk vast en valideer de vorderingsstaten om uw marge onder controle te houden."
     },
     {
       "title": "Doorverkoop-CRM",
@@ -60,7 +60,7 @@
     ],
     [
       "Is de bouwplaatsopvolging geschikt voor renovatie?",
-      "Ja. De Planning-module volgt uw werken en termijnen (sanitair, elektriciteit, schilderwerk...), de Contrats-module beheert de offertes en facturen van de bedrijven, en de Documents-module centraliseert alle bewijsstukken. BeForBuild is ontworpen voor zowel renovatie als nieuwbouw."
+      "Ja. De Planning-module volgt uw werken en termijnen (sanitair, elektriciteit, schilderwerk...), de Contrats-module beheert offertes en valideert de vorderingsstaten van de bedrijven, en de Documents-module centraliseert alle bewijsstukken. BeForBuild is ontworpen voor zowel renovatie als nieuwbouw."
     ],
     [
       "Vervangt het mijn Excel?",
