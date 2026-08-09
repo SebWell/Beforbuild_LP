@@ -393,6 +393,16 @@ HOME = {
             {"label": "Cloud", "value": "SaaS 100% web · Rien à installer · Accessible partout · Mises à jour automatiques"},
         ],
     },
+    "engagement": {
+        "title": "Le bon budget, au bon moment",
+        "desc": "BeForBuild cadre l'allocation du budget par phases : chaque étape n'est engagée qu'une fois les risques de la précédente levés. Plus de frais engagés avant d'avoir sécurisé les premières phases.",
+        "cards": [
+            {"icon": "monitor", "title": "Phases de conception", "desc": "Études, permis, acquisition : chaque jalon est planifié et suivi avant tout engagement financier. Vous savez où vous en êtes, à chaque étape."},
+            {"icon": "shield", "title": "Comités d'engagement", "desc": "La libération de chaque tranche de budget est validée par un comité : les risques des phases précédentes doivent être levés avant d'aller plus loin."},
+            {"icon": "calendar-list", "title": "Engagement des travaux", "desc": "Les lots sont engagés via les contrats, contrôlés par les situations et le planning, en temps réel. Aucun dépassement ne passe inaperçu."},
+            {"icon": "alert", "title": "Zéro frais non maîtrisé", "desc": "Aucun supplément n'est engagé tant que les risques des premières phases n'ont pas été éliminés. Le budget de départ est protégé."},
+        ],
+    },
     "modules_section": {
         "title": "5 modules métier pour la promotion immobilière",
         "desc": "Du bilan à la commercialisation : chaque étape de l'opération est couverte. Les modules fonctionnent ensemble sur une base de projets partagée.",

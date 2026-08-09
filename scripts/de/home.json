@@ -153,5 +153,15 @@
   "collaboration.cards.1.title": "Echtzeit-Zusammenarbeit",
   "collaboration.cards.1.desc": "Das gesamte Team arbeitet auf derselben Projektbasis, mit vollständiger Historie von Aktionen, Validierungen und Dokumenten.",
   "collaboration.cards.2.title": "Delegationen und Signaturen",
-  "collaboration.cards.2.desc": "Legen Sie fest, wer validieren, ändern oder signieren darf, mit auf Ihre Organisation und jedes Projekt abgestimmten Stufen."
+  "collaboration.cards.2.desc": "Legen Sie fest, wer validieren, ändern oder signieren darf, mit auf Ihre Organisation und jedes Projekt abgestimmten Stufen.",
+  "engagement.title": "Das richtige Budget, zum richtigen Zeitpunkt",
+  "engagement.desc": "BeForBuild steuert die Budgetfreigabe phasenweise: Jede Stufe wird erst freigegeben, wenn die Risiken der vorherigen beseitigt sind. Keine Kosten mehr, bevor die ersten Phasen abgesichert sind.",
+  "engagement.cards.0.title": "Planungsphasen",
+  "engagement.cards.0.desc": "Studien, Genehmigung, Erwerb: Jeder Meilenstein wird vor jeder finanziellen Verpflichtung geplant und verfolgt. Sie wissen immer, wo Sie stehen.",
+  "engagement.cards.1.title": "Freigabeausschüsse",
+  "engagement.cards.1.desc": "Jede Budgettranche wird erst nach Validierung durch einen Ausschuss freigegeben: Die Risiken der vorherigen Phasen müssen beseitigt sein, bevor es weitergeht.",
+  "engagement.cards.2.title": "Bauverpflichtungen",
+  "engagement.cards.2.desc": "Die Gewerke werden über Verträge verpflichtet, über Baufortschrittsmeldungen und den Zeitplan in Echtzeit kontrolliert. Keine Überschreitung bleibt unbemerkt.",
+  "engagement.cards.3.title": "Keine unkontrollierten Kosten",
+  "engagement.cards.3.desc": "Es werden keine Zusatzkosten verpflichtet, bis die Risiken der ersten Phasen beseitigt sind. Ihr Startbudget bleibt geschützt."
 }

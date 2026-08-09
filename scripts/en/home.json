@@ -153,5 +153,15 @@
   "collaboration.cards.1.title": "Real-time collaboration",
   "collaboration.cards.1.desc": "The whole team works on the same project base, with a full history of actions, validations and documents.",
   "collaboration.cards.2.title": "Delegations and signatures",
-  "collaboration.cards.2.desc": "Define who can validate, edit or sign, with levels adapted to your organisation and to each project."
+  "collaboration.cards.2.desc": "Define who can validate, edit or sign, with levels adapted to your organisation and to each project.",
+  "engagement.title": "The right budget, at the right time",
+  "engagement.desc": "BeForBuild controls budget release phase by phase: each stage is only committed once the risks of the previous one are cleared. No more costs committed before the early phases are secured.",
+  "engagement.cards.0.title": "Design phases",
+  "engagement.cards.0.desc": "Studies, planning permission, acquisition: every milestone is planned and tracked before any financial commitment. You always know where you stand.",
+  "engagement.cards.1.title": "Commitment committees",
+  "engagement.cards.1.desc": "Each budget tranche is released only after a committee validates that the risks of the previous phases have been cleared.",
+  "engagement.cards.2.title": "Works commitment",
+  "engagement.cards.2.desc": "Works packages are committed through contracts, controlled by progress statements and the schedule, in real time. No overrun goes unnoticed.",
+  "engagement.cards.3.title": "No unmanaged costs",
+  "engagement.cards.3.desc": "No extra costs are committed until the risks of the early phases have been eliminated. Your initial budget stays protected."
 }

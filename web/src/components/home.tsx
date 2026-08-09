@@ -18,6 +18,7 @@ export type HomeData = {
     args: { icon: string; title: string; desc: string }[];
     highlights: { label: string; value: string }[];
   };
+  engagement: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   modules_section: { title: string; desc: string; link?: { text: string; href: string } };
   ia: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   api: { title: string; desc: string; docs_note?: string; cards: { icon: string; title: string; desc: string }[] };
@@ -179,6 +180,31 @@ export function Home({
                   </div>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+      </FadeIn>
+
+      {/* MAITRISE DU RISQUE PAR PHASES */}
+      <FadeIn>
+        <section className="section">
+          <div className="container">
+            <div className="section-header">
+              <h2>{d.engagement.title}</h2>
+              <p>{d.engagement.desc}</p>
+            </div>
+            <div className="api-grid">
+              {d.engagement.cards.map((card, i) => (
+                <div className="process-card api-card" key={i}>
+                  <div className="api-icon">
+                    <Icon name={card.icon} size={22} />
+                  </div>
+                  <div>
+                    <div className="process-title">{card.title}</div>
+                    <div className="process-desc">{card.desc}</div>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>

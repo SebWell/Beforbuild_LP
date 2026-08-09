@@ -153,5 +153,15 @@
   "collaboration.cards.1.title": "Collaborazione in tempo reale",
   "collaboration.cards.1.desc": "Tutto il team lavora sulla stessa base di progetti, con uno storico completo di azioni, validazioni e documenti.",
   "collaboration.cards.2.title": "Deleghe e firme",
-  "collaboration.cards.2.desc": "Definite chi può validare, modificare o firmare, con livelli adattati alla vostra organizzazione e a ogni operazione."
+  "collaboration.cards.2.desc": "Definite chi può validare, modificare o firmare, con livelli adattati alla vostra organizzazione e a ogni operazione.",
+  "engagement.title": "Il budget giusto, al momento giusto",
+  "engagement.desc": "BeForBuild controlla il rilascio del budget per fasi: ogni tappa viene impegnata solo una volta superati i rischi della precedente. Niente più costi impegnati prima di aver messo in sicurezza le prime fasi.",
+  "engagement.cards.0.title": "Fasi di progettazione",
+  "engagement.cards.0.desc": "Studi, permessi, acquisizione: ogni traguardo viene pianificato e monitorato prima di qualsiasi impegno finanziario. Sapete sempre a che punto siete.",
+  "engagement.cards.1.title": "Comitati di impegno",
+  "engagement.cards.1.desc": "Ogni tranche di budget viene rilasciata solo dopo la validazione di un comitato: i rischi delle fasi precedenti devono essere superati prima di proseguire.",
+  "engagement.cards.2.title": "Impegno dei lavori",
+  "engagement.cards.2.desc": "I lotti vengono impegnati tramite contratti, controllati dagli stati avanzamento e dalla pianificazione, in tempo reale. Nessuno sforamento passa inosservato.",
+  "engagement.cards.3.title": "Zero costi non controllati",
+  "engagement.cards.3.desc": "Nessun costo aggiuntivo viene impegnato finché non sono eliminati i rischi delle prime fasi. Il budget iniziale resta protetto."
 }

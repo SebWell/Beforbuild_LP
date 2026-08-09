@@ -153,5 +153,15 @@
   "collaboration.cards.1.title": "Realtime samenwerking",
   "collaboration.cards.1.desc": "Het hele team werkt op dezelfde projectbasis, met een volledige historiek van acties, validaties en documenten.",
   "collaboration.cards.2.title": "Delegaties en handtekeningen",
-  "collaboration.cards.2.desc": "Bepaal wie kan valideren, wijzigen of ondertekenen, met niveaus afgestemd op uw organisatie en elk project."
+  "collaboration.cards.2.desc": "Bepaal wie kan valideren, wijzigen of ondertekenen, met niveaus afgestemd op uw organisatie en elk project.",
+  "engagement.title": "Het juiste budget, op het juiste moment",
+  "engagement.desc": "BeForBuild stuurt de budgetvrijgave per fase: elke fase wordt pas vastgelegd wanneer de risico's van de vorige zijn weggenomen. Geen kosten meer vastgelegd vóór de eerste fasen zijn beveiligd.",
+  "engagement.cards.0.title": "Ontwerpfasen",
+  "engagement.cards.0.desc": "Studies, vergunning, verwerving: elke mijlpaal wordt gepland en gevolgd vóór elke financiële verplichting. U weet altijd waar u staat.",
+  "engagement.cards.1.title": "Engagementcomités",
+  "engagement.cards.1.desc": "Elke budgettranche wordt pas vrijgegeven na validatie door een comité: de risico's van de vorige fasen moeten zijn weggenomen vóór u verdergaat.",
+  "engagement.cards.2.title": "Vastlegging van de werken",
+  "engagement.cards.2.desc": "De loten worden via contracten vastgelegd, gecontroleerd door vorderingsstaten en de planning, in realtime. Geen overschrijding gaat onopgemerkt voorbij.",
+  "engagement.cards.3.title": "Geen ongecontroleerde kosten",
+  "engagement.cards.3.desc": "Er worden geen extra kosten vastgelegd totdat de risico's van de eerste fasen zijn geëlimineerd. Uw startbudget blijft beschermd."
 }

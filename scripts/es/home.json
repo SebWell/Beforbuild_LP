@@ -153,5 +153,15 @@
   "collaboration.cards.1.title": "Colaboración en tiempo real",
   "collaboration.cards.1.desc": "Todo el equipo trabaja sobre la misma base de proyectos, con un historial completo de acciones, validaciones y documentos.",
   "collaboration.cards.2.title": "Delegaciones y firmas",
-  "collaboration.cards.2.desc": "Defina quién puede validar, modificar o firmar, con niveles adaptados a su organización y a cada operación."
+  "collaboration.cards.2.desc": "Defina quién puede validar, modificar o firmar, con niveles adaptados a su organización y a cada operación.",
+  "engagement.title": "El presupuesto correcto, en el momento adecuado",
+  "engagement.desc": "BeForBuild controla la liberación del presupuesto por fases: cada etapa solo se compromete una vez levantados los riesgos de la anterior. No más gastos comprometidos antes de asegurar las primeras fases.",
+  "engagement.cards.0.title": "Fases de concepción",
+  "engagement.cards.0.desc": "Estudios, licencia, adquisición: cada hito se planifica y se sigue antes de cualquier compromiso financiero. Sabe dónde está en cada momento.",
+  "engagement.cards.1.title": "Comités de compromiso",
+  "engagement.cards.1.desc": "Cada tramo de presupuesto se libera solo tras la validación de un comité: los riesgos de las fases anteriores deben estar levantados antes de continuar.",
+  "engagement.cards.2.title": "Compromiso de las obras",
+  "engagement.cards.2.desc": "Los lotes se comprometen mediante contratos, controlados por las certificaciones y la planificación, en tiempo real. Ninguna desviación pasa desapercibida.",
+  "engagement.cards.3.title": "Cero gastos no controlados",
+  "engagement.cards.3.desc": "No se compromete ningún gasto adicional hasta eliminar los riesgos de las primeras fases. El presupuesto inicial queda protegido."
 }
