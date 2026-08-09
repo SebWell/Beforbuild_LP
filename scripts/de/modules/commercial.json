@@ -1,9 +1,9 @@
 {
   "title": "CRM und Verkauf vor Fertigstellung für Bauträger | BeForBuild",
-  "meta": "CRM und Verkauf vor Fertigstellung für Bauträger. Dynamische Preistabelle, Reservierungs- und Notarvertragsverfolgung, automatisierte Vertriebsdokumente. Demo anfragen.",
+  "meta": "CRM und Verkauf vor Fertigstellung für Bauträger. Dynamische Preistabelle, Reservierungsverfolgung, automatisierte Vertriebsdokumente. Demo anfragen.",
   "h1": "CRM und Verkauf vor Fertigstellung für Bauträger",
   "subtitle": "Commercial-Modul · Verkauf und Käufer-CRM",
-  "desc": "Ersetzen Sie Ihre Excel-Preistabellen und verstreuten CRMs durch ein einziges Tool für den Verkauf vor Fertigstellung. Verfolgen Sie jede Einheit, jeden Käufer und jede Reservierung vom ersten Besuch bis zum Notarvertrag, mit einer konsolidierten Echtzeit-Sicht auf Ihren Vertrieb.",
+  "desc": "Ersetzen Sie Ihre Excel-Preistabellen und verstreuten CRMs durch ein einziges Tool für den Verkauf vor Fertigstellung. Verfolgen Sie jede Einheit, jeden Käufer und jede Reservierung vom ersten Besuch bis zum Verkauf, mit einer konsolidierten Echtzeit-Sicht auf Ihren Vertrieb.",
   "features_section": {
     "title": "Funktionen des Commercial-Moduls",
     "desc": "Alles, was ein Bauträger braucht, um den Verkauf vor Fertigstellung zu steuern und seine Käufer zu verwalten."
@@ -14,8 +14,8 @@
       "desc": "Erstellen und passen Sie Ihre Preistabelle Einheit für Einheit an, mit automatischer Berechnung des Preises pro m², MwSt., Rabatten und Optionen. Sehen Sie auf einen Blick, welche Einheiten verfügbar, reserviert oder verkauft sind. Jede Änderung wird dokumentiert, um die Preisentwicklung Ihres Programms nachvollziehbar zu machen."
     },
     {
-      "title": "Reservierungs- und Notarvertragsverfolgung",
-      "desc": "Verfolgen Sie jede Einheit von der Vorreservierung bis zum notariellen Kaufvertrag. Reservierungsverträge, Mittelabrufe, Erfüllung aufschiebender Bedingungen, notarielle Unterzeichnung: Jede Phase wird mit ihren Fristen und automatischen Warnungen dokumentiert, damit nichts verloren geht."
+      "title": "Reservierungsverfolgung",
+      "desc": "Verfolgen Sie jede Einheit von der Vorreservierung bis zum Verkauf. Reservierungsverträge, geplante Zahlungen und automatische Warnungen in jeder Phase, damit nichts verloren geht."
     },
     {
       "title": "Käufer-CRM",
@@ -27,18 +27,18 @@
     },
     {
       "title": "Finanzsimulationen für Käufer",
-      "desc": "Bieten Sie Ihren Käufern personalisierte Finanzierungssimulationen: geförderte Darlehen, klassische Darlehen, Monatsraten, Notarkosten, Garantien. Zeigen Sie in Sekunden, ob ihr Projekt machbar ist, und beschleunigen Sie die Kaufentscheidung. Ein starkes Überzeugungsinstrument für Ihre Vertriebsmitarbeiter vor Ort."
+      "desc": "Bieten Sie Ihren Käufern personalisierte Finanzierungssimulationen: geförderte Darlehen, klassische Darlehen, Monatsraten, Garantien. Zeigen Sie in Sekunden, ob ihr Projekt machbar ist, und beschleunigen Sie die Kaufentscheidung. Ein starkes Überzeugungsinstrument für Ihre Vertriebsmitarbeiter vor Ort."
     },
     {
       "title": "Vertriebs-Dashboard",
-      "desc": "Steuern Sie Ihren Vertrieb mit Schlüsselindikatoren in Echtzeit: Vermarktungsquote, reservierter vs. notariell beurkundeter Umsatz, durchschnittliche Verkaufsdauer, verfügbarer Bestand nach Typologie. Identifizieren Sie schwer verkäufliche Einheiten, passen Sie Preise an und antizipieren Sie Ihre Zahlungsströme."
+      "desc": "Steuern Sie Ihren Vertrieb mit Schlüsselindikatoren in Echtzeit: Vermarktungsquote, reservierter vs. verkaufter Umsatz, durchschnittliche Verkaufsdauer, verfügbarer Bestand nach Typologie. Identifizieren Sie schwer verkäufliche Einheiten, passen Sie Preise an und antizipieren Sie Ihre Zahlungsströme."
     }
   ],
   "why": {
     "title": "Warum ein eigenes Tool für den Verkauf vor Fertigstellung?",
     "paragraphs": [
       "Der Vertrieb ist der Liquiditätsmotor einer Immobilienoperation. Doch die meisten Bauträger verwalten ihre Preistabelle noch in Excel, ihre Käufer in einem generischen CRM (oder gar auf Notizzetteln) und ihre Vertriebsdokumente von Hand. Ergebnis: Preisirrtümer, vergessene Käufer, zäh laufende Reservierungen und keine verlässliche Sicht auf den Vertriebsfortschritt.",
-      "Das Commercial-Modul von BeForBuild bündelt die gesamte Verkaufskette in einem einzigen Tool: dynamische Preistabelle, Käufer-CRM, Reservierungs- und Notarvertragsverfolgung, automatische Dokumenterstellung, Finanzsimulationen und Echtzeit-Dashboard. Jede Einheit wird vom Verkaufsstart bis zum Notarvertrag verfolgt.",
+      "Das Commercial-Modul von BeForBuild bündelt die gesamte Verkaufskette in einem einzigen Tool: dynamische Preistabelle, Käufer-CRM, Reservierungsverfolgung, automatische Dokumenterstellung, Finanzsimulationen und Echtzeit-Dashboard. Jede Einheit wird vom Verkaufsstart bis zum unterzeichneten Verkauf verfolgt.",
       "Ergebnis: Sie beschleunigen Ihre Verkäufe, reduzieren Fehler und haben eine konsolidierte Echtzeit-Sicht auf Ihren Vertrieb. Das Modul ist mit der Finanzbilanz verbunden für eine sofortige Auswirkung auf Liquiditäts- und Margenprognosen."
     ]
   },
@@ -50,7 +50,7 @@
     ],
     [
       "Sind die Verkäufe mit der Finanzbilanz verbunden?",
-      "Ja. Jede Reservierung und jeder unterzeichnete Notarvertrag fließt automatisch in das Bilan-Modul ein. Umsatz, Liquiditätsprognose und Marge werden je nach Vertriebsfortschritt in Echtzeit aktualisiert. Keine erneute Dateneingabe zwischen den Tools mehr."
+      "Ja. Jede Reservierung und jeder unterzeichnete Verkauf fließt automatisch in das Bilan-Modul ein. Umsatz, Liquiditätsprognose und Marge werden je nach Vertriebsfortschritt in Echtzeit aktualisiert. Keine erneute Dateneingabe zwischen den Tools mehr."
     ],
     [
       "Können Reservierungsverträge automatisch generiert werden?",
@@ -70,7 +70,7 @@
     "benefit": "Steuern Sie Ihren Verkauf. Schluss mit Excel-Preistabellen.",
     "features": [
       "Dynamische Preistabelle",
-      "Reservierungs- und Notarvertragsverfolgung",
+      "Reservierungsverfolgung",
       "Automatisierte Vertriebsdokumente",
       "Finanzsimulationen für Käufer"
     ]

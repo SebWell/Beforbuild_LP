@@ -23,7 +23,7 @@
     },
     {
       "title": "Carga ZIP con clasificación automática",
-      "desc": "Importe una carpeta completa en un solo ZIP. BeForBuild descomprime el archivo, analiza cada fichero por OCR, detecta el tipo de documento (licencia, estudio de suelo, CCTP, plano...) y lo clasifica automáticamente en el árbol del proyecto. Cientos de documentos organizados en minutos en lugar de horas."
+      "desc": "Importe una carpeta completa en un solo ZIP. BeForBuild descomprime el archivo, analiza cada fichero por OCR, detecta el tipo de documento (licencia, estudio de suelo, pliego, plano...) y lo clasifica automáticamente en el árbol del proyecto. Cientos de documentos organizados en minutos en lugar de horas."
     },
     {
       "title": "Búsqueda en lenguaje natural",

@@ -23,7 +23,7 @@
     },
     {
       "title": "ZIP-Upload mit automatischer Klassifizierung",
-      "desc": "Importieren Sie einen kompletten Ordner als einzelnes ZIP. BeForBuild entpackt das Archiv, analysiert jede Datei per OCR, erkennt den Dokumenttyp (Genehmigung, Bodengutachten, CCTP, Plan...) und sortiert es automatisch in die Projektstruktur ein. Hunderte Dokumente in Minuten statt Stunden organisiert."
+      "desc": "Importieren Sie einen kompletten Ordner als einzelnes ZIP. BeForBuild entpackt das Archiv, analysiert jede Datei per OCR, erkennt den Dokumenttyp (Genehmigung, Bodengutachten, Leistungsbeschreibung, Plan...) und sortiert es automatisch in die Projektstruktur ein. Hunderte Dokumente in Minuten statt Stunden organisiert."
     },
     {
       "title": "Suche in natürlicher Sprache",

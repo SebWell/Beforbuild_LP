@@ -48,7 +48,7 @@
   "faqs": [
     [
       "Hoe berekent BeForBuild de marge van een operatie?",
-      "De Bilan-module structureert elke operatie: aankoopprijs, overdrachts- en notariskosten, renovatiebudget, financieringskosten, commercialiseringskosten. De nettomarge en kernratio's worden automatisch berekend, met simulaties om de impact van de aankoopprijs, de werken of de doorverkoopprijs te testen."
+      "De Bilan-module structureert elke operatie: aankoopprijs, sluitingskosten, renovatiebudget, financieringskosten, commercialiseringskosten. De nettomarge en kernratio's worden automatisch berekend, met simulaties om de impact van de aankoopprijs, de werken of de doorverkoopprijs te testen."
     ],
     [
       "Beheert BeForBuild de boekhouding?",

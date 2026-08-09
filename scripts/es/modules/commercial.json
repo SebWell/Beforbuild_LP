@@ -3,7 +3,7 @@
   "meta": "CRM y comercialización sobre plano para promotores inmobiliarios. Tabla de precios dinámica, seguimiento de reservas y actas, documentos comerciales automatizados. Solicite una demo.",
   "h1": "CRM y comercialización sobre plano para promotores",
   "subtitle": "Módulo Commercial · Ventas y CRM de compradores",
-  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta sobre plano. Siga cada lote, cada comprador y cada reserva desde la primera visita hasta el acta notarial, con una visión consolidada de su comercialización en tiempo real.",
+  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta sobre plano. Siga cada lote, cada comprador y cada reserva desde la primera visita hasta la venta, con una visión consolidada de su comercialización en tiempo real.",
   "features_section": {
     "title": "Funcionalidades del módulo Commercial",
     "desc": "Todo lo que un promotor inmobiliario necesita para dirigir su comercialización sobre plano y gestionar sus compradores."
@@ -15,7 +15,7 @@
     },
     {
       "title": "Seguimiento de reservas y actas",
-      "desc": "Siga cada lote desde la pre-reserva hasta el acta auténtica ante notario. Contratos de reserva, llamadas de fondos, levantamiento de condiciones suspensivas, firma notarial: cada etapa queda trazada con sus vencimientos y alertas automáticas para no olvidar nada."
+      "desc": "Siga cada lote desde la pre-reserva hasta la venta. Contratos de reserva, pagos programados y alertas automáticas en cada etapa, para no olvidar nada."
     },
     {
       "title": "CRM de compradores",
@@ -27,7 +27,7 @@
     },
     {
       "title": "Simulaciones financieras para compradores",
-      "desc": "Ofrezca a sus compradores simulaciones de financiación personalizadas: PTZ, préstamo clásico, cuotas mensuales, gastos notariales, garantías. Muestre en segundos la viabilidad de su proyecto y acelere la decisión de compra. Una herramienta de convicción potente para sus comerciales sobre el terreno."
+      "desc": "Ofrezca a sus compradores simulaciones de financiación personalizadas: préstamo asistido, préstamo clásico, cuotas mensuales, garantías. Muestre en segundos la viabilidad de su proyecto y acelere la decisión de compra. Una herramienta de convicción potente para sus comerciales sobre el terreno."
     },
     {
       "title": "Panel de control comercial",
@@ -38,7 +38,7 @@
     "title": "¿Por qué una herramienta dedicada a la comercialización sobre plano?",
     "paragraphs": [
       "La comercialización es el motor de tesorería de una operación de promoción inmobiliaria. Sin embargo, la mayoría de los promotores gestionan aún su tabla de precios en Excel, sus compradores en un CRM genérico (o incluso notas), y sus documentos comerciales a mano. Resultado: errores de precio, compradores olvidados, reservas que se estancan y ninguna visibilidad fiable del avance comercial.",
-      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta sobre plano en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas y actas, generación automática de documentos, simulaciones financieras y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta el acta notarial.",
+      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta sobre plano en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas y actas, generación automática de documentos, simulaciones financieras y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta la venta.",
       "Resultado: acelera sus ventas, reduce los errores y dispone de una visión consolidada de su comercialización en tiempo real. El módulo está conectado a la cuenta financiera para un impacto inmediato en sus proyecciones de tesorería y margen."
     ]
   },
@@ -50,7 +50,7 @@
     ],
     [
       "¿Las ventas están conectadas a la cuenta financiera?",
-      "Sí. Cada reserva y cada acta firmada se reflejan automáticamente en el módulo Bilan. Su cifra de negocio, tesorería prevista y margen se actualizan en tiempo real según el avance comercial. No más reintroducción de datos entre herramientas."
+      "Sí. Cada reserva y cada venta firmada se reflejan automáticamente en el módulo Bilan. Su cifra de negocio, tesorería prevista y margen se actualizan en tiempo real según el avance comercial. No más reintroducción de datos entre herramientas."
     ],
     [
       "¿Se pueden generar automáticamente los contratos de reserva?",

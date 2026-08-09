@@ -9,12 +9,30 @@
     "desc": "Everything a property developer needs to organise, find and use its project and site documents."
   },
   "features": [
-    {"title": "4 view modes", "desc": "Browse your documents in grid, list, tree or accordion mode according to your preference. Each view is designed for a specific use: quick visual overview in grid, detailed sorting in list, hierarchical exploration in tree, or category browsing in accordion. Switch from one mode to another in one click."},
-    {"title": "Contextual AI chat (RAG)", "desc": "Ask natural-language questions about your documents and get precise answers with cited sources. The AI relies on RAG (Retrieval-Augmented Generation) technology to search your entire document base and extract the relevant information in seconds, even from PDFs hundreds of pages long."},
-    {"title": "OCR and automatic reading", "desc": "Every uploaded document is automatically analysed by OCR. Plans, scanned letters, invoices, site meeting reports: the AI extracts the text, identifies the document type and makes it searchable. No more manually renaming files or sorting them by hand — BeForBuild does it for you."},
-    {"title": "ZIP upload with auto-classification", "desc": "Import an entire folder as a single ZIP. BeForBuild unpacks the archive, analyses each file by OCR, detects the document type (permit, soil study, CCTP, plan...) and files it automatically into the project structure. Hundreds of documents organised in minutes instead of hours."},
-    {"title": "Natural-language search", "desc": "Type what you are looking for the way you would say it to a colleague: \"the geotechnical report for the Montpellier site\", \"the electrician's latest invoice\", \"the R+2 plan\". The AI understands the context, searches all your documents and returns the relevant results instantly."},
-    {"title": "Customisable document types", "desc": "Create your own document categories to match your organisation: DCE, DOE, technical studies, administrative documents, contract documents... Each type can have its own specific metadata. The structure adapts to your processes, not the other way around."}
+    {
+      "title": "4 view modes",
+      "desc": "Browse your documents in grid, list, tree or accordion mode according to your preference. Each view is designed for a specific use: quick visual overview in grid, detailed sorting in list, hierarchical exploration in tree, or category browsing in accordion. Switch from one mode to another in one click."
+    },
+    {
+      "title": "Contextual AI chat (RAG)",
+      "desc": "Ask natural-language questions about your documents and get precise answers with cited sources. The AI relies on RAG (Retrieval-Augmented Generation) technology to search your entire document base and extract the relevant information in seconds, even from PDFs hundreds of pages long."
+    },
+    {
+      "title": "OCR and automatic reading",
+      "desc": "Every uploaded document is automatically analysed by OCR. Plans, scanned letters, invoices, site meeting reports: the AI extracts the text, identifies the document type and makes it searchable. No more manually renaming files or sorting them by hand — BeForBuild does it for you."
+    },
+    {
+      "title": "ZIP upload with auto-classification",
+      "desc": "Import an entire folder as a single ZIP. BeForBuild unpacks the archive, analyses each file by OCR, detects the document type (permit, soil study, contract document, plan...) and files it automatically into the project structure. Hundreds of documents organised in minutes instead of hours."
+    },
+    {
+      "title": "Natural-language search",
+      "desc": "Type what you are looking for the way you would say it to a colleague: \"the geotechnical report for the Montpellier site\", \"the electrician's latest invoice\", \"the R+2 plan\". The AI understands the context, searches all your documents and returns the relevant results instantly."
+    },
+    {
+      "title": "Customisable document types",
+      "desc": "Create your own document categories to match your organisation: DCE, DOE, technical studies, administrative documents, contract documents... Each type can have its own specific metadata. The structure adapts to your processes, not the other way around."
+    }
   ],
   "why": {
     "title": "Why adopt smart document management over Drive or email?",
@@ -26,10 +44,22 @@
   },
   "faq_title": "Frequently asked questions — Documents module",
   "faqs": [
-    ["Which document formats are supported?", "BeForBuild supports all common construction formats: PDF, images (JPG, PNG), Office documents (Word, Excel), DWG and IFC files for plans. OCR is applied automatically to PDFs and images to extract the text and make the content searchable."],
-    ["How does the AI chat on documents work?", "The AI chat uses RAG (Retrieval-Augmented Generation) technology. When you ask a question, the AI looks for the relevant passages in all your indexed documents, then generates a precise answer citing its sources. You can verify each answer by clicking the referenced source documents."],
-    ["Can I import my existing documents in bulk?", "Yes. The ZIP upload feature lets you import an entire folder in a single operation. BeForBuild unpacks the archive, analyses each file by OCR and classifies it automatically according to its type. You can also drag and drop several files at once."],
-    ["Is the Documents module connected to the other modules?", "Yes. Documents are attached to each project and accessible from every module. A contract signed in the Contrats module, an invoice tracked in the Bilan module, a shared schedule in the Planning module: everything is centralised and findable from the document management system. The AI can cross-reference information between the documents of all modules."]
+    [
+      "Which document formats are supported?",
+      "BeForBuild supports all common construction formats: PDF, images (JPG, PNG), Office documents (Word, Excel), DWG and IFC files for plans. OCR is applied automatically to PDFs and images to extract the text and make the content searchable."
+    ],
+    [
+      "How does the AI chat on documents work?",
+      "The AI chat uses RAG (Retrieval-Augmented Generation) technology. When you ask a question, the AI looks for the relevant passages in all your indexed documents, then generates a precise answer citing its sources. You can verify each answer by clicking the referenced source documents."
+    ],
+    [
+      "Can I import my existing documents in bulk?",
+      "Yes. The ZIP upload feature lets you import an entire folder in a single operation. BeForBuild unpacks the archive, analyses each file by OCR and classifies it automatically according to its type. You can also drag and drop several files at once."
+    ],
+    [
+      "Is the Documents module connected to the other modules?",
+      "Yes. Documents are attached to each project and accessible from every module. A contract signed in the Contrats module, an invoice tracked in the Bilan module, a shared schedule in the Planning module: everything is centralised and findable from the document management system. The AI can cross-reference information between the documents of all modules."
+    ]
   ],
   "cta": {
     "title": "Find any document in seconds",
@@ -38,6 +68,11 @@
   "card": {
     "subtitle": "Intelligent document management",
     "benefit": "All your documents in one place. Instant AI search.",
-    "features": ["4 view modes (grid, list, tree, accordion)", "AI chat on your documents", "Automatic reading of scanned documents", "ZIP upload with auto-classification"]
+    "features": [
+      "4 view modes (grid, list, tree, accordion)",
+      "AI chat on your documents",
+      "Automatic reading of scanned documents",
+      "ZIP upload with auto-classification"
+    ]
   }
 }

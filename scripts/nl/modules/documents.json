@@ -23,7 +23,7 @@
     },
     {
       "title": "ZIP-upload met automatische classificatie",
-      "desc": "Importeer een volledige map als één ZIP. BeForBuild pakt het archief uit, analyseert elk bestand met OCR, herkent het documenttype (vergunning, bodemonderzoek, CCTP, plan...) en archiveert het automatisch in de projectstructuur. Honderden documenten georganiseerd in minuten in plaats van uren."
+      "desc": "Importeer een volledige map als één ZIP. BeForBuild pakt het archief uit, analyseert elk bestand met OCR, herkent het documenttype (vergunning, bodemonderzoek, lastenboek, plan...) en archiveert het automatisch in de projectstructuur. Honderden documenten georganiseerd in minuten in plaats van uren."
     },
     {
       "title": "Zoeken in natuurlijke taal",

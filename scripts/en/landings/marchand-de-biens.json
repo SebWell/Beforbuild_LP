@@ -48,7 +48,7 @@
   "faqs": [
     [
       "How does BeForBuild calculate the margin on a deal?",
-      "The Bilan module structures each deal: acquisition price, transfer and notary fees, renovation budget, financing costs, sales costs. Net margin and key ratios are calculated automatically, with simulations to test the impact of the purchase price, works or resale price."
+      "The Bilan module structures each deal: acquisition price, closing costs, renovation budget, financing costs, sales costs. Net margin and key ratios are calculated automatically, with simulations to test the impact of the purchase price, works or resale price."
     ],
     [
       "Does BeForBuild handle accounting?",

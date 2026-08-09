@@ -48,7 +48,7 @@
   "faqs": [
     [
       "Come calcola BeForBuild il margine di un'operazione?",
-      "Il modulo Bilan struttura ogni operazione: prezzo di acquisizione, spese di registro e notarili, budget lavori, oneri finanziari, spese di commercializzazione. Il margine netto e gli indicatori chiave sono calcolati automaticamente, con simulazioni per testare l'impatto del prezzo di acquisto, dei lavori o del prezzo di rivendita."
+      "Il modulo Bilan struttura ogni operazione: prezzo di acquisizione, costi di chiusura, budget lavori, oneri finanziari, spese di commercializzazione. Il margine netto e gli indicatori chiave sono calcolati automaticamente, con simulazioni per testare l'impatto del prezzo di acquisto, dei lavori o del prezzo di rivendita."
     ],
     [
       "BeForBuild gestisce la contabilità?",

@@ -48,7 +48,7 @@
   "faqs": [
     [
       "Wie berechnet BeForBuild die Marge einer Operation?",
-      "Das Bilan-Modul strukturiert jede Operation: Anschaffungspreis, Erwerbs- und Notarkosten, Sanierungsbudget, Finanzierungskosten, Vermarktungskosten. Die Netto-Marge und die Kennzahlen werden automatisch berechnet, mit Simulationen zur Prüfung der Auswirkungen von Kaufpreis, Arbeiten oder Wiederverkaufspreis."
+      "Das Bilan-Modul strukturiert jede Operation: Anschaffungspreis, Abschlusskosten, Sanierungsbudget, Finanzierungskosten, Vermarktungskosten. Die Netto-Marge und die Kennzahlen werden automatisch berechnet, mit Simulationen zur Prüfung der Auswirkungen von Kaufpreis, Arbeiten oder Wiederverkaufspreis."
     ],
     [
       "Übernimmt BeForBuild die Buchhaltung?",

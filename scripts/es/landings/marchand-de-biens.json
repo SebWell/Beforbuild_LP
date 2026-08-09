@@ -48,7 +48,7 @@
   "faqs": [
     [
       "¿Cómo calcula BeForBuild el margen de una operación?",
-      "El módulo Bilan estructura cada operación: precio de adquisición, gastos de transmisión y notaría, presupuesto de obra, costes financieros, gastos de comercialización. El margen neto y los ratios clave se calculan automáticamente, con simulaciones para probar el impacto del precio de compra, la obra o el precio de reventa."
+      "El módulo Bilan estructura cada operación: precio de adquisición, gastos de cierre, presupuesto de obra, costes financieros, gastos de comercialización. El margen neto y los ratios clave se calculan automáticamente, con simulaciones para probar el impacto del precio de compra, la obra o el precio de reventa."
     ],
     [
       "¿BeForBuild gestiona la contabilidad?",

@@ -11,11 +11,11 @@
   "features": [
     {
       "title": "Cuenta de resultados normalizada",
-      "desc": "Estructura sus operaciones con una cuenta de resultados conforme a las normas del sector: ingresos (ventas VEFA, locales comerciales, parkings), gastos (suelo, obras, honorarios, costes financieros) y margen neto. Cada línea se categoriza según la estructura estándar de los promotores, con cálculo automático de los ratios clave."
+      "desc": "Estructura sus operaciones con una cuenta de resultados conforme a las normas del sector: ingresos (ventas sobre plano, locales comerciales, parkings), gastos (suelo, obras, honorarios, costes financieros) y margen neto. Cada línea se categoriza según la estructura estándar de los promotores, con cálculo automático de los ratios clave."
     },
     {
       "title": "Tesorería y llamadas de fondos",
-      "desc": "Siga su tesorería en tiempo real con un panel dedicado. Visualice los flujos entrantes (llamadas de fondos VEFA, desbloqueos bancarios) y salientes (certificaciones de obras, honorarios, impuestos) mes a mes. Anticipe las necesidades de financiación y evite los bloqueos de tesorería antes de que ocurran."
+      "desc": "Siga su tesorería en tiempo real con un panel dedicado. Visualice los flujos entrantes (llamadas de fondos programadas, desbloqueos bancarios) y salientes (certificaciones de obras, honorarios, impuestos) mes a mes. Anticipe las necesidades de financiación y evite los bloqueos de tesorería antes de que ocurran."
     },
     {
       "title": "Simulaciones y escenarios",
@@ -46,11 +46,11 @@
   "faqs": [
     [
       "¿Cuál es la estructura de la cuenta de resultados en BeForBuild?",
-      "La cuenta sigue la estructura normalizada del sector: ingresos (ventas VEFA por lote, parkings, locales comerciales), gastos desglosados por partida (suelo, obras, honorarios técnicos, costes financieros, comercialización, seguros, impuestos) y margen neto con cálculo automático de los ratios clave (margen sobre cifra de negocio, margen sobre coste)."
+      "La cuenta sigue la estructura normalizada del sector: ingresos (ventas sobre plano por lote, parkings, locales comerciales), gastos desglosados por partida (suelo, obras, honorarios técnicos, costes financieros, comercialización, seguros, impuestos) y margen neto con cálculo automático de los ratios clave (margen sobre cifra de negocio, margen sobre coste)."
     ],
     [
       "¿Cómo funciona el seguimiento de tesorería?",
-      "La tesorería se alimenta automáticamente con los datos de la cuenta: llamadas de fondos VEFA programadas, desbloqueos bancarios previstos, certificaciones de obras validadas, facturas registradas. Visualiza mes a mes el saldo previsto y puede anticipar necesidades de financiación o excedentes. Las desviaciones entre lo previsto y lo realizado se destacan."
+      "La tesorería se alimenta automáticamente con los datos de la cuenta: llamadas de fondos programadas, desbloqueos bancarios previstos, certificaciones de obras validadas, facturas registradas. Visualiza mes a mes el saldo previsto y puede anticipar necesidades de financiación o excedentes. Las desviaciones entre lo previsto y lo realizado se destacan."
     ],
     [
       "¿Puedo comparar varios escenarios financieros?",

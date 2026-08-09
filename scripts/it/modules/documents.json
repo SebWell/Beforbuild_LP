@@ -23,7 +23,7 @@
     },
     {
       "title": "Upload ZIP con classificazione automatica",
-      "desc": "Importate una cartella completa in un unico ZIP. BeForBuild decomprime l'archivio, analizza ogni file con l'OCR, rileva il tipo di documento (permesso, relazione geotecnica, CCTP, planimetria...) e lo classifica automaticamente nell'albero del progetto. Centinaia di documenti organizzati in pochi minuti invece di ore."
+      "desc": "Importate una cartella completa in un unico ZIP. BeForBuild decomprime l'archivio, analizza ogni file con l'OCR, rileva il tipo di documento (permesso, relazione geotecnica, capitolato, planimetria...) e lo classifica automaticamente nell'albero del progetto. Centinaia di documenti organizzati in pochi minuti invece di ore."
     },
     {
       "title": "Ricerca in linguaggio naturale",

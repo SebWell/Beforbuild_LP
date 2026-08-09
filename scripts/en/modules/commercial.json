@@ -3,7 +3,7 @@
   "meta": "CRM and off-plan sales for property developers. Dynamic price grid, reservation and deed tracking, automated sales documents. Request a demo.",
   "h1": "CRM and off-plan sales for developers",
   "subtitle": "Commercial module · Sales & buyer CRM",
-  "desc": "Replace your Excel price grids and scattered CRMs with a single tool built for off-plan sales. Track every unit, every buyer and every reservation from the first visit to the notary deed, with a consolidated real-time view of your sales.",
+  "desc": "Replace your Excel price grids and scattered CRMs with a single tool built for off-plan sales. Track every unit, every buyer and every reservation from the first visit to the sale, with a consolidated real-time view of your sales.",
   "features_section": {
     "title": "Commercial module features",
     "desc": "Everything a property developer needs to run its off-plan sales and manage its buyers."
@@ -15,7 +15,7 @@
     },
     {
       "title": "Reservation and deed tracking",
-      "desc": "Track each unit from pre-reservation to the notary deed. Reservation contracts, funding calls, lifting of suspensive conditions, notarial signature: every step is traced with its deadlines and automatic alerts so nothing is missed."
+      "desc": "Track each unit from pre-reservation to sale. Reservation contracts, scheduled milestone payments and automatic alerts at every step, so nothing is missed."
     },
     {
       "title": "Buyer CRM",
@@ -27,18 +27,18 @@
     },
     {
       "title": "Buyer financial simulations",
-      "desc": "Offer your buyers personalised financing simulations: subsidised loans, standard loans, monthly payments, notary fees, guarantees. Show them in seconds whether their project is feasible and accelerate the purchase decision. A powerful persuasion tool for your sales team on the ground."
+      "desc": "Offer your buyers personalised financing simulations: assisted loans, standard loans, monthly payments, guarantees. Show them in seconds whether their project is feasible and accelerate the purchase decision. A powerful persuasion tool for your sales team on the ground."
     },
     {
       "title": "Sales dashboard",
-      "desc": "Run your sales with key indicators in real time: sales rate, reserved vs notarised turnover, average sale time, available stock by unit type. Identify the units that are selling poorly, adjust your prices and anticipate your cash-flow."
+      "desc": "Run your sales with key indicators in real time: sales rate, reserved vs sold turnover, average sale time, available stock by unit type. Identify the units that are selling poorly, adjust your prices and anticipate your cash-flow."
     }
   ],
   "why": {
     "title": "Why a dedicated off-plan sales tool?",
     "paragraphs": [
       "Sales are the cash-flow engine of a property development project. Yet most developers still manage their price grid in Excel, their buyers in a generic CRM (or even sticky notes), and their sales documents by hand. The result: pricing errors, forgotten buyers, reservations that drag on and no reliable visibility on sales progress.",
-      "The BeForBuild Commercial module centralises the entire off-plan sales chain in a single tool: dynamic price grid, buyer CRM, reservation and deed tracking, automatic document generation, financial simulations and a real-time dashboard. Each unit is tracked from launch to the notary deed.",
+      "The BeForBuild Commercial module centralises the entire off-plan sales chain in a single tool: dynamic price grid, buyer CRM, reservation and deed tracking, automatic document generation, financial simulations and a real-time dashboard. Each unit is tracked from launch to a signed sale.",
       "Result: you accelerate your sales, reduce errors, and get a consolidated real-time view of your sales. The module is connected to the Bilan module for an immediate impact on your cash-flow and margin projections."
     ]
   },

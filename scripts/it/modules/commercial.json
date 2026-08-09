@@ -3,7 +3,7 @@
   "meta": "CRM e vendita in pre-vendita per promotori immobiliari. Listino prezzi dinamico, monitoraggio di prenotazioni e atti, documenti commerciali automatizzati. Richiedi una demo.",
   "h1": "CRM e commercializzazione in pre-vendita per promotori",
   "subtitle": "Modulo Commercial · Vendite e CRM acquirenti",
-  "desc": "Sostituite i listini prezzi Excel e i CRM sparsi con uno strumento unico pensato per la vendita in pre-vendita. Monitorate ogni unità, ogni acquirente e ogni prenotazione dalla prima visita all'atto notarile, con una visione consolidata della commercializzazione in tempo reale.",
+  "desc": "Sostituite i listini prezzi Excel e i CRM sparsi con uno strumento unico pensato per la vendita in pre-vendita. Monitorate ogni unità, ogni acquirente e ogni prenotazione dalla prima visita alla vendita, con una visione consolidata della commercializzazione in tempo reale.",
   "features_section": {
     "title": "Funzionalità del modulo Commercial",
     "desc": "Tutto ciò che un promotore immobiliare serve per gestire la commercializzazione in pre-vendita e i propri acquirenti."
@@ -15,7 +15,7 @@
     },
     {
       "title": "Monitoraggio di prenotazioni e atti",
-      "desc": "Monitorate ogni unità dalla pre-prenotazione all'atto autentico dal notaio. Contratti di prenotazione, richieste di fondi, avveramento delle condizioni sospensive, firma notarile: ogni fase è tracciata con le sue scadenze e i suoi alert automatici per non dimenticare nulla."
+      "desc": "Monitorate ogni unità dalla pre-prenotazione alla vendita. Contratti di prenotazione, pagamenti programmati e alert automatici in ogni fase, per non dimenticare nulla."
     },
     {
       "title": "CRM acquirenti",
@@ -27,7 +27,7 @@
     },
     {
       "title": "Simulazioni finanziarie per acquirenti",
-      "desc": "Offrite agli acquirenti simulazioni di finanziamento personalizzate: mutuo agevolato, mutuo classico, rate mensili, spese notarili, garanzie. Mostrate in pochi secondi la fattibilità del progetto e accelerate la decisione d'acquisto. Un potente strumento di convincimento per i commerciali sul campo."
+      "desc": "Offrite agli acquirenti simulazioni di finanziamento personalizzate: mutuo agevolato, mutuo classico, rate mensili, garanzie. Mostrate in pochi secondi la fattibilità del progetto e accelerate la decisione d'acquisto. Un potente strumento di convincimento per i commerciali sul campo."
     },
     {
       "title": "Dashboard commerciale",
@@ -38,7 +38,7 @@
     "title": "Perché uno strumento dedicato alla commercializzazione in pre-vendita?",
     "paragraphs": [
       "La commercializzazione è il motore di tesoreria di un'operazione di promozione immobiliare. Eppure la maggior parte dei promotori gestisce ancora il listino su Excel, gli acquirenti su un CRM generico (o persino post-it) e i documenti commerciali a mano. Risultato: errori di prezzo, acquirenti dimenticati, prenotazioni che si trascinano e nessuna visibilità affidabile sull'avanzamento commerciale.",
-      "Il modulo Commercial di BeForBuild centralizza l'intera catena di vendita in pre-vendita in un unico strumento: listino dinamico, CRM acquirenti, monitoraggio di prenotazioni e atti, generazione automatica dei documenti, simulazioni finanziarie e dashboard in tempo reale. Ogni unità è monitorata dalla messa in vendita all'atto notarile.",
+      "Il modulo Commercial di BeForBuild centralizza l'intera catena di vendita in pre-vendita in un unico strumento: listino dinamico, CRM acquirenti, monitoraggio di prenotazioni e atti, generazione automatica dei documenti, simulazioni finanziarie e dashboard in tempo reale. Ogni unità è monitorata dalla messa in vendita alla vendita firmata.",
       "Risultato: accelerate le vendite, riducete gli errori e avete una visione consolidata della commercializzazione in tempo reale. Il modulo è collegato al bilancio finanziario per un impatto immediato sulle proiezioni di tesoreria e margine."
     ]
   },
@@ -50,7 +50,7 @@
     ],
     [
       "Le vendite sono collegate al bilancio finanziario?",
-      "Sì. Ogni prenotazione e ogni atto firmato confluiscono automaticamente nel modulo Bilan. Fatturato, tesoreria previsionale e margine vengono aggiornati in tempo reale in base all'avanzamento commerciale. Niente più reinserimento dei dati tra gli strumenti."
+      "Sì. Ogni prenotazione e ogni vendita firmata confluiscono automaticamente nel modulo Bilan. Fatturato, tesoreria previsionale e margine vengono aggiornati in tempo reale in base all'avanzamento commerciale. Niente più reinserimento dei dati tra gli strumenti."
     ],
     [
       "Posso generare automaticamente i contratti di prenotazione?",
