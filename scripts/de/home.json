@@ -144,7 +144,6 @@
   "contact.desc": "Vereinbaren Sie eine persönliche Demonstration. 5 Module, integrierte KI, elektronische Signatur.",
   "contact.cta_demo": "Demo anfragen",
   "contact.cta_contact": "Kontakt",
-  "modules_section.link.text": "Sind Sie Immobilienhändler? Entdecken Sie unsere spezielle Seite für Ankauf-Verkauf.",
   "api.docs_note": "Die vollständige API- und MCP-Dokumentation ist direkt in der Anwendung verfügbar.",
   "collaboration.title": "Für die Zusammenarbeit konzipiert",
   "collaboration.desc": "Ihre Projekte binden Teams und Beteiligte ein: Jeder erhält genau den Zugriff, den er braucht.",
@@ -167,5 +166,7 @@
   "faq.items.7.q": "Was ist eine Software für Bauträger?",
   "faq.items.7.a": "Eine Software für Bauträger bündelt die Steuerung einer Projektentwicklung: Bilanz, Vertragsverfolgung, Bauzeitplanung, Dokumente und Vertrieb, mit integrierten KI-Agenten. BeForBuild ersetzt Excel-Dateien und verstreute Tools durch eine einzige, für das Metier entwickelte Plattform.",
   "faq.items.8.q": "Warum von Excel zu einer Software für Bauträger wechseln?",
-  "faq.items.8.a": "Excel vervielfacht Dateien, Versionen und Fehlerrisiken. Ein dediziertes Tool vereint Bilanz, Verträge, Planung, Dokumente und Vertrieb in einer Basis, mit automatischen Warnungen und KI. Sie sparen Zeit und sichern Ihre Projekte ab."
+  "faq.items.8.a": "Excel vervielfacht Dateien, Versionen und Fehlerrisiken. Ein dediziertes Tool vereint Bilanz, Verträge, Planung, Dokumente und Vertrieb in einer Basis, mit automatischen Warnungen und KI. Sie sparen Zeit und sichern Ihre Projekte ab.",
+  "modules_section.links.0.text": "Sind Sie Immobilienhändler? Entdecken Sie unsere spezielle Seite für Ankauf-Verkauf.",
+  "modules_section.links.1.text": "Was ist eine Software für Bauträger? Entdecken Sie unseren vollständigen Leitfaden."
 }

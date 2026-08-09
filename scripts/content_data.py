@@ -406,10 +406,16 @@ HOME = {
     "modules_section": {
         "title": "5 modules métier pour la promotion immobilière",
         "desc": "Du bilan à la commercialisation : chaque étape de l'opération est couverte. Les modules fonctionnent ensemble sur une base de projets partagée.",
-        "link": {
-            "text": "Vous êtes marchand de biens ? Découvrez notre page dédiée à l'achat-revente.",
-            "href": "/marchand-de-biens",
-        },
+        "links": [
+            {
+                "text": "Vous êtes marchand de biens ? Découvrez notre page dédiée à l'achat-revente.",
+                "href": "/marchand-de-biens",
+            },
+            {
+                "text": "Qu'est-ce qu'un logiciel promoteur immobilier ? Découvrez notre guide complet.",
+                "href": "/logiciel-promoteur-immobilier",
+            },
+        ],
     },
     "ia": {
         "title": "Intelligence artificielle pour la promotion immobilière",
@@ -578,5 +584,39 @@ LANDINGS = [
         ],
         "cta_title": "Prêt à structurer votre activité d'achat-revente",
         "cta_desc": "Demandez une démonstration personnalisée et découvrez BeForBuild sur vos propres opérations : bilan, travaux, fiscalité et revente.",
+    },    {
+        "slug": "logiciel-promoteur-immobilier",
+        "title": "Logiciel Promoteur Immobilier : définition, fonctionnalités et tarifs | BeForBuild",
+        "meta": "Logiciel promoteur immobilier : bilan d'opération, suivi des contrats, planning de chantier, documents et commercialisation, avec agents IA. Fonctionnalités, tarifs et démo.",
+        "h1": "Logiciel promoteur immobilier : pilotez vos opérations de la conception à la commercialisation",
+        "lead": "Bilan, contrats, planning, documents, commercial : le logiciel promoteur immobilier BeForBuild réunit tout le pilotage de vos opérations dans une seule plateforme.",
+        "desc": "Un logiciel promoteur immobilier centralise la gestion d'une opération de promotion : le bilan financier, les contrats et marchés, le planning de chantier, les documents et la commercialisation. Conçu par un responsable de programme, BeForBuild remplace les fichiers Excel et les outils disjoints par une plateforme unique, enrichie d'agents IA.",
+        "pains_title": "Ce qu'un logiciel promoteur immobilier doit résoudre",
+        "pains": [
+            {"icon": "dollar", "title": "Des bilans fragiles sur Excel", "desc": "Chaque opération mérite un bilan fiable. Sur Excel, les formules cassent, les versions divergent et la marge réelle reste floue."},
+            {"icon": "file-text", "title": "Un suivi contractuel dispersé", "desc": "Marchés, avenants, ordres de service et facturation : sans outil dédié, les échéances s'oublient et la traçabilité manque."},
+            {"icon": "calendar-list", "title": "Des plannings jamais à jour", "desc": "Chaque intervenant a sa propre version du planning ; les retards se découvrent trop tard, en réunion de chantier."},
+            {"icon": "folder", "title": "Des documents éparpillés", "desc": "Emails, drive, classeurs : retrouver le bon document, la bonne version, prend des heures sur chaque opération."},
+        ],
+        "modules_title": "Les 5 modules du logiciel promoteur immobilier",
+        "modules_desc": "Tout le cycle de l'opération, du bilan à la commercialisation, dans une base de projets partagée.",
+        "highlights_title": "Ce que couvre un logiciel promoteur immobilier",
+        "highlights": [
+            {"icon": "dollar", "title": "Bilan d'opération et trésorerie", "desc": "Bilan promoteur structuré, trésorerie prévisionnelle, simulations et alertes de dépassement."},
+            {"icon": "file-text", "title": "Contrats et marchés", "desc": "Suivi des contrats, avenants, ordres de service et facturation, avec signatures électroniques."},
+            {"icon": "calendar-list", "title": "Planning de chantier", "desc": "Gantt interactif, jalons, dépendances, baselines et alertes automatiques."},
+            {"icon": "users", "title": "Documents, IA et commercialisation", "desc": "GED avec IA, recherche intelligente, grille de prix et CRM acquéreurs."},
+        ],
+        "faq_title": "Questions fréquentes · Logiciel promoteur immobilier",
+        "faqs": [
+            ["Qu'est-ce qu'un logiciel promoteur immobilier ?", "Un logiciel promoteur immobilier est un outil qui centralise le pilotage d'une opération de promotion : bilan financier, suivi des contrats et marchés, planning de chantier, gestion documentaire et commercialisation. BeForBuild réunit ces fonctions dans une plateforme unique, avec des agents IA intégrés."],
+            ["Quelles sont les fonctionnalités d'un logiciel promoteur immobilier ?", "Les fonctionnalités essentielles : bilan d'opération et trésorerie, suivi contractuel (contrats, avenants, OS/OF, signatures), planning de chantier (Gantt, jalons, alertes), gestion documentaire avec IA, et commercialisation (grille de prix, CRM acquéreurs)."],
+            ["Quel est le prix d'un logiciel promoteur immobilier ?", "BeForBuild propose un abonnement par projet en étude : offre découverte 1 € pour 7 jours, puis des forfaits Solo, Team et Pro à partir de 29 € TTC / mois par projet. Sans engagement."],
+            ["Un logiciel promoteur immobilier remplace-t-il Excel ?", "Oui, module par module. Votre bilan Excel devient le module Bilan, votre suivi de contrats devient le module Contrats, votre grille de prix devient le module Commercial. Vous importez vos données et migrez à votre rythme."],
+            ["À qui s'adresse un logiciel promoteur immobilier ?", "Aux promoteurs immobiliers de moins de 50 salariés : indépendants, PME et sociétés de promotion qui pilotent leurs opérations sur Excel et des outils disjoints."],
+        ],
+        "cta_title": "Prêt à piloter vos opérations avec un vrai logiciel promoteur immobilier ?",
+        "cta_desc": "Demandez une démonstration personnalisée et découvrez BeForBuild sur vos propres opérations : bilan, contrats, planning, documents et commercialisation.",
     },
+
 ]

@@ -1,0 +1,72 @@
+{
+  "title": "Software für Bauträger: Definition, Funktionen und Preise | BeForBuild",
+  "meta": "Software für Bauträger: Operationsbilanz, Vertragsverfolgung, Bauzeitplanung, Dokumente und Vertrieb, mit KI-Agenten. Funktionen, Preise und Demo.",
+  "h1": "Software für Bauträger: Steuern Sie Ihre Projekte von der Planung bis zum Vertrieb",
+  "lead": "Bilanz, Verträge, Planung, Dokumente, Vertrieb: Die Software für Bauträger von BeForBuild bündelt die gesamte Steuerung Ihrer Projekte in einer Plattform.",
+  "desc": "Eine Software für Bauträger zentralisiert die Steuerung einer Projektentwicklung: die Bilanz, Verträge und Leistungsbeschreibungen, die Bauzeitplanung, die Dokumente und den Vertrieb. Von einem Projektleiter entwickelt, ersetzt BeForBuild Excel-Dateien und verstreute Tools durch eine einzige, um KI-Agenten erweiterte Plattform.",
+  "pains_title": "Was eine Software für Bauträger lösen sollte",
+  "pains": [
+    {
+      "title": "Fragile Bilanzen in Excel",
+      "desc": "Jedes Projekt verdient eine zuverlässige Bilanz. In Excel brechen Formeln, Versionen weichen ab und die echte Marge bleibt unklar."
+    },
+    {
+      "title": "Verstreute Vertragsverfolgung",
+      "desc": "Verträge, Nachträge, Leistungsanordnungen und Abrechnung: Ohne ein dediziertes Tool werden Fristen verpasst und es fehlt an Nachvollziehbarkeit."
+    },
+    {
+      "title": "Nie aktuelle Zeitpläne",
+      "desc": "Jeder Beteiligte hat seine eigene Version des Zeitplans; Verzögerungen werden zu spät entdeckt, in der Baustellenbesprechung."
+    },
+    {
+      "title": "Verstreute Dokumente",
+      "desc": "E-Mails, Drive, Ordner: Das richtige Dokument, die richtige Version zu finden, dauert bei jedem Projekt Stunden."
+    }
+  ],
+  "modules_title": "Die 5 Module der Software für Bauträger",
+  "modules_desc": "Der gesamte Projektzyklus, von der Bilanz bis zum Vertrieb, auf einer gemeinsamen Projektbasis.",
+  "highlights_title": "Was eine Software für Bauträger abdeckt",
+  "highlights": [
+    {
+      "title": "Operationsbilanz und Liquidität",
+      "desc": "Strukturierte Bilanz, Liquiditätsprognose, Simulationen und Budget-Warnungen."
+    },
+    {
+      "title": "Verträge und Leistungsbeschreibungen",
+      "desc": "Verfolgung von Verträgen, Nachträgen, Leistungs- und Rechnungsanordnungen, mit elektronischen Signaturen."
+    },
+    {
+      "title": "Bauzeitplanung",
+      "desc": "Interaktives Gantt, Meilensteine, Abhängigkeiten, Baselines und automatische Warnungen."
+    },
+    {
+      "title": "Dokumente, KI und Vertrieb",
+      "desc": "Dokumentenverwaltung mit KI, intelligente Suche, Preistabelle und Käufer-CRM."
+    }
+  ],
+  "faq_title": "Häufig gestellte Fragen · Software für Bauträger",
+  "faqs": [
+    [
+      "Was ist eine Software für Bauträger?",
+      "Eine Software für Bauträger ist ein Werkzeug, das die Steuerung einer Projektentwicklung zentralisiert: Bilanz, Verfolgung von Verträgen und Leistungsbeschreibungen, Bauzeitplanung, Dokumentenverwaltung und Vertrieb. BeForBuild vereint diese Funktionen auf einer Plattform mit integrierten KI-Agenten."
+    ],
+    [
+      "Welche Funktionen hat eine Software für Bauträger?",
+      "Die wesentlichen Funktionen: Bilanz und Liquidität, Vertragsverfolgung (Verträge, Nachträge, OS/OF, Signaturen), Bauzeitplanung (Gantt, Meilensteine, Warnungen), Dokumentenverwaltung mit KI und Vertrieb (Preistabelle, Käufer-CRM)."
+    ],
+    [
+      "Was kostet eine Software für Bauträger?",
+      "BeForBuild bietet ein Abonnement pro Projekt in Studie: Entdeckungsangebot 1 € für 7 Tage, dann Tarife Solo, Team und Pro ab 29 € inkl. MwSt. / Monat pro Projekt. Ohne Verpflichtung."
+    ],
+    [
+      "Ersetzt eine Software für Bauträger Excel?",
+      "Ja, Modul für Modul. Ihre Excel-Bilanz wird zum Bilan-Modul, Ihre Vertragsverfolgung zum Contrats-Modul, Ihre Preistabelle zum Commercial-Modul. Sie importieren Ihre Daten und migrieren in Ihrem Tempo."
+    ],
+    [
+      "An wen richtet sich eine Software für Bauträger?",
+      "An Bauträger mit weniger als 50 Mitarbeitern: Selbstständige, KMU und Entwicklungsgesellschaften, die ihre Projekte mit Excel und verstreuten Tools verwalten."
+    ]
+  ],
+  "cta_title": "Bereit, Ihre Projekte mit einer echten Software für Bauträger zu steuern?",
+  "cta_desc": "Fordern Sie eine persönliche Demo an und entdecken Sie BeForBuild anhand Ihrer eigenen Projekte: Bilanz, Verträge, Planung, Dokumente und Vertrieb."
+}

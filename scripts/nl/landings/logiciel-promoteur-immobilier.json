@@ -1,0 +1,72 @@
+{
+  "title": "Software voor Projectontwikkelaars: definitie, functies en prijzen | BeForBuild",
+  "meta": "Software voor projectontwikkelaars: operatiebegroting, contractvolging, bouwplanning, documenten en commercialisering, met AI-agenten. Functies, prijzen en demo.",
+  "h1": "Software voor projectontwikkelaars: stuur uw projecten van ontwerp tot verkoop",
+  "lead": "Begroting, contracten, planning, documenten, verkoop: de software voor projectontwikkelaars van BeForBuild brengt alle sturing van uw projecten samen op één platform.",
+  "desc": "Software voor projectontwikkelaars centraliseert de sturing van een vastgoedontwikkelingsproject: de begroting, contracten en lastenboeken, de bouwplanning, de documenten en de commercialisering. Ontworpen door een projectleider, vervangt BeForBuild Excel-bestanden en losse tools door één platform, verrijkt met AI-agenten.",
+  "pains_title": "Wat software voor projectontwikkelaars moet oplossen",
+  "pains": [
+    {
+      "title": "Fragiele begrotingen in Excel",
+      "desc": "Elk project verdient een betrouwbare begroting. In Excel breken formules, wijken versies af en blijft de echte marge onduidelijk."
+    },
+    {
+      "title": "Verspreide contractvolging",
+      "desc": "Contracten, meerwerken, opdrachtorders en facturatie: zonder dedicated tool worden deadlines gemist en ontbreekt traceerbaarheid."
+    },
+    {
+      "title": "Planningen die nooit actueel zijn",
+      "desc": "Elke betrokkene heeft zijn eigen versie van de planning; vertragingen worden te laat ontdekt, op de bouwvergadering."
+    },
+    {
+      "title": "Verspreide documenten",
+      "desc": "E-mails, Drive, mappen: het juiste document, de juiste versie vinden duurt uren bij elk project."
+    }
+  ],
+  "modules_title": "De 5 modules van software voor projectontwikkelaars",
+  "modules_desc": "De volledige projectcyclus, van begroting tot verkoop, op een gedeelde projectbasis.",
+  "highlights_title": "Wat software voor projectontwikkelaars dekt",
+  "highlights": [
+    {
+      "title": "Operatiebegroting en cashflow",
+      "desc": "Gestructureerde begroting, cashflowprognose, simulaties en budgetwaarschuwingen."
+    },
+    {
+      "title": "Contracten en lastenboeken",
+      "desc": "Volging van contracten, meerwerken, opdracht- en facturatieopdrachten, met elektronische handtekeningen."
+    },
+    {
+      "title": "Bouwplanning",
+      "desc": "Interactieve Gantt, mijlpalen, afhankelijkheden, baselines en automatische waarschuwingen."
+    },
+    {
+      "title": "Documenten, AI en verkoop",
+      "desc": "Documentbeheer met AI, intelligent zoeken, prijstabel en kopers-CRM."
+    }
+  ],
+  "faq_title": "Veelgestelde vragen · Software voor projectontwikkelaars",
+  "faqs": [
+    [
+      "Wat is software voor projectontwikkelaars?",
+      "Software voor projectontwikkelaars is een tool die de sturing van een vastgoedontwikkelingsproject centraliseert: begroting, volging van contracten en lastenboeken, bouwplanning, documentbeheer en commercialisering. BeForBuild brengt deze functies samen op één platform met geïntegreerde AI-agenten."
+    ],
+    [
+      "Welke functies heeft software voor projectontwikkelaars?",
+      "De essentiële functies: begroting en cashflow, contractvolging (contracten, meerwerken, OS/OF, handtekeningen), bouwplanning (Gantt, mijlpalen, waarschuwingen), documentbeheer met AI en verkoop (prijstabel, kopers-CRM)."
+    ],
+    [
+      "Wat kost software voor projectontwikkelaars?",
+      "BeForBuild biedt een abonnement per project in studie: kennismakingsaanbod €1 voor 7 dagen, daarna abonnementen Solo, Team en Pro vanaf €29 incl. btw / maand per project. Zonder verplichting."
+    ],
+    [
+      "Vervangt software voor projectontwikkelaars Excel?",
+      "Ja, module per module. Uw Excel-begroting wordt de Bilan-module, uw contractvolging de Contrats-module, uw prijstabel de Commercial-module. U importeert uw gegevens en migreert op uw tempo."
+    ],
+    [
+      "Voor wie is software voor projectontwikkelaars bedoeld?",
+      "Voor projectontwikkelaars met minder dan 50 werknemers: zelfstandigen, kmo's en ontwikkelingsmaatschappijen die hun projecten beheren met Excel en losse tools."
+    ]
+  ],
+  "cta_title": "Klaar om uw projecten te sturen met echte software voor projectontwikkelaars?",
+  "cta_desc": "Vraag een persoonlijke demo aan en ontdek BeForBuild op uw eigen projecten: begroting, contracten, planning, documenten en verkoop."
+}

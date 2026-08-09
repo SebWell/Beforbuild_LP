@@ -144,7 +144,6 @@
   "contact.desc": "Book a personalised demonstration. 5 modules, built-in AI, electronic signature.",
   "contact.cta_demo": "Request a demo",
   "contact.cta_contact": "Contact us",
-  "modules_section.link.text": "Are you a property flipper? Discover our dedicated page for buy-renovate-resell.",
   "api.docs_note": "Full API and MCP documentation is available directly in the application.",
   "collaboration.title": "Built for teamwork",
   "collaboration.desc": "Your projects involve teams and stakeholders: each person gets exactly the access they need.",
@@ -167,5 +166,7 @@
   "faq.items.7.q": "What is property developer software?",
   "faq.items.7.a": "Property developer software centralises the management of a development project: financial plan, contract tracking, construction schedule, documents and sales, with built-in AI agents. BeForBuild replaces Excel files and scattered tools with a single platform built for the trade.",
   "faq.items.8.q": "Why switch from Excel to property developer software?",
-  "faq.items.8.a": "Excel multiplies files, versions and error risks. A dedicated tool brings the financial plan, contracts, schedule, documents and sales together in a single base, with automatic alerts and AI. You save time and secure your projects."
+  "faq.items.8.a": "Excel multiplies files, versions and error risks. A dedicated tool brings the financial plan, contracts, schedule, documents and sales together in a single base, with automatic alerts and AI. You save time and secure your projects.",
+  "modules_section.links.0.text": "Are you a property flipper? Discover our dedicated page for buy-renovate-resell.",
+  "modules_section.links.1.text": "What is property developer software? Discover our complete guide."
 }

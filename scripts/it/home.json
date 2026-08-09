@@ -144,7 +144,6 @@
   "contact.desc": "Prenotate una dimostrazione personalizzata. 5 moduli, IA integrata, firma elettronica.",
   "contact.cta_demo": "Richiedi una demo",
   "contact.cta_contact": "Contattaci",
-  "modules_section.link.text": "Sei un marchand de biens? Scopri la nostra pagina dedicata all'acquisto-rivendita.",
   "api.docs_note": "Tutta la documentazione API e MCP è disponibile direttamente nell'applicazione.",
   "collaboration.title": "Pensata per lavorare in squadra",
   "collaboration.desc": "Le vostre operazioni coinvolgono team e soggetti: ognuno accede esattamente a ciò che deve vedere.",
@@ -167,5 +166,7 @@
   "faq.items.7.q": "Cos'è un software per promotori immobiliari?",
   "faq.items.7.a": "Un software per promotori immobiliari centralizza la gestione di un'operazione di promozione: bilancio, monitoraggio dei contratti, pianificazione del cantiere, documenti e commercializzazione, con agenti IA integrati. BeForBuild sostituisce i file Excel e gli strumenti scollegati con una piattaforma unica pensata per il mestiere.",
   "faq.items.8.q": "Perché passare da Excel a un software per promotori immobiliari?",
-  "faq.items.8.a": "Excel moltiplica file, versioni e rischi di errore. Uno strumento dedicato riunisce bilancio, contratti, pianificazione, documenti e vendite in un'unica base, con alert automatici e IA. Risparmiate tempo e mettete in sicurezza le vostre operazioni."
+  "faq.items.8.a": "Excel moltiplica file, versioni e rischi di errore. Uno strumento dedicato riunisce bilancio, contratti, pianificazione, documenti e vendite in un'unica base, con alert automatici e IA. Risparmiate tempo e mettete in sicurezza le vostre operazioni.",
+  "modules_section.links.0.text": "Sei un marchand de biens? Scopri la nostra pagina dedicata all'acquisto-rivendita.",
+  "modules_section.links.1.text": "Cos'è un software per promotori immobiliari? Scopri la nostra guida completa."
 }

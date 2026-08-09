@@ -19,7 +19,7 @@ export type HomeData = {
     highlights: { label: string; value: string }[];
   };
   engagement: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
-  modules_section: { title: string; desc: string; link?: { text: string; href: string } };
+  modules_section: { title: string; desc: string; links?: { text: string; href: string }[] };
   ia: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   api: { title: string; desc: string; docs_note?: string; cards: { icon: string; title: string; desc: string }[] };
   collaboration: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
@@ -238,14 +238,17 @@ export function Home({
                 </a>
               ))}
             </div>
-            {d.modules_section.link ? (
-              <p style={{ textAlign: "center", marginTop: 32 }}>
-                <a
-                  href={p(d.modules_section.link.href)}
-                  style={{ color: "var(--brand-dark)", fontWeight: 600, textDecoration: "none" }}
-                >
-                  {d.modules_section.link.text}
-                </a>
+            {d.modules_section.links && d.modules_section.links.length ? (
+              <p style={{ textAlign: "center", marginTop: 32, display: "flex", flexDirection: "column", gap: 6 }}>
+                {d.modules_section.links.map((l, i) => (
+                  <a
+                    key={i}
+                    href={p(l.href)}
+                    style={{ color: "var(--brand-dark)", fontWeight: 600, textDecoration: "none" }}
+                  >
+                    {l.text}
+                  </a>
+                ))}
               </p>
             ) : null}
           </div>

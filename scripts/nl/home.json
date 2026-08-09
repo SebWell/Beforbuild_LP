@@ -144,7 +144,6 @@
   "contact.desc": "Plan een persoonlijke demonstratie. 5 modules, geïntegreerde AI, elektronische handtekening.",
   "contact.cta_demo": "Demo aanvragen",
   "contact.cta_contact": "Contact opnemen",
-  "modules_section.link.text": "Bent u onroerendgoedhandelaar? Ontdek onze speciale pagina voor aan- en verkoop.",
   "api.docs_note": "De volledige API- en MCP-documentatie is rechtstreeks in de applicatie beschikbaar.",
   "collaboration.title": "Ontworpen om samen te werken",
   "collaboration.desc": "Uw projecten betrekken teams en betrokkenen: iedereen krijgt precies de toegang die hij nodig heeft.",
@@ -167,5 +166,7 @@
   "faq.items.7.q": "Wat is software voor projectontwikkelaars?",
   "faq.items.7.a": "Software voor projectontwikkelaars centraliseert de sturing van een vastgoedontwikkelingsproject: begroting, contractvolging, bouwplanning, documenten en commercialisering, met geïntegreerde AI-agenten. BeForBuild vervangt Excel-bestanden en losse tools door één platform dat voor het vak is ontwikkeld.",
   "faq.items.8.q": "Waarom overstappen van Excel naar software voor projectontwikkelaars?",
-  "faq.items.8.a": "Excel vermenigvuldigt bestanden, versies en foutrisico's. Een dedicated tool brengt begroting, contracten, planning, documenten en verkopen samen in één basis, met automatische waarschuwingen en AI. U bespaart tijd en beveiligt uw projecten."
+  "faq.items.8.a": "Excel vermenigvuldigt bestanden, versies en foutrisico's. Een dedicated tool brengt begroting, contracten, planning, documenten en verkopen samen in één basis, met automatische waarschuwingen en AI. U bespaart tijd en beveiligt uw projecten.",
+  "modules_section.links.0.text": "Bent u onroerendgoedhandelaar? Ontdek onze speciale pagina voor aan- en verkoop.",
+  "modules_section.links.1.text": "Wat is software voor projectontwikkelaars? Ontdek onze volledige gids."
 }
