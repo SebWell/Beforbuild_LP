@@ -4,7 +4,7 @@ import { loadHome, loadModuleCards, loadPrices, loadSettings } from "@/lib/db";
 import { NavBar } from "@/components/nav-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { Home, type HomeData } from "@/components/home";
-import { getDict, OG_LOCALE, type Lang } from "@/lib/i18n";
+import { getDict, OG_LOCALE, withLang, type Lang } from "@/lib/i18n";
 import { SITE_URL, LINKS, COMPANY } from "@/lib/site";
 
 // Page d'accueil (partagée entre FR et les groupes /en /es /it /de /nl).
@@ -51,10 +51,10 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
           description: dict.aggregate_offer_desc,
           url: `${SITE_URL}/#pricing`,
           offers: [
-            { "@type": "Offer", name: discoveryName, price: String(prices.get("discovery")?.amount ?? 1), priceCurrency: "EUR", description: dict.offer_discovery_desc, url: LINKS.registerDiscovery },
-            { "@type": "Offer", name: offerName(0), price: String(prices.get("solo")?.amount ?? 29), priceCurrency: "EUR", description: dict.offer_solo_desc, url: LINKS.registerSolo },
-            { "@type": "Offer", name: offerName(1), price: String(prices.get("team")?.amount ?? 69), priceCurrency: "EUR", description: dict.offer_team_desc, url: LINKS.registerTeam },
-            { "@type": "Offer", name: offerName(2), price: String(prices.get("pro")?.amount ?? 199), priceCurrency: "EUR", description: dict.offer_pro_desc, url: LINKS.registerPro },
+            { "@type": "Offer", name: discoveryName, price: String(prices.get("discovery")?.amount ?? 1), priceCurrency: "EUR", description: dict.offer_discovery_desc, url: withLang(LINKS.registerDiscovery, lang) },
+            { "@type": "Offer", name: offerName(0), price: String(prices.get("solo")?.amount ?? 29), priceCurrency: "EUR", description: dict.offer_solo_desc, url: withLang(LINKS.registerSolo, lang) },
+            { "@type": "Offer", name: offerName(1), price: String(prices.get("team")?.amount ?? 69), priceCurrency: "EUR", description: dict.offer_team_desc, url: withLang(LINKS.registerTeam, lang) },
+            { "@type": "Offer", name: offerName(2), price: String(prices.get("pro")?.amount ?? 199), priceCurrency: "EUR", description: dict.offer_pro_desc, url: withLang(LINKS.registerPro, lang) },
           ],
         },
         featureList: modules.map((m) => `${m.name} : ${m.subtitle}`),

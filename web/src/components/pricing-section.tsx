@@ -2,6 +2,7 @@
 
 import { useState, type JSX } from "react";
 import { Icon } from "@/components/icons";
+import { withLang, type Lang } from "@/lib/i18n";
 
 // Section pricing (offre découverte + toggle mensuel/annuel + 3 tiers).
 // Reproduit exactement le comportement de l'ancien site (swap prix + href).
@@ -26,6 +27,7 @@ export function PricingSection({
   periodLabelAnnual,
   discountLabel,
   periodSuffix,
+  lang,
 }: {
   pricing: {
     header_title: string;
@@ -40,6 +42,7 @@ export function PricingSection({
   periodLabelAnnual: string;
   discountLabel: string;
   periodSuffix: string;
+  lang: Lang;
 }): JSX.Element {
   const [period, setPeriod] = useState<"monthly" | "annual">("monthly");
 
@@ -66,7 +69,7 @@ export function PricingSection({
             />
             <p className="pricing-discovery-desc">{pricing.discovery.desc}</p>
           </div>
-          <a href={pricing.discovery.href} className="btn-primary">
+          <a href={withLang(pricing.discovery.href, lang)} className="btn-primary">
             {pricing.discovery.cta}
             <Icon name="arrow-right" size={14} />
           </a>
@@ -121,7 +124,7 @@ export function PricingSection({
                 </div>
                 <div className="pricing-cta">
                   <a
-                    href={`https://app.beforbuild.com/register?tier=${tier.key}&period=${period}`}
+                    href={withLang(`https://app.beforbuild.com/register?tier=${tier.key}&period=${period}`, lang)}
                     className={tier.highlighted ? "btn-primary" : "btn-outline"}
                     style={{ width: "100%", justifyContent: "center" }}
                   >

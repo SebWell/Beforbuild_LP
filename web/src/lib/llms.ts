@@ -1,6 +1,6 @@
 import { loadLandingRefs, loadModuleCards, loadHome } from "@/lib/db";
 import { SITE_URL, LINKS } from "@/lib/site";
-import { type Lang } from "@/lib/i18n";
+import { withLang, type Lang } from "@/lib/i18n";
 
 // Corpus GEO (/llms.txt) généré au runtime depuis D1, par langue.
 // Les libellés statiques sont localisés ; modules + tarification viennent de D1
@@ -314,7 +314,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     modules: names,
     api: LINKS.api,
     mcp: LINKS.mcp,
-    solo: LINKS.registerSolo,
+    solo: withLang(LINKS.registerSolo, lang),
     cal: LINKS.cal,
   };
 
@@ -333,7 +333,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     disclaimer?: string;
   };
   const disc = pricing.discovery ?? {};
-  const discoveryLine = `- **${disc.eyebrow ?? "Discovery"}** — ${stripHtml(disc.title ?? "")}. ${disc.desc ?? ""} Inscription : ${disc.href ?? LINKS.registerDiscovery}`;
+  const discoveryLine = `- **${disc.eyebrow ?? "Discovery"}** — ${stripHtml(disc.title ?? "")}. ${disc.desc ?? ""} Inscription : ${withLang(disc.href ?? LINKS.registerDiscovery, lang)}`;
   const tierLines = (pricing.tiers ?? []).map(
     (t) =>
       `- **${t.name ?? ""}** — ${t.price_monthly ?? ""} ${d.price_suffix}. ${t.tagline ?? ""}. ${(t.includes ?? []).join(", ")}.`,
@@ -353,7 +353,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     `- ${d.fondateur} : Sébastien Mignot`,
     `- ${d.email} : ${LINKS.email}`,
     `- ${d.site} : ${SITE_URL}`,
-    `- ${d.app} : ${LINKS.app}`,
+    `- ${d.app} : ${withLang(LINKS.app, lang)}`,
     "",
     d.positionnement,
     "",
@@ -406,7 +406,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     d.liens,
     "",
     `- [${d.lien_site}](${SITE_URL})`,
-    `- [${d.lien_app}](${LINKS.app})`,
+    `- [${d.lien_app}](${withLang(LINKS.app, lang)})`,
     `- [${d.lien_mcp}](${LINKS.mcpHealth})`,
     `- [${d.lien_api}](${LINKS.api})`,
     `- [${d.lien_cal}](${LINKS.cal})`,

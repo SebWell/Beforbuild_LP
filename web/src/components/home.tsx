@@ -301,6 +301,7 @@ export function Home({
         periodLabelAnnual={dict.pricing_annual}
         discountLabel={dict.pricing_discount}
         periodSuffix={dict.pricing_suffix}
+        lang={lang}
       />
 
       {/* FAQ */}

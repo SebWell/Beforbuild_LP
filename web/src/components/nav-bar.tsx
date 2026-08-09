@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type JSX } from "react";
 import { Icon } from "@/components/icons";
-import { localizedPath, LANG_NAME, LANG_COOKIE, type Lang } from "@/lib/i18n";
+import { localizedPath, LANG_NAME, LANG_COOKIE, withLang, type Lang } from "@/lib/i18n";
 
 export function NavBar({
   navLinks,
@@ -71,7 +71,7 @@ export function NavBar({
               </div>
             </li>
             <li>
-              <a href={ctaHref} className="navbar-cta">
+              <a href={withLang(ctaHref, lang)} className="navbar-cta">
                 {ctaLabel}
               </a>
             </li>
@@ -102,7 +102,7 @@ export function NavBar({
             </select>
             <Icon name="chevron" size={14} />
           </div>
-          <a href={ctaHref} className="navbar-cta" onClick={() => setOpen(false)}>
+          <a href={withLang(ctaHref, lang)} className="navbar-cta" onClick={() => setOpen(false)}>
             {ctaLabel}
           </a>
         </div>

@@ -63,6 +63,13 @@ export function languageAlternates(siteUrl: string, path: string): Record<string
   return out;
 }
 
+/** Ajoute le paramètre langue à une URL vers l'app (ex. ?lang=en). FR = défaut, pas de param. */
+export function withLang(url: string, lang: Lang): string {
+  if (lang === "fr") return url;
+  const sep = url.includes("?") ? "&" : "?";
+  return `${url}${sep}lang=${lang}`;
+}
+
 /** Mappe un chemin entrant (`/en/...`) vers le chemin neutre + la langue. */
 export function stripLangPrefix(pathname: string): { lang: Lang; path: string } {
   for (const lang of LANGS) {
