@@ -3,6 +3,7 @@ export const SITE_URL = "https://beforbuild.com";
 export const LINKS = {
   site: "https://beforbuild.com",
   app: "https://app.beforbuild.com",
+  register: "https://app.beforbuild.com/register",
   cal: "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
   calEn: "https://cal.com/sebastien-mignot/discovery-appointment-with-beforbuild.com",
   email: "contact@beforbuild.com",

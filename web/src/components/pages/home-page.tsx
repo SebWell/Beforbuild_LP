@@ -120,8 +120,8 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
       />
       <NavBar
         navLinks={nav.links ?? []}
-        ctaLabel={nav.cta ?? dict.nav_cta}
-        ctaHref={LINKS.app}
+        ctaLabel={dict.nav_cta}
+        loginLabel={dict.nav_login}
         path="/"
         lang={lang}
         logoAlt={d.hero?.photo_alt ?? "BeForBuild - Logiciel promoteur immobilier"}

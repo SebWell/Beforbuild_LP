@@ -60,8 +60,8 @@ export async function LandingSlugPage({
       />
       <NavBar
         navLinks={nav.links ?? []}
-        ctaLabel={nav.cta ?? dict.nav_cta}
-        ctaHref={LINKS.app}
+        ctaLabel={dict.nav_cta}
+        loginLabel={dict.nav_login}
         path={d.path}
         lang={lang}
         logoAlt="BeForBuild - Logiciel promoteur immobilier"

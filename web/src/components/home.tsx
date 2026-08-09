@@ -5,7 +5,7 @@ import { PricingSection } from "@/components/pricing-section";
 import { Icon } from "@/components/icons";
 import { TeaserVideo } from "@/components/teaser-video";
 import type { ModuleCard } from "@/lib/db";
-import { localizedPath, type Lang, type Dict } from "@/lib/i18n";
+import { localizedPath, withLang, type Lang, type Dict } from "@/lib/i18n";
 import { LINKS, calFor } from "@/lib/site";
 
 export type HomeData = {
@@ -71,7 +71,11 @@ export function Home({
               <p className="hero-subtitle">{d.hero.subtitle}</p>
               <p className="hero-desc">{d.hero.desc}</p>
               <div className="hero-btns">
-                <a href={calFor(lang)} className="btn-primary">
+                <a href={withLang(LINKS.register, lang)} className="btn-primary">
+                  {dict.nav_cta}
+                  <Icon name="arrow-right" size={14} />
+                </a>
+                <a href={calFor(lang)} className="btn-outline">
                   {d.hero.cta_demo}
                   <Icon name="arrow-right" size={14} />
                 </a>
@@ -326,7 +330,11 @@ export function Home({
               <h2 className="cta-title">{d.contact.title}</h2>
               <p className="cta-desc">{d.contact.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={calFor(lang)} className="btn-primary">
+                <a href={withLang(LINKS.register, lang)} className="btn-primary">
+                  {dict.nav_cta}
+                  <Icon name="arrow-right" size={14} />
+                </a>
+                <a href={calFor(lang)} className="btn-outline btn-outline-light">
                   {d.contact.cta_demo}
                   <Icon name="arrow-right" size={14} />
                 </a>

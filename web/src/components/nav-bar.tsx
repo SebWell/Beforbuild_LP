@@ -3,18 +3,19 @@
 import { useEffect, useRef, useState, type JSX } from "react";
 import { Icon } from "@/components/icons";
 import { localizedPath, LANG_NAME, LANG_COOKIE, withLang, type Lang } from "@/lib/i18n";
+import { LINKS } from "@/lib/site";
 
 export function NavBar({
   navLinks,
   ctaLabel,
-  ctaHref,
+  loginLabel,
   path,
   lang,
   logoAlt,
 }: {
   navLinks: [string, string][];
   ctaLabel: string;
-  ctaHref: string;
+  loginLabel: string;
   path: string;
   lang: Lang;
   logoAlt: string;
@@ -22,6 +23,9 @@ export function NavBar({
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navRef = useRef<HTMLElement>(null);
+
+  const signupHref = withLang(LINKS.register, lang);
+  const loginHref = withLang(LINKS.app, lang);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -71,7 +75,10 @@ export function NavBar({
               </div>
             </li>
             <li>
-              <a href={withLang(ctaHref, lang)} className="navbar-cta">
+              <a href={loginHref}>{loginLabel}</a>
+            </li>
+            <li>
+              <a href={signupHref} className="navbar-cta">
                 {ctaLabel}
               </a>
             </li>
@@ -102,7 +109,10 @@ export function NavBar({
             </select>
             <Icon name="chevron" size={14} />
           </div>
-          <a href={withLang(ctaHref, lang)} className="navbar-cta" onClick={() => setOpen(false)}>
+          <a href={loginHref} onClick={() => setOpen(false)}>
+            {loginLabel}
+          </a>
+          <a href={signupHref} className="navbar-cta" onClick={() => setOpen(false)}>
             {ctaLabel}
           </a>
         </div>
