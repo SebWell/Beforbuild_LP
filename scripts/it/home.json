@@ -163,5 +163,9 @@
   "engagement.cards.2.title": "Impegno dei lavori",
   "engagement.cards.2.desc": "I lotti vengono impegnati tramite contratti, controllati dagli stati avanzamento e dalla pianificazione, in tempo reale. Nessuno sforamento passa inosservato.",
   "engagement.cards.3.title": "Zero costi non controllati",
-  "engagement.cards.3.desc": "Nessun costo aggiuntivo viene impegnato finché non sono eliminati i rischi delle prime fasi. Il budget iniziale resta protetto."
+  "engagement.cards.3.desc": "Nessun costo aggiuntivo viene impegnato finché non sono eliminati i rischi delle prime fasi. Il budget iniziale resta protetto.",
+  "faq.items.7.q": "Cos'è un software per promotori immobiliari?",
+  "faq.items.7.a": "Un software per promotori immobiliari centralizza la gestione di un'operazione di promozione: bilancio, monitoraggio dei contratti, pianificazione del cantiere, documenti e commercializzazione, con agenti IA integrati. BeForBuild sostituisce i file Excel e gli strumenti scollegati con una piattaforma unica pensata per il mestiere.",
+  "faq.items.8.q": "Perché passare da Excel a un software per promotori immobiliari?",
+  "faq.items.8.a": "Excel moltiplica file, versioni e rischi di errore. Uno strumento dedicato riunisce bilancio, contratti, pianificazione, documenti e vendite in un'unica base, con alert automatici e IA. Risparmiate tempo e mettete in sicurezza le vostre operazioni."
 }

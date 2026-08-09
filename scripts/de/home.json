@@ -163,5 +163,9 @@
   "engagement.cards.2.title": "Bauverpflichtungen",
   "engagement.cards.2.desc": "Die Gewerke werden über Verträge verpflichtet, über Baufortschrittsmeldungen und den Zeitplan in Echtzeit kontrolliert. Keine Überschreitung bleibt unbemerkt.",
   "engagement.cards.3.title": "Keine unkontrollierten Kosten",
-  "engagement.cards.3.desc": "Es werden keine Zusatzkosten verpflichtet, bis die Risiken der ersten Phasen beseitigt sind. Ihr Startbudget bleibt geschützt."
+  "engagement.cards.3.desc": "Es werden keine Zusatzkosten verpflichtet, bis die Risiken der ersten Phasen beseitigt sind. Ihr Startbudget bleibt geschützt.",
+  "faq.items.7.q": "Was ist eine Software für Bauträger?",
+  "faq.items.7.a": "Eine Software für Bauträger bündelt die Steuerung einer Projektentwicklung: Bilanz, Vertragsverfolgung, Bauzeitplanung, Dokumente und Vertrieb, mit integrierten KI-Agenten. BeForBuild ersetzt Excel-Dateien und verstreute Tools durch eine einzige, für das Metier entwickelte Plattform.",
+  "faq.items.8.q": "Warum von Excel zu einer Software für Bauträger wechseln?",
+  "faq.items.8.a": "Excel vervielfacht Dateien, Versionen und Fehlerrisiken. Ein dediziertes Tool vereint Bilanz, Verträge, Planung, Dokumente und Vertrieb in einer Basis, mit automatischen Warnungen und KI. Sie sparen Zeit und sichern Ihre Projekte ab."
 }

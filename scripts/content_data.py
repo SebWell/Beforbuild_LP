@@ -344,9 +344,9 @@ SETTINGS = {
 
 # ── Home (blob unique, section_key='home') ────────────────────────────────────
 HOME = {
-    "title": "Logiciel Promoteur Immobilier & Agents IA",
+    "title": "Logiciel Promoteur Immobilier : gestion d'opérations et agents IA",
     "meta_desc": "Logiciel promoteur immobilier avec agents IA intégrés : Bilan, Contrats, Planning, Documents, Commercial. Signature électronique. Demandez une démo.",
-    "og_title": "Logiciel Promoteur Immobilier & Agents IA",
+    "og_title": "Logiciel Promoteur Immobilier : gestion d'opérations et agents IA",
     "og_desc": "Logiciel promoteur immobilier avec agents IA. 5 modules métier, signature électronique. Demandez une démo.",
     "theme_color": "#171717",
     "hero": {
@@ -530,6 +530,8 @@ HOME = {
             {"q": "Mes données sont-elles sécurisées ?", "a": "Oui. Serveurs hébergés en Europe, base de données PostgreSQL avec isolation par utilisateur (Row Level Security), chiffrement HTTPS et headers de sécurité stricts. Chaque promoteur n'accède qu'à ses propres données. Vos données restent les vôtres."},
             {"q": "Puis-je utiliser un seul module ?", "a": "Oui. Les 5 modules sont tous inclus dans l'abonnement, mais vous pouvez utiliser uniquement ceux dont vous avez besoin. Ils partagent la même base de projets, donc les données circulent naturellement entre eux quand vous les activez."},
             {"q": "Est-ce que ça remplace Excel ?", "a": "Oui, module par module. Votre bilan promoteur Excel devient le module <strong>Bilan</strong> avec formules automatiques et trésorerie en temps réel. Votre suivi de contrats devient le module <strong>Contrats</strong> avec alertes et signatures. Votre grille de prix Excel devient le module <strong>Commercial</strong> avec CRM acquéreurs. Migrez à votre rythme, un module à la fois."},
+            {"q": "Qu'est-ce qu'un logiciel promoteur immobilier ?", "a": "Un logiciel promoteur immobilier centralise le pilotage d'une opération de promotion : bilan financier, suivi des contrats, planning de chantier, documents et commercialisation, avec des agents IA intégrés. BeForBuild remplace les fichiers Excel et les outils disjoints par une plateforme unique pensée pour le métier."},
+            {"q": "Pourquoi passer d'Excel à un logiciel promoteur immobilier ?", "a": "Excel multiplie les fichiers, les versions et les risques d'erreur. Un logiciel dédié réunit bilan, contrats, planning, documents et ventes dans une base unique, avec alertes automatiques et IA. Vous gagnez du temps et sécurisez vos opérations."},
         ],
     },
     "contact": {

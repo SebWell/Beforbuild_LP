@@ -163,5 +163,9 @@
   "engagement.cards.2.title": "Works commitment",
   "engagement.cards.2.desc": "Works packages are committed through contracts, controlled by progress statements and the schedule, in real time. No overrun goes unnoticed.",
   "engagement.cards.3.title": "No unmanaged costs",
-  "engagement.cards.3.desc": "No extra costs are committed until the risks of the early phases have been eliminated. Your initial budget stays protected."
+  "engagement.cards.3.desc": "No extra costs are committed until the risks of the early phases have been eliminated. Your initial budget stays protected.",
+  "faq.items.7.q": "What is property developer software?",
+  "faq.items.7.a": "Property developer software centralises the management of a development project: financial plan, contract tracking, construction schedule, documents and sales, with built-in AI agents. BeForBuild replaces Excel files and scattered tools with a single platform built for the trade.",
+  "faq.items.8.q": "Why switch from Excel to property developer software?",
+  "faq.items.8.a": "Excel multiplies files, versions and error risks. A dedicated tool brings the financial plan, contracts, schedule, documents and sales together in a single base, with automatic alerts and AI. You save time and secure your projects."
 }

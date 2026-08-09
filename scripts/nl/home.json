@@ -163,5 +163,9 @@
   "engagement.cards.2.title": "Vastlegging van de werken",
   "engagement.cards.2.desc": "De loten worden via contracten vastgelegd, gecontroleerd door vorderingsstaten en de planning, in realtime. Geen overschrijding gaat onopgemerkt voorbij.",
   "engagement.cards.3.title": "Geen ongecontroleerde kosten",
-  "engagement.cards.3.desc": "Er worden geen extra kosten vastgelegd totdat de risico's van de eerste fasen zijn geëlimineerd. Uw startbudget blijft beschermd."
+  "engagement.cards.3.desc": "Er worden geen extra kosten vastgelegd totdat de risico's van de eerste fasen zijn geëlimineerd. Uw startbudget blijft beschermd.",
+  "faq.items.7.q": "Wat is software voor projectontwikkelaars?",
+  "faq.items.7.a": "Software voor projectontwikkelaars centraliseert de sturing van een vastgoedontwikkelingsproject: begroting, contractvolging, bouwplanning, documenten en commercialisering, met geïntegreerde AI-agenten. BeForBuild vervangt Excel-bestanden en losse tools door één platform dat voor het vak is ontwikkeld.",
+  "faq.items.8.q": "Waarom overstappen van Excel naar software voor projectontwikkelaars?",
+  "faq.items.8.a": "Excel vermenigvuldigt bestanden, versies en foutrisico's. Een dedicated tool brengt begroting, contracten, planning, documenten en verkopen samen in één basis, met automatische waarschuwingen en AI. U bespaart tijd en beveiligt uw projecten."
 }

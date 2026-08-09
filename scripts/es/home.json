@@ -163,5 +163,9 @@
   "engagement.cards.2.title": "Compromiso de las obras",
   "engagement.cards.2.desc": "Los lotes se comprometen mediante contratos, controlados por las certificaciones y la planificación, en tiempo real. Ninguna desviación pasa desapercibida.",
   "engagement.cards.3.title": "Cero gastos no controlados",
-  "engagement.cards.3.desc": "No se compromete ningún gasto adicional hasta eliminar los riesgos de las primeras fases. El presupuesto inicial queda protegido."
+  "engagement.cards.3.desc": "No se compromete ningún gasto adicional hasta eliminar los riesgos de las primeras fases. El presupuesto inicial queda protegido.",
+  "faq.items.7.q": "¿Qué es un software para promotores inmobiliarios?",
+  "faq.items.7.a": "Un software para promotores inmobiliarios centraliza el pilotaje de una operación de promoción: cuenta de resultados, seguimiento de contratos, planificación de obra, documentos y comercialización, con agentes IA integrados. BeForBuild sustituye los archivos Excel y las herramientas dispersas por una plataforma única pensada para el oficio.",
+  "faq.items.8.q": "¿Por qué pasar de Excel a un software para promotores inmobiliarios?",
+  "faq.items.8.a": "Excel multiplica los archivos, las versiones y los riesgos de error. Una herramienta dedicada reúne cuenta de resultados, contratos, planificación, documentos y ventas en una base única, con alertas automáticas e IA. Ahorra tiempo y asegura sus operaciones."
 }
