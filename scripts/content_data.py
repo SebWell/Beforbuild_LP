@@ -496,7 +496,7 @@ HOME = {
         ],
         "disclaimer": "Prix TTC par projet (TVA française 20 % incluse). Paiement sécurisé Stripe. Au-delà des quotas, des packs ponctuels sont disponibles à la demande (signatures, requêtes IA).",
         "custom": {
-            "text": "<strong>Plus de 10 projets actifs ou besoin d'un accompagnement dédié ?</strong> Bénéficiez automatiquement de remises jusqu'à -50 %, et discutons d'un onboarding sur mesure.",
+            "text": "<strong>Plus de 10 projets actifs ou besoin d'un accompagnement dédié ?</strong> Discutons d'un tarif et d'un onboarding adaptés à votre portefeuille.",
             "cta": "Parler à l'équipe",
         },
     },
