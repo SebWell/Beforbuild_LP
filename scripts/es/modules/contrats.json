@@ -1,0 +1,43 @@
+{
+  "title": "Gestión contractual para la promoción inmobiliaria | BeForBuild",
+  "meta": "Gestión contractual para promotores inmobiliarios. Seguimiento de contratos, fases, OS/OF, plantillas, cláusulas, firmas electrónicas. Solicite una demo.",
+  "h1": "Gestión contractual para la promoción inmobiliaria",
+  "subtitle": "Módulo Contrats · Gestión contractual",
+  "desc": "Gestione todo el ciclo de vida de sus contratos de promoción inmobiliaria: contratos de obra, modificados, órdenes de servicio, órdenes de facturación y firmas electrónicas. Desde el primer contrato marco hasta la recepción de las obras, cada vencimiento se sigue y cada documento se archiva.",
+  "features_section": {
+    "title": "Funcionalidades del módulo Contrats",
+    "desc": "Todo lo que un promotor inmobiliario necesita para estructurar su gestión contractual y asegurar cada etapa de sus operaciones."
+  },
+  "features": [
+    {"title": "Seguimiento de contratos, fases y modificados", "desc": "Centralice todos sus contratos de obra, de dirección de obra y prestaciones intelectuales en un panel único. Cada contrato se divide en fases con seguimiento del avance, importes comprometidos e historial completo de modificados. Mantiene una visión clara del estado contractual de cada operación."},
+    {"title": "Órdenes de servicio (OS) y facturación (OF)", "desc": "Emita sus órdenes de servicio en pocos clics: inicio de fase, suspensión, reanudación. Genere las órdenes de facturación asociadas con importes, retenciones de garantía y posibles penalizaciones. Cada OS y OF está sellado, firmado electrónicamente y vinculado al contrato correspondiente para una trazabilidad total."},
+    {"title": "Plantillas y cláusulas reutilizables", "desc": "Cree una biblioteca de plantillas de contratos y cláusulas tipo adaptadas a la promoción inmobiliaria: penalizaciones, resolución, garantía decenal, subcontratación. Monte sus contratos en minutos seleccionando las cláusulas pertinentes, sin partir de cero en cada operación."},
+    {"title": "Firma electrónica integrada", "desc": "Firme sus contratos, modificados y órdenes de servicio directamente desde la plataforma gracias a la firma electrónica integrada. Cada firmante recibe un enlace seguro, el estado de la firma se sigue en tiempo real y el documento firmado se archiva automáticamente en el expediente del proyecto."},
+    {"title": "Alertas de vencimientos", "desc": "No pierda ninguna fecha crítica: fin del período de preparación, vencimiento de fase, fecha límite de modificado, expiración de garantía. BeForBuild le envía alertas automáticas al acercarse cada vencimiento para que anticipe y actúe antes de que sea tarde."},
+    {"title": "Intervinientes y delegaciones", "desc": "Gestione todos los intervinientes de sus operaciones: director de obra, empresas, oficinas de estudio, controladores técnicos, subcontratistas. Asigne roles, defina delegaciones de firma y dé a cada interviniente un acceso seguro a los documentos que le conciernen."}
+  ],
+  "why": {
+    "title": "¿Por qué digitalizar su gestión contractual?",
+    "paragraphs": [
+      "En la promoción inmobiliaria, cada operación genera decenas de contratos, modificados, órdenes de servicio y facturas. La gestión manual (emails, correos, archivos dispersos) expone al promotor a riesgos mayores: vencimientos olvidados, modificados no formalizados, penalizaciones no aplicadas, litigios por falta de trazabilidad.",
+      "El módulo Contrats de BeForBuild centraliza toda la cadena contractual en una herramienta única: creación de contratos a partir de plantillas, división en fases, emisión de OS y OF, firma electrónica, seguimiento de vencimientos con alertas y gestión de intervinientes con delegaciones.",
+      "Resultado: asegura sus operaciones, ahorra tiempo en redacción y seguimiento, y cada colaborador dispone de una visión en tiempo real del estado contractual de cada proyecto. El módulo está conectado a Bilan para que cada compromiso contractual se refleje automáticamente en sus proyecciones financieras."
+    ]
+  },
+  "faq_title": "Preguntas frecuentes — Módulo Contrats",
+  "faqs": [
+    ["¿Cómo funciona la firma electrónica?", "BeForBuild integra una solución de firma electrónica directamente en la plataforma. Al crear un contrato, un modificado o una orden de servicio, puede enviarlo a la firma con un clic. Cada firmante recibe un enlace seguro por email, firma en línea y el documento firmado se archiva automáticamente en el proyecto."],
+    ["¿Puedo crear mis propias plantillas de contratos?", "Sí. Puede crear tantas plantillas como necesite: contratos de obra, de dirección de obra, CCAP, CCTP, etc. Cada plantilla se compone de cláusulas reutilizables que puede ensamblar libremente. Ahorra un tiempo considerable en redacción al no partir nunca de una página en blanco."],
+    ["¿Los compromisos contractuales están vinculados a la cuenta financiera?", "Sí. El módulo Contrats está conectado al módulo Bilan. Cada contrato firmado, modificado validado u orden de facturación emitida actualiza automáticamente los gastos comprometidos en la cuenta del proyecto. Dispone así de una visión financiera siempre actualizada, sin doble entrada."],
+    ["¿Cómo gestionar los intervinientes externos y las delegaciones?", "Puede invitar a cada interviniente (arquitecto, empresa, BET, OPC...) a la plataforma con un acceso restringido a los contratos y documentos que le conciernen. Las delegaciones de firma permiten definir quién puede firmar qué, con niveles de validación configurables según su organización."]
+  ],
+  "cta": {
+    "title": "Cero vencimientos olvidados",
+    "desc": "Solicite una demostración personalizada del módulo Contrats y descubra cómo BeForBuild puede asegurar toda su gestión contractual."
+  },
+  "card": {
+    "subtitle": "Gestión contractual",
+    "benefit": "Cero vencimientos olvidados. Trazabilidad completa.",
+    "features": ["Seguimiento de contratos, fases y modificados", "Órdenes de servicio (OS) y de facturación (OF)", "Plantillas y cláusulas reutilizables", "Firmas electrónicas"]
+  }
+}

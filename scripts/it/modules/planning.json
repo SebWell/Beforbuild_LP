@@ -1,0 +1,78 @@
+{
+  "title": "Pianificazione dei cantieri per promotori immobiliari | BeForBuild",
+  "meta": "Pianificazione dei cantieri per promotori immobiliari. Gantt interattivo, traguardi, dipendenze, baselines, alert automatici. Richiedi una demo.",
+  "h1": "Pianificazione dei cantieri per promotori immobiliari",
+  "subtitle": "Modulo Planning · Pianificazione e monitoraggio",
+  "desc": "Gestite i vostri cantieri con un diagramma di Gantt interattivo, traguardi chiari, dipendenze tra attività e baselines per misurare l'avanzamento reale. Alert automatici, modelli riutilizzabili e condivisione con tutti i soggetti: mantenete il controllo delle scadenze.",
+  "features_section": {
+    "title": "Funzionalità del modulo Planning",
+    "desc": "Tutto ciò che un promotore immobiliare serve per pianificare le proprie operazioni, monitorare l'avanzamento e anticipare i ritardi."
+  },
+  "features": [
+    {
+      "title": "Diagramma di Gantt interattivo",
+      "desc": "Visualizzate l'intera operazione in un Gantt interattivo: fasi, attività, durate e percorso critico. Spostate le barre con trascinamento, regolate le durate in tempo reale e ottenete una visione immediata del cantiere. Basta file MS Project che nessuno aggiorna."
+    },
+    {
+      "title": "Traguardi e dipendenze",
+      "desc": "Definite traguardi chiave (permesso definitivo, avvio fondazioni, copertura, consegna...) e collegate le attività con dipendenze fine-inizio, inizio-inizio o fine-fine. BeForBuild calcola automaticamente gli impatti a cascata: se un'attività slitta, vedete subito le conseguenze su tutta la pianificazione."
+    },
+    {
+      "title": "Baselines e confronto",
+      "desc": "Salvate baselines in ogni fase chiave del progetto e confrontate l'avanzamento reale con la pianificazione iniziale. Individuate a colpo d'occhio le derive, misurate gli scostamenti in giorni e documentate le cause dei ritardi. Uno strumento indispensabile per i report agli investitori e le riunioni di cantiere."
+    },
+    {
+      "title": "Alert di pianificazione automatici",
+      "desc": "Ricevete alert automatici quando un traguardo si avvicina, un'attività accumula ritardo o una dipendenza critica viene impattata. Configurate le soglie di allerta (G-7, G-3, G-1) e non scoprite più i ritardi in riunione di cantiere. Anticipate invece di subire."
+    },
+    {
+      "title": "Modelli di pianificazione",
+      "desc": "Create modelli di pianificazione tipo (residenza collettiva, lottizzazione, riqualificazione...) e applicali con un clic ai nuovi progetti. Risparmiate ore di inserimento e standardizzate le operazioni. Ogni modello è personalizzabile: aggiungete o togliete fasi secondo le specificità del progetto."
+    },
+    {
+      "title": "Sincronizzazione tra soggetti",
+      "desc": "Condividete la pianificazione in tempo reale con tutti i soggetti del progetto: architetto, studi tecnici, imprese, direttore lavori. Ognuno vede le attività che lo riguardano, le scadenze imminenti e l'avanzamento globale. Basta inviare PDF via email a ogni aggiornamento: tutti lavorano sulla stessa versione."
+    }
+  ],
+  "why": {
+    "title": "Perché sostituire Excel e MS Project?",
+    "paragraphs": [
+      "La maggior parte dei promotori immobiliari gestisce ancora la pianificazione su file Excel condivisi o licenze MS Project che solo il direttore tecnico padroneggia. Risultato: la pianificazione non è mai aggiornata, i soggetti lavorano su versioni obsolete e i ritardi vengono scoperti troppo tardi.",
+      "Il modulo Planning di BeForBuild è progettato specificamente per i promotori immobiliari: Gantt interattivo accessibile da qualsiasi browser, traguardi e dipendenze con calcolo automatico del percorso critico, baselines per misurare le derive, alert proattivi e condivisione istantanea con tutti i soggetti.",
+      "Risultato: controllate davvero le scadenze, ogni soggetto sa cosa consegnare e quando, e avete uno storico completo per i report. La pianificazione è collegata agli altri moduli: un ritardo in cantiere impatta automaticamente le previsioni di tesoreria nel modulo Bilan."
+    ]
+  },
+  "faq_title": "Domande frequenti — Modulo Planning",
+  "faqs": [
+    [
+      "Posso importare una pianificazione esistente da MS Project o Excel?",
+      "Sì. BeForBuild permette di importare le pianificazioni esistenti per non ripartire da zero. Ritrovate fasi, attività e traguardi direttamente nel Gantt interattivo, pronti per essere arricchiti con dipendenze e alert."
+    ],
+    [
+      "Come funzionano le baselines?",
+      "Una baseline è una foto della pianificazione in un dato momento. Potete salvarne quante ne servono (iniziale, post-permesso, post-avvio...). BeForBuild sovrappone baseline e pianificazione reale per visualizzare gli scostamenti in giorni su ogni attività e traguardo."
+    ],
+    [
+      "I soggetti esterni possono consultare la pianificazione?",
+      "Sì. Potete invitare i vostri soggetti (architetto, studi tecnici, imprese, direttore lavori) a consultare la pianificazione del progetto. Ognuno vede le attività che lo riguardano, i traguardi imminenti e l'avanzamento globale, senza accesso ai dati finanziari o contrattuali."
+    ],
+    [
+      "Il modulo Planning è collegato agli altri moduli?",
+      "Sì. La pianificazione è collegata al modulo Bilan (un ritardo in cantiere impatta le previsioni di tesoreria), al modulo Contrats (le fasi contrattuali sono sincronizzate con i traguardi di pianificazione) e al modulo Documents (i documenti di cantiere sono collegati alle fasi corrispondenti). I dati circolano tra i moduli per una visione unificata dell'operazione."
+    ]
+  ],
+  "cta": {
+    "title": "Condividete una pianificazione affidabile con tutti i soggetti",
+    "desc": "Richiedete una dimostrazione personalizzata del modulo Planning e scoprite come BeForBuild può trasformare la gestione dei vostri cantieri."
+  },
+  "card": {
+    "subtitle": "Pianificazione e monitoraggio",
+    "benefit": "Visione condivisa della pianificazione. Niente più traguardi dimenticati.",
+    "features": [
+      "Gantt interattivo con dipendenze",
+      "Traguardi e dipendenze",
+      "Baselines e confronto di versioni",
+      "Alert di pianificazione automatici"
+    ]
+  }
+}

@@ -1,2 +1,14 @@
-name = "beforbuild-lp"
-pages_build_output_dir = "."
+# Config wrangler racine : sert UNIQUEMENT aux migrations et au seed D1.
+#   - npm run cf:d1:migrate:remote   (applique migrations/*.sql)
+#   - npm run seed                   (scripts/seed_content.py -> wrangler d1 execute)
+# Le SITE est servi par le Worker dans web/ (voir web/wrangler.jsonc), pas ici.
+name = "beforbuild"
+compatibility_date = "2026-08-09"
+
+# D1 — base de contenu (products, home_sections, prices, settings)
+# Remplir database_id après : npm run cf:d1:create
+[[d1_databases]]
+binding = "DB"
+database_name = "beforbuild-content"
+database_id = "8d2f72f2-44c4-4672-9dff-a50dade7bba9"
+migrations_dir = "migrations"

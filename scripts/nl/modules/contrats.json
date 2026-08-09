@@ -1,0 +1,78 @@
+{
+  "title": "Contractbeheer voor de vastgoedontwikkeling | BeForBuild",
+  "meta": "Contractbeheer voor projectontwikkelaars. Contract-, fase- en OS/OF-volging, sjablonen, clausules, elektronische handtekeningen. Demo aanvragen.",
+  "h1": "Contractbeheer voor de vastgoedontwikkeling",
+  "subtitle": "Contrats-module · Contractbeheer",
+  "desc": "Beheer de volledige levenscyclus van uw vastgoedontwikkelingscontracten: bouwcontracten, meerwerken, opdrachtorders, facturatieopdrachten en elektronische handtekeningen. Van het eerste raamcontract tot de oplevering van de werken, elke deadline wordt opgevolgd en elk document wordt gearchiveerd.",
+  "features_section": {
+    "title": "Functies van de Contrats-module",
+    "desc": "Alles wat een projectontwikkelaar nodig heeft om zijn contractbeheer te structureren en elke stap van zijn projecten te beveiligen."
+  },
+  "features": [
+    {
+      "title": "Contract-, fase- en meerwerkvolging",
+      "desc": "Centraliseer al uw bouwcontracten, ontwerpcontracten en intellectuele prestaties in één dashboard. Elk contract wordt opgedeeld in fasen met voortgangsvolging, vastgelegde bedragen en volledige meerwerkshistoriek. U houdt een duidelijk beeld van de contractuele staat van elke operatie."
+    },
+    {
+      "title": "Opdrachtorders (OS) en facturatieopdrachten (OF)",
+      "desc": "Stel uw opdrachtorders op in enkele klikken: fasestart, opschorting, hervatting. Genereer de bijbehorende facturatieopdrachten met bedragen, waarborginhoudingen en eventuele boetes. Elke OS en OF wordt getimestampd, elektronisch ondertekend en gekoppeld aan het betreffende contract voor volledige traceerbaarheid."
+    },
+    {
+      "title": "Herbruikbare sjablonen en clausules",
+      "desc": "Bouw een bibliotheek van contractsjablonen en standaardclausules voor vastgoedontwikkeling: boete-, ontbindings-, wettelijke waarborg- en onderaannemingsclausules. Stel uw contracten in enkele minuten samen door de relevante clausules te selecteren, zonder bij elk project van nul te starten."
+    },
+    {
+      "title": "Geïntegreerde elektronische handtekening",
+      "desc": "Laat uw contracten, meerwerken en opdrachtorders rechtstreeks via het platform ondertekenen dankzij de geïntegreerde elektronische handtekening. Elke ondertekenaar ontvangt een beveiligde link, de ondertekeningsstatus wordt realtime gevolgd en het ondertekende document wordt automatisch gearchiveerd in het projectdossier."
+    },
+    {
+      "title": "Deadlinewaarschuwingen",
+      "desc": "Mis geen enkele kritieke datum meer: einde van de voorbereidingsperiode, fase-deadline, meerwerktermijn, verval van garantie. BeForBuild stuurt automatische waarschuwingen wanneer elke deadline nadert, zodat u anticipeert en handelt voordat het te laat is."
+    },
+    {
+      "title": "Betrokkenen en delegaties",
+      "desc": "Beheer alle betrokkenen van uw projecten: ontwerpleider, bedrijven, studiebureaus, keuringsorganismen, onderaannemers. Ken rollen toe, definieer ondertekeningsdelegaties en geef elke betrokkene een beveiligde toegang tot de documenten die hem betreffen."
+    }
+  ],
+  "why": {
+    "title": "Waarom uw contractbeheer digitaliseren?",
+    "paragraphs": [
+      "In vastgoedontwikkeling genereert elke operatie tientallen contracten, meerwerken, opdrachtorders en facturen. Het handmatige beheer — e-mails, brieven, verspreide bestanden — stelt de ontwikkelaar bloot aan grote risico's: vergeten deadlines, niet geformaliseerde meerwerken, niet toegepaste boetes, geschillen door gebrek aan traceerbaarheid.",
+      "De Contrats-module van BeForBuild centraliseert de volledige contractuele keten in één instrument: contractcreatie uit sjablonen, opsplitsing in fasen, uitgifte van OS en OF, elektronische handtekening, deadlinevolging met waarschuwingen en beheer van betrokkenen met delegaties.",
+      "Resultaat: u beveiligt uw projecten, bespaart tijd bij opmaak en opvolging, en elke medewerker heeft een realtime beeld van de contractuele staat van elk project. De module is verbonden met Bilan zodat elke contractuele verbintenis automatisch in uw financiële prognoses verschijnt."
+    ]
+  },
+  "faq_title": "Veelgestelde vragen — Contrats-module",
+  "faqs": [
+    [
+      "Hoe werkt de elektronische handtekening?",
+      "BeForBuild integreert een elektronische handtekeningoplossing rechtstreeks in het platform. Wanneer u een contract, meerwerk of opdrachtorder maakt, kunt u het met één klik ter ondertekening verzenden. Elke ondertekenaar ontvangt een beveiligde link per e-mail, ondertekent online en het ondertekende document wordt automatisch gearchiveerd in het project."
+    ],
+    [
+      "Kan ik mijn eigen contractsjablonen maken?",
+      "Ja. U kunt zoveel sjablonen maken als nodig: bouwcontracten, ontwerpcontracten, CCAP, CCTP, enz. Elk sjabloon bestaat uit herbruikbare clausules die u vrij kunt samenstellen. U bespaart aanzienlijk veel tijd bij de opmaak doordat u nooit van een lege pagina start."
+    ],
+    [
+      "Zijn contractuele verbintenissen gekoppeld aan de financiële begroting?",
+      "Ja. De Contrats-module is verbonden met de Bilan-module. Elk ondertekend contract, gevalideerd meerwerk of uitgestuurde facturatieopdracht actualiseert automatisch de vastgelegde uitgaven in de projectbegroting. U hebt zo altijd een actueel financieel beeld, zonder dubbele invoer."
+    ],
+    [
+      "Hoe beheer ik externe betrokkenen en delegaties?",
+      "U kunt elke betrokkene (architect, bedrijf, studiebureau, OPC...) uitnodigen op het platform met beperkte toegang tot de contracten en documenten die hem betreffen. De ondertekeningsdelegaties bepalen wie wat kan ondertekenen, met configureerbare validatieniveaus volgens uw organisatie."
+    ]
+  ],
+  "cta": {
+    "title": "Geen enkele deadline vergeten",
+    "desc": "Vraag een persoonlijke demo van de Contrats-module aan en ontdek hoe BeForBuild uw volledige contractbeheer kan beveiligen."
+  },
+  "card": {
+    "subtitle": "Contractbeheer",
+    "benefit": "Geen enkele deadline vergeten. Volledige traceerbaarheid.",
+    "features": [
+      "Contract-, fase- en meerwerkvolging",
+      "Opdrachtorders (OS) en facturatieopdrachten (OF)",
+      "Herbruikbare sjablonen en clausules",
+      "Elektronische handtekeningen"
+    ]
+  }
+}

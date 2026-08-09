@@ -1,0 +1,78 @@
+{
+  "title": "Gestione contrattuale per la promozione immobiliare | BeForBuild",
+  "meta": "Gestione contrattuale per promotori immobiliari. Monitoraggio di contratti, fasi, OS/OF, modelli, clausole, firme elettroniche. Richiedi una demo.",
+  "h1": "Gestione contrattuale per la promozione immobiliare",
+  "subtitle": "Modulo Contrats · Gestione contrattuale",
+  "desc": "Gestite l'intero ciclo di vita dei vostri contratti di promozione immobiliare: contratti d'appalto, varianti, ordini di servizio, ordini di fatturazione e firme elettroniche. Dal primo contratto quadro alla consegna delle opere, ogni scadenza è monitorata e ogni documento è archiviato.",
+  "features_section": {
+    "title": "Funzionalità del modulo Contrats",
+    "desc": "Tutto ciò che un promotore immobiliare serve per strutturare la gestione contrattuale e proteggere ogni fase delle proprie operazioni."
+  },
+  "features": [
+    {
+      "title": "Monitoraggio di contratti, fasi e varianti",
+      "desc": "Centralizzate tutti i vostri contratti d'appalto, di direzione lavori e prestazioni intellettuali in un'unica dashboard. Ogni contratto è suddiviso in fasi con monitoraggio dell'avanzamento, importi impegnati e storico completo delle varianti. Mantenete una visione chiara dello stato contrattuale di ogni operazione."
+    },
+    {
+      "title": "Ordini di servizio (OS) e fatturazione (OF)",
+      "desc": "Emettete i vostri ordini di servizio in pochi clic: avvio di fase, sospensione, ripresa. Generate gli ordini di fatturazione associati con importi, ritenute di garanzia ed eventuali penali. Ogni OS e OF è datato, firmato elettronicamente e collegato al contratto corrispondente per una tracciabilità totale."
+    },
+    {
+      "title": "Modelli e clausole riutilizzabili",
+      "desc": "Create una libreria di modelli contrattuali e clausole tipo adattate alla promozione immobiliare: clausole di penale, di risoluzione, garanzia decennale, subappalto. Assemblate i vostri contratti in pochi minuti selezionando le clausole pertinenti, senza ripartire da zero a ogni operazione."
+    },
+    {
+      "title": "Firma elettronica integrata",
+      "desc": "Fate firmare i vostri contratti, varianti e ordini di servizio direttamente dalla piattaforma grazie alla firma elettronica integrata. Ogni firmatario riceve un link sicuro, lo stato della firma è monitorato in tempo reale e il documento firmato viene archiviato automaticamente nel fascicolo del progetto."
+    },
+    {
+      "title": "Alert di scadenza",
+      "desc": "Non perdete più alcuna data critica: fine del periodo di preparazione, scadenza di fase, termine per la variante, scadenza della garanzia. BeForBuild invia alert automatici all'avvicinarsi di ogni scadenza per anticipare e agire prima che sia troppo tardi."
+    },
+    {
+      "title": "Soggetti e deleghe",
+      "desc": "Gestite tutti i soggetti delle vostre operazioni: direttore lavori, imprese, studi tecnici, collaudatori, subappaltatori. Assegnate ruoli, definite deleghe di firma e date a ogni soggetto un accesso sicuro ai documenti che lo riguardano."
+    }
+  ],
+  "why": {
+    "title": "Perché digitalizzare la vostra gestione contrattuale?",
+    "paragraphs": [
+      "Nella promozione immobiliare, ogni operazione genera decine di contratti, varianti, ordini di servizio e fatture. La gestione manuale — email, raccomandate, file sparsi — espone il promotore a rischi importanti: scadenze dimenticate, varianti non formalizzate, penali non applicate, contenziosi per mancanza di tracciabilità.",
+      "Il modulo Contrats di BeForBuild centralizza l'intera catena contrattuale in un unico strumento: creazione di contratti da modelli, suddivisione in fasi, emissione di OS e OF, firma elettronica, monitoraggio delle scadenze con alert e gestione dei soggetti con deleghe.",
+      "Risultato: proteggete le vostre operazioni, risparmiate tempo su redazione e monitoraggio, e ogni collaboratore ha una visione in tempo reale dello stato contrattuale di ogni progetto. Il modulo è collegato a Bilan perché ogni impegno contrattuale si rifletta automaticamente nelle proiezioni finanziarie."
+    ]
+  },
+  "faq_title": "Domande frequenti — Modulo Contrats",
+  "faqs": [
+    [
+      "Come funziona la firma elettronica?",
+      "BeForBuild integra una soluzione di firma elettronica direttamente nella piattaforma. Quando create un contratto, una variante o un ordine di servizio, potete inviarlo alla firma con un clic. Ogni firmatario riceve un link sicuro via email, firma online e il documento firmato viene archiviato automaticamente nel progetto."
+    ],
+    [
+      "Posso creare i miei modelli di contratto?",
+      "Sì. Potete creare tutti i modelli che servono: contratti d'appalto, di direzione lavori, CCAP, CCTP, ecc. Ogni modello è composto da clausole riutilizzabili che potete assemblare liberamente. Risparmiate molto tempo in redazione non partendo mai da una pagina bianca."
+    ],
+    [
+      "Gli impegni contrattuali sono collegati al bilancio finanziario?",
+      "Sì. Il modulo Contrats è collegato al modulo Bilan. Ogni contratto firmato, variante validata o ordine di fatturazione emesso aggiorna automaticamente le spese impegnate nel bilancio del progetto. Avete così una visione finanziaria sempre aggiornata, senza doppia digitazione."
+    ],
+    [
+      "Come gestire i soggetti esterni e le deleghe?",
+      "Potete invitare ogni soggetto (architetto, impresa, studio tecnico, OPC...) sulla piattaforma con accesso limitato ai contratti e documenti che lo riguardano. Le deleghe di firma permettono di definire chi può firmare cosa, con livelli di validazione configurabili secondo la vostra organizzazione."
+    ]
+  ],
+  "cta": {
+    "title": "Zero scadenze dimenticate",
+    "desc": "Richiedete una dimostrazione personalizzata del modulo Contrats e scoprite come BeForBuild può proteggere l'intera vostra gestione contrattuale."
+  },
+  "card": {
+    "subtitle": "Gestione contrattuale",
+    "benefit": "Zero scadenze dimenticate. Tracciabilità completa.",
+    "features": [
+      "Monitoraggio di contratti, fasi e varianti",
+      "Ordini di servizio (OS) e di fatturazione (OF)",
+      "Modelli e clausole riutilizzabili",
+      "Firme elettroniche"
+    ]
+  }
+}

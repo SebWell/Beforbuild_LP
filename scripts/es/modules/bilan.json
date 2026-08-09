@@ -1,0 +1,43 @@
+{
+  "title": "Cuenta de resultados, tesorería y simulaciones para promotores | BeForBuild",
+  "meta": "Software de cuenta de resultados para promotores inmobiliarios. Cuenta normalizada, tesorería en tiempo real, simulaciones y escenarios, alertas de desviación, seguimiento OAT. Solicite una demo.",
+  "h1": "Cuenta de resultados, tesorería y simulaciones",
+  "subtitle": "Módulo Bilan · Seguimiento financiero y cuenta de resultados",
+  "desc": "Sustituya sus archivos Excel por una cuenta de resultados estructurada y conectada en tiempo real. Ingresos, gastos, margen, tesorería, simulaciones: gestione la rentabilidad de cada operación inmobiliaria con datos fiables y actualizados, compartidos entre todos los colaboradores.",
+  "features_section": {
+    "title": "Funcionalidades del módulo Bilan",
+    "desc": "Todo lo que un promotor inmobiliario necesita para gestionar la rentabilidad de sus operaciones y dominar su tesorería."
+  },
+  "features": [
+    {"title": "Cuenta de resultados normalizada", "desc": "Estructura sus operaciones con una cuenta de resultados conforme a las normas del sector: ingresos (ventas VEFA, locales comerciales, parkings), gastos (suelo, obras, honorarios, costes financieros) y margen neto. Cada línea se categoriza según la estructura estándar de los promotores, con cálculo automático de los ratios clave."},
+    {"title": "Tesorería y llamadas de fondos", "desc": "Siga su tesorería en tiempo real con un panel dedicado. Visualice los flujos entrantes (llamadas de fondos VEFA, desbloqueos bancarios) y salientes (certificaciones de obras, honorarios, impuestos) mes a mes. Anticipe las necesidades de financiación y evite los bloqueos de tesorería antes de que ocurran."},
+    {"title": "Simulaciones y escenarios", "desc": "Pruebe el impacto de cada hipótesis en su margen: variación del precio de venta, subida de los costes de construcción, plazos de comercialización, evolución de los tipos. Compare varios escenarios lado a lado para tomar decisiones informadas y presentar proyecciones sólidas a sus socios financieros."},
+    {"title": "Alertas de desviación", "desc": "Sea avisado automáticamente cuando una partida de gastos supera el presupuesto previsto. Las alertas se activan con umbrales personalizables (5%, 10%, 15% de desviación) y aparecen en tiempo real en su panel. No más comprobaciones manuales de cada línea de su cuenta."},
+    {"title": "Seguimiento OAT", "desc": "Siga la evolución de los tipos OAT (bonos del Tesoro francés) directamente en la plataforma. Estos tipos de referencia afectan al coste de financiación de sus operaciones y a las condiciones de crédito de sus compradores. BeForBuild integra los datos en tiempo real para que anticipe el efecto de las variaciones de tipos."},
+    {"title": "Presupuestos de obras y marketing", "desc": "Detalle sus presupuestos de obras (estructura, acabados, urbanización, equipamientos) y de marketing (folletos, maquetas 3D, publicidad, ventas) con seguimiento comprometido/facturado/pagado. Cada gasto se vincula a la cuenta global para una visión consolidada de la rentabilidad de su operación."}
+  ],
+  "why": {
+    "title": "¿Por qué abandonar Excel para su cuenta de resultados?",
+    "paragraphs": [
+      "La cuenta financiera es la herramienta de pilotaje central de un promotor inmobiliario. Sin embargo, la gran mayoría de los promotores la gestionan aún en Excel: fórmulas frágiles, versiones múltiples, ninguna conexión con la tesorería real, riesgo de error en cada actualización manual.",
+      "El módulo Bilan de BeForBuild sustituye esos archivos por una herramienta estructurada y conectada. La cuenta normalizada se actualiza automáticamente con los datos reales (ventas firmadas, certificaciones de obras, facturas registradas). La tesorería prevista se recalcula en tiempo real. Las desviaciones se detectan al instante.",
+      "Resultado: ahorra horas cada semana en la consolidación financiera, comparte una versión única y fiable de la cuenta con sus socios y banqueros, y detecta las derivas presupuestarias antes de que sean críticas. La IA integrada puede incluso analizar sus desviaciones y sugerir acciones correctivas."
+    ]
+  },
+  "faq_title": "Preguntas frecuentes — Módulo Bilan",
+  "faqs": [
+    ["¿Cuál es la estructura de la cuenta de resultados en BeForBuild?", "La cuenta sigue la estructura normalizada del sector: ingresos (ventas VEFA por lote, parkings, locales comerciales), gastos desglosados por partida (suelo, obras, honorarios técnicos, costes financieros, comercialización, seguros, impuestos) y margen neto con cálculo automático de los ratios clave (margen sobre cifra de negocio, margen sobre coste)."],
+    ["¿Cómo funciona el seguimiento de tesorería?", "La tesorería se alimenta automáticamente con los datos de la cuenta: llamadas de fondos VEFA programadas, desbloqueos bancarios previstos, certificaciones de obras validadas, facturas registradas. Visualiza mes a mes el saldo previsto y puede anticipar necesidades de financiación o excedentes. Las desviaciones entre lo previsto y lo realizado se destacan."],
+    ["¿Puedo comparar varios escenarios financieros?", "Sí. El módulo Simulaciones permite crear tantos escenarios como necesite variando las hipótesis: precio de venta, coste de construcción, ritmo de comercialización, tipo de financiación, plazos. Cada escenario muestra su impacto en el margen y la tesorería, y puede compararlos lado a lado para sus comités de inversión."],
+    ["¿El módulo Bilan está conectado a los demás módulos?", "Sí. La cuenta se alimenta con los datos de los demás módulos: los contratos firmados (módulo Contrats) se reflejan automáticamente en los gastos de obras, las ventas (módulo Commercial) alimentan los ingresos, la planificación (módulo Planning) permite ajustar los flujos de tesorería al ritmo real, y los documentos financieros se centralizan en el módulo Documents."]
+  ],
+  "cta": {
+    "title": "Gestione sus finanzas en tiempo real",
+    "desc": "Solicite una demostración personalizada del módulo Bilan y descubra cómo BeForBuild puede transformar el pilotaje financiero de sus operaciones."
+  },
+  "card": {
+    "subtitle": "Seguimiento financiero y cuenta de resultados",
+    "benefit": "Adiós a las cuentas Excel. Visibilidad financiera en tiempo real.",
+    "features": ["Cuenta normalizada (ingresos, gastos, margen)", "Tesorería y llamadas de fondos", "Simulaciones y escenarios", "Alertas de desviación y seguimiento OAT"]
+  }
+}

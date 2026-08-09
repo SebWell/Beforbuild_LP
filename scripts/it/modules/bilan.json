@@ -1,0 +1,78 @@
+{
+  "title": "Bilancio di progetto, tesoreria e simulazioni | BeForBuild",
+  "meta": "Software bilancio per promotori immobiliari. Bilancio normalizzato, tesoreria in tempo reale, simulazioni e scenari, alert di sforamento, monitoraggio OAT. Richiedi una demo.",
+  "h1": "Bilancio di progetto, tesoreria e simulazioni",
+  "subtitle": "Modulo Bilan · Monitoraggio finanziario e bilancio di progetto",
+  "desc": "Sostituite i vostri fogli Excel con un bilancio di progetto strutturato e connesso in tempo reale. Ricavi, spese, margine, tesoreria, simulazioni: gestite la redditività di ogni operazione immobiliare con dati affidabili e aggiornati, condivisi tra tutti i collaboratori.",
+  "features_section": {
+    "title": "Funzionalità del modulo Bilan",
+    "desc": "Tutto ciò che un promotore immobiliare serve per gestire la redditività delle proprie operazioni e tenere sotto controllo la tesoreria."
+  },
+  "features": [
+    {
+      "title": "Bilancio di progetto normalizzato",
+      "desc": "Strutturate le vostre operazioni con un bilancio conforme agli standard di settore: ricavi (vendite in pre-vendita, unità commerciali, parcheggi), spese (terreno, lavori, onorari, oneri finanziari) e margine netto. Ogni voce è categorizzata secondo la struttura standard dei promotori, con calcolo automatico degli indicatori chiave."
+    },
+    {
+      "title": "Tesoreria e richieste di fondi",
+      "desc": "Monitorate la tesoreria in tempo reale con una dashboard dedicata. Visualizzate i flussi in entrata (richieste di fondi in pre-vendita, sblocchi bancari) e in uscita (stati avanzamento lavori, onorari, imposte) mese per mese. Anticipate i fabbisogni di finanziamento ed evitate i blocchi di tesoreria prima che si verifichino."
+    },
+    {
+      "title": "Simulazioni e scenari",
+      "desc": "Testate l'impatto di ogni ipotesi sul margine: variazione del prezzo di vendita, aumento dei costi di costruzione, tempi di commercializzazione, evoluzione dei tassi. Confrontate più scenari fianco a fianco per prendere decisioni informate e presentare proiezioni solide ai vostri partner finanziari."
+    },
+    {
+      "title": "Alert di sforamento",
+      "desc": "Siate avvisati automaticamente quando una voce di spesa supera il budget previsto. Gli alert si attivano su soglie personalizzabili (5%, 10%, 15% di sforamento) e appaiono in tempo reale sulla dashboard. Niente più controlli manuali di ogni riga del bilancio."
+    },
+    {
+      "title": "Monitoraggio OAT",
+      "desc": "Monitorate l'evoluzione dei tassi OAT (obbligazioni assimilabili del Tesoro) direttamente nella piattaforma. Questi tassi di riferimento influenzano il costo di finanziamento delle vostre operazioni e le condizioni di credito dei vostri acquirenti. BeForBuild integra i dati in tempo reale per anticipare l'effetto delle variazioni dei tassi."
+    },
+    {
+      "title": "Budget lavori e marketing",
+      "desc": "Dettagliate i vostri budget lavori (struttura, finiture, urbanizzazione, allestimenti) e marketing (brochure, modelli 3D, pubblicità, commercializzazione) con monitoraggio impegnato/fatturato/pagato. Ogni spesa è collegata al bilancio globale per una visione consolidata della redditività dell'operazione."
+    }
+  ],
+  "why": {
+    "title": "Perché abbandonare Excel per il vostro bilancio di progetto?",
+    "paragraphs": [
+      "Il bilancio finanziario è lo strumento centrale di gestione di un promotore immobiliare. Eppure la stragrande maggioranza dei promotori lo gestisce ancora su Excel: formule fragili, versioni multiple, nessun collegamento con la tesoreria reale, rischio di errore a ogni aggiornamento manuale.",
+      "Il modulo Bilan di BeForBuild sostituisce questi file con uno strumento strutturato e connesso. Il bilancio normalizzato si aggiorna automaticamente con i dati reali (vendite firmate, stati avanzamento lavori, fatture registrate). La tesoreria previsionale viene ricalcolata in tempo reale. Gli scostamenti vengono rilevati all'istante.",
+      "Risultato: risparmiate ore ogni settimana sul consolidamento finanziario, condividete una versione unica e affidabile del bilancio con soci e banche, e rilevate le derive di budget prima che diventino critiche. L'IA integrata può persino analizzare i vostri scostamenti e suggerire azioni correttive."
+    ]
+  },
+  "faq_title": "Domande frequenti — Modulo Bilan",
+  "faqs": [
+    [
+      "Qual è la struttura del bilancio di progetto in BeForBuild?",
+      "Il bilancio segue la struttura standard del settore: ricavi (vendite in pre-vendita per unità, parcheggi, unità commerciali), spese suddivise per voce (terreno, lavori, onorari tecnici, oneri finanziari, commercializzazione, assicurazioni, imposte) e margine netto con calcolo automatico degli indicatori chiave (margine sul fatturato, margine sul costo)."
+    ],
+    [
+      "Come funziona il monitoraggio della tesoreria?",
+      "La tesoreria viene alimentata automaticamente dai dati del bilancio: richieste di fondi programmate, sblocchi bancari previsti, stati avanzamento validati, fatture registrate. Visualizzate mese per mese il saldo previsto e potete anticipare fabbisogni o eccedenze. Gli scostamenti tra previsto e realizzato vengono evidenziati."
+    ],
+    [
+      "Posso confrontare più scenari finanziari?",
+      "Sì. Il modulo Simulazioni permette di creare tutti gli scenari necessari variando le ipotesi: prezzo di vendita, costo di costruzione, ritmo di commercializzazione, tasso di finanziamento, tempi. Ogni scenario mostra l'impatto su margine e tesoreria e potete confrontarli fianco a fianco per i vostri comitati di investimento."
+    ],
+    [
+      "Il modulo Bilan è collegato agli altri moduli?",
+      "Sì. Il bilancio viene alimentato dai dati degli altri moduli: i contratti firmati (modulo Contrats) confluiscono automaticamente nelle spese lavori, le vendite (modulo Commercial) alimentano i ricavi, la pianificazione (modulo Planning) allinea i flussi di tesoreria alla tempistica reale e i documenti finanziari sono centralizzati nel modulo Documents."
+    ]
+  ],
+  "cta": {
+    "title": "Gestite le vostre finanze in tempo reale",
+    "desc": "Richiedete una dimostrazione personalizzata del modulo Bilan e scoprite come BeForBuild può trasformare la gestione finanziaria delle vostre operazioni."
+  },
+  "card": {
+    "subtitle": "Monitoraggio finanziario e bilancio di progetto",
+    "benefit": "Basta bilanci Excel. Visibilità finanziaria in tempo reale.",
+    "features": [
+      "Bilancio normalizzato (ricavi, spese, margine)",
+      "Tesoreria e richieste di fondi",
+      "Simulazioni e scenari",
+      "Alert di sforamento e monitoraggio OAT"
+    ]
+  }
+}

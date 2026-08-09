@@ -1,0 +1,78 @@
+{
+  "title": "Ontwikkelaarsbegroting, cashflow en simulaties | BeForBuild",
+  "meta": "Software voor de ontwikkelaarsbegroting. Genormeerde begroting, realtime cashflow, simulaties en scenario's, budgetwaarschuwingen, OAT-volging. Demo aanvragen.",
+  "h1": "Ontwikkelaarsbegroting, cashflow en simulaties",
+  "subtitle": "Bilan-module · Financieel beheer en ontwikkelaarsbegroting",
+  "desc": "Vervang uw Excel-bestanden door een gestructureerde, realtime verbonden ontwikkelaarsbegroting. Opbrengsten, uitgaven, marge, cashflow, simulaties: beheer de winstgevendheid van elke vastgoedoperatie met betrouwbare, actuele gegevens die alle medewerkers delen.",
+  "features_section": {
+    "title": "Functies van de Bilan-module",
+    "desc": "Alles wat een projectontwikkelaar nodig heeft om de winstgevendheid van zijn projecten te beheren en zijn cashflow onder controle te houden."
+  },
+  "features": [
+    {
+      "title": "Genormeerde ontwikkelaarsbegroting",
+      "desc": "Structureer uw projecten met een brancheconforme begroting: opbrengsten (verkoop voor oplevering, commerciële eenheden, parkeerplaatsen), uitgaven (grond, werken, honoraria, financiële kosten) en nettomarge. Elke lijn wordt gecategoriseerd volgens de standaardstructuur van ontwikkelaars, met automatische berekening van de kernratio's."
+    },
+    {
+      "title": "Cashflow en oproepbare fondsen",
+      "desc": "Volg uw cashflow in realtime met een dedicated dashboard. Bekijk de inkomende stromen (oproepbare fondsen, bankvrijgaven) en uitgaande stromen (bouwvoortgang, honoraria, belastingen) maand per maand. Anticipeer op financieringsbehoeften en vermijd liquiditeitsknelpunten voordat ze ontstaan."
+    },
+    {
+      "title": "Simulaties en scenario's",
+      "desc": "Test de impact van elke veronderstelling op uw marge: verkoopprijs, stijging van de bouwkosten, verkoopperiode, rentevoetevolutie. Vergelijk meerdere scenario's naast elkaar om geïnformeerde beslissingen te nemen en solide prognoses voor te leggen aan uw financiële partners."
+    },
+    {
+      "title": "Budgetwaarschuwingen",
+      "desc": "Word automatisch gewaarschuwd zodra een uitgavenpost het budget overschrijdt. De waarschuwingen activeren op instelbare drempels (5%, 10%, 15% overschrijding) en verschijnen realtime op uw dashboard. Geen handmatige controle van elke begrotingslijn meer."
+    },
+    {
+      "title": "OAT-volging",
+      "desc": "Volg de evolutie van de OAT-tarieven (Franse staatsobligaties) rechtstreeks in het platform. Deze referentiekoersen beïnvloeden de financieringskosten van uw projecten en de kredietvoorwaarden van uw kopers. BeForBuild integreert de gegevens in realtime zodat u het effect van rentewijzigingen anticipeert."
+    },
+    {
+      "title": "Bouw- en marketingbudgetten",
+      "desc": "Detailleer uw bouwbudgetten (ruwbouw, afwerking, ontsluiting, uitrusting) en marketingbudgetten (brochures, 3D-modellen, reclame, verkoop) met opdracht/factuur/betaald-volging. Elke uitgave wordt gekoppeld aan de globale begroting voor een geconsolideerd beeld van de winstgevendheid."
+    }
+  ],
+  "why": {
+    "title": "Waarom Excel achterlaten voor uw ontwikkelaarsbegroting?",
+    "paragraphs": [
+      "De financiële begroting is het centrale stuurinstrument van een projectontwikkelaar. Toch beheert de overgrote meerderheid deze nog in Excel: fragiele formules, meerdere versies, geen verbinding met de echte cashflow en risico op fouten bij elke handmatige update.",
+      "De Bilan-module van BeForBuild vervangt die bestanden door een gestructureerd, verbonden instrument. De genormeerde begroting actualiseert zich automatisch met echte gegevens (ondertekende verkopen, bouwvoortgang, geregistreerde facturen). De cashflowprognose wordt realtime herberekend. Afwijkingen worden onmiddellijk gedetecteerd.",
+      "Resultaat: u bespaart elke week uren bij de financiële consolidatie, deelt een unieke, betrouwbare begrotingsversie met uw partners en banken, en detecteert budgetafwijkingen voordat ze kritiek worden. De geïntegreerde AI kan uw afwijkingen zelfs analyseren en corrigerende maatregelen voorstellen."
+    ]
+  },
+  "faq_title": "Veelgestelde vragen — Bilan-module",
+  "faqs": [
+    [
+      "Wat is de structuur van de ontwikkelaarsbegroting in BeForBuild?",
+      "De begroting volgt de genormeerde branchestructuur: opbrengsten (verkoop voor oplevering per eenheid, parkeerplaatsen, commerciële eenheden), uitgaven uitgesplitst per post (grond, werken, technische honoraria, financiële kosten, commercialisering, verzekeringen, belastingen) en nettomarge met automatische berekening van de kernratio's."
+    ],
+    [
+      "Hoe werkt de cashflow-opvolging?",
+      "De cashflow wordt automatisch gevoed door de begrotingsgegevens: geplande oproepbare fondsen, verwachte bankvrijgaven, gevalideerde bouwvoortgang, geregistreerde facturen. U ziet maand per maand het verwachte saldo en kunt financieringsbehoeften of overschotten anticiperen. Afwijkingen tussen prognose en realiteit worden benadrukt."
+    ],
+    [
+      "Kan ik meerdere financiële scenario's vergelijken?",
+      "Ja. Met de Simulaties-module kunt u zoveel scenario's maken als nodig door de veronderstellingen te variëren: verkoopprijs, bouwkosten, verkooptempo, financieringsvoet, timing. Elk scenario toont de impact op marge en cashflow, en u kunt ze naast elkaar vergelijken voor uw investeringscomités."
+    ],
+    [
+      "Is de Bilan-module verbonden met de andere modules?",
+      "Ja. De begroting wordt gevoed door gegevens van de andere modules: ondertekende contracten (Contrats-module) vloeien automatisch naar de bouwuitgaven, verkopen (Commercial-module) voeden de opbrengsten, de planning (Planning-module) stemt de cashflowstromen af op de reële fasering en financiële documenten worden gecentraliseerd in de Documents-module."
+    ]
+  ],
+  "cta": {
+    "title": "Beheer uw financiën in realtime",
+    "desc": "Vraag een persoonlijke demo van de Bilan-module aan en ontdek hoe BeForBuild het financieel beheer van uw projecten kan transformeren."
+  },
+  "card": {
+    "subtitle": "Financieel beheer en ontwikkelaarsbegroting",
+    "benefit": "Geen Excel-begrotingen meer. Financiële transparantie in realtime.",
+    "features": [
+      "Genormeerde begroting (opbrengsten, uitgaven, marge)",
+      "Cashflow en oproepbare fondsen",
+      "Simulaties en scenario's",
+      "Budgetwaarschuwingen en OAT-volging"
+    ]
+  }
+}

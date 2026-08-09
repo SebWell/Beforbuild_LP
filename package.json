@@ -1,0 +1,20 @@
+{
+  "name": "beforbuild-lp",
+  "private": true,
+  "scripts": {
+    "dev": "cd web && npm run dev",
+    "build": "cd web && npx opennextjs-cloudflare build",
+    "deploy": "bash scripts/with-env.sh sh -c 'cd web && npx opennextjs-cloudflare build && npx opennextjs-cloudflare deploy'",
+    "cf": "bash scripts/with-env.sh",
+    "cf:whoami": "bash scripts/with-env.sh npx wrangler whoami",
+    "cf:d1:create": "bash scripts/with-env.sh npx wrangler d1 create beforbuild-content",
+    "cf:d1:migrate:remote": "bash scripts/with-env.sh npx wrangler d1 migrations apply beforbuild-content --remote",
+    "cf:d1:migrate:local": "bash scripts/with-env.sh npx wrangler d1 migrations apply beforbuild-content --local",
+    "seed": "python3 scripts/seed_content.py",
+    "seed:local": "D1_LOCAL=1 python3 scripts/seed_content.py",
+    "translate": "python3 scripts/translate.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4.24.0"
+  }
+}

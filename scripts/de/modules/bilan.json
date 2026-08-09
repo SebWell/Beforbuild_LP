@@ -1,0 +1,78 @@
+{
+  "title": "Bauträger-Bilanz, Liquidität und Simulationen | BeForBuild",
+  "meta": "Software für die Bauträger-Bilanz. Normierte Bilanz, Echtzeit-Liquidität, Simulationen und Szenarien, Budget-Warnungen, OAT-Verfolgung. Demo anfragen.",
+  "h1": "Bauträger-Bilanz, Liquidität und Simulationen",
+  "subtitle": "Bilan-Modul · Finanz-Controlling und Bauträger-Bilanz",
+  "desc": "Ersetzen Sie Ihre Excel-Dateien durch eine strukturierte, in Echtzeit angebundene Bauträger-Bilanz. Einnahmen, Ausgaben, Marge, Liquidität, Simulationen: Steuern Sie die Rentabilität jeder Immobilienoperation mit zuverlässigen, aktuellen Daten, die alle Mitarbeiter teilen.",
+  "features_section": {
+    "title": "Funktionen des Bilan-Moduls",
+    "desc": "Alles, was ein Bauträger braucht, um die Rentabilität seiner Projekte zu steuern und seine Liquidität im Griff zu behalten."
+  },
+  "features": [
+    {
+      "title": "Normierte Bauträger-Bilanz",
+      "desc": "Strukturieren Sie Ihre Projekte mit einer branchenkonformen Bilanz: Einnahmen (Verkäufe vor Fertigstellung, Gewerbeeinheiten, Parkplätze), Ausgaben (Grundstück, Bau, Honorare, Finanzierungskosten) und Netto-Marge. Jede Position wird nach der Standardstruktur der Bauträger kategorisiert, mit automatischer Berechnung der Kennzahlen."
+    },
+    {
+      "title": "Liquidität und Mittelabrufe",
+      "desc": "Verfolgen Sie Ihre Liquidität in Echtzeit mit einem dedizierten Dashboard. Sehen Sie ein- und ausgehende Zahlungsströme (Mittelabrufe, Bankfreigaben, Baufortschrittsmeldungen, Honorare, Steuern) Monat für Monat. Antizipieren Sie Finanzierungsbedarf und vermeiden Sie Liquiditätsengpässe, bevor sie entstehen."
+    },
+    {
+      "title": "Simulationen und Szenarien",
+      "desc": "Testen Sie die Auswirkungen jeder Annahme auf Ihre Marge: Verkaufspreisänderung, Baukostensteigerung, Vermarktungsdauer, Zinsentwicklung. Vergleichen Sie mehrere Szenarien nebeneinander, um fundierte Entscheidungen zu treffen und solide Prognosen für Ihre Finanzpartner zu präsentieren."
+    },
+    {
+      "title": "Budget-Warnungen",
+      "desc": "Werden Sie automatisch benachrichtigt, sobald eine Ausgabenposition das Budget überschreitet. Die Warnungen greifen bei einstellbaren Schwellen (5%, 10%, 15% Überschreitung) und erscheinen in Echtzeit auf Ihrem Dashboard. Kein manuelles Prüfen jeder Bilanzzeile mehr."
+    },
+    {
+      "title": "OAT-Verfolgung",
+      "desc": "Verfolgen Sie die Entwicklung der OAT-Sätze (französische Staatsanleihen) direkt in der Plattform. Diese Referenzsätze beeinflussen die Finanzierungskosten Ihrer Projekte und die Kreditbedingungen Ihrer Käufer. BeForBuild integriert die Daten in Echtzeit, damit Sie die Auswirkungen von Zinsänderungen antizipieren."
+    },
+    {
+      "title": "Bau- und Marketingbudgets",
+      "desc": "Detaillieren Sie Ihre Baubudgets (Rohbau, Ausbau, Erschließung, Ausstattung) und Marketingbudgets (Broschüren, 3D-Modelle, Werbung, Vertrieb) mit beauftragt/fakturiert/bezahlt-Verfolgung. Jede Ausgabe ist mit der Gesamtbilanz verknüpft für eine konsolidierte Sicht auf die Rentabilität."
+    }
+  ],
+  "why": {
+    "title": "Warum Excel für Ihre Bauträger-Bilanz aufgeben?",
+    "paragraphs": [
+      "Die Finanzbilanz ist das zentrale Steuerungstool eines Bauträgers. Doch die überwiegende Mehrheit verwaltet sie noch in Excel: fragile Formeln, mehrere Versionen, keine Verbindung zur echten Liquidität, Fehlerrisiko bei jeder manuellen Aktualisierung.",
+      "Das Bilan-Modul von BeForBuild ersetzt diese Dateien durch ein strukturiertes, angebundenes Tool. Die normierte Bilanz aktualisiert sich automatisch mit echten Daten (unterzeichnete Verkäufe, Baufortschritte, erfasste Rechnungen). Die Liquiditätsprognose wird in Echtzeit neu berechnet. Abweichungen werden sofort erkannt.",
+      "Ergebnis: Sie sparen jede Woche Stunden bei der Finanzkonsolidierung, teilen eine einzige zuverlässige Bilanzversion mit Partnern und Banken und erkennen Budgetabweichungen, bevor sie kritisch werden. Die integrierte KI kann Ihre Abweichungen sogar analysieren und Korrekturmaßnahmen vorschlagen."
+    ]
+  },
+  "faq_title": "Häufig gestellte Fragen — Bilan-Modul",
+  "faqs": [
+    [
+      "Welche Struktur hat die Bauträger-Bilanz in BeForBuild?",
+      "Die Bilanz folgt der normierten Branchenstruktur: Einnahmen (Verkäufe vor Fertigstellung pro Einheit, Parkplätze, Gewerbeeinheiten), nach Position aufgeschlüsselte Ausgaben (Grundstück, Bau, technische Honorare, Finanzierungskosten, Vermarktung, Versicherungen, Steuern) und Netto-Marge mit automatischer Berechnung der Kennzahlen."
+    ],
+    [
+      "Wie funktioniert die Liquiditätsverfolgung?",
+      "Die Liquidität wird automatisch aus den Bilanzdaten gespeist: geplante Mittelabrufe, erwartete Bankfreigaben, validierte Baufortschritte, erfasste Rechnungen. Sie sehen Monat für Monat den prognostizierten Saldo und können Finanzierungsbedarf oder Überschüsse antizipieren. Abweichungen zwischen Plan und Ist werden hervorgehoben."
+    ],
+    [
+      "Kann ich mehrere Finanzszenarien vergleichen?",
+      "Ja. Mit dem Simulationsmodul können Sie beliebig viele Szenarien erstellen, indem Sie die Annahmen variieren: Verkaufspreis, Baukosten, Vermarktungstempo, Finanzierungssatz, Zeitrahmen. Jedes Szenario zeigt die Auswirkung auf Marge und Liquidität, und Sie können sie für Ihre Investitionsausschüsse nebeneinander vergleichen."
+    ],
+    [
+      "Ist das Bilan-Modul mit den anderen Modulen verbunden?",
+      "Ja. Die Bilanz wird aus den Daten der anderen Module gespeist: unterzeichnete Verträge (Contrats-Modul) fließen automatisch in die Bauausgaben ein, Verkäufe (Commercial-Modul) speisen die Einnahmen, der Zeitplan (Planning-Modul) gleicht die Zahlungsströme an die reale Phasierung an und Finanzdokumente werden im Documents-Modul zentralisiert."
+    ]
+  ],
+  "cta": {
+    "title": "Verwalten Sie Ihre Finanzen in Echtzeit",
+    "desc": "Fordern Sie eine persönliche Demo des Bilan-Moduls an und erfahren Sie, wie BeForBuild die Finanzsteuerung Ihrer Projekte verändern kann."
+  },
+  "card": {
+    "subtitle": "Finanz-Controlling und Bauträger-Bilanz",
+    "benefit": "Schluss mit Excel-Bilanzen. Finanzielle Transparenz in Echtzeit.",
+    "features": [
+      "Normierte Bilanz (Einnahmen, Ausgaben, Marge)",
+      "Liquidität und Mittelabrufe",
+      "Simulationen und Szenarien",
+      "Budget-Warnungen und OAT-Verfolgung"
+    ]
+  }
+}

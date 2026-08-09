@@ -1,0 +1,43 @@
+{
+  "title": "Construction schedule software for property developers | BeForBuild",
+  "meta": "Construction scheduling for property developers. Interactive Gantt, milestones, dependencies, baselines, automatic schedule alerts. Request a demo.",
+  "h1": "Construction schedule software for property developers",
+  "subtitle": "Planning module · Scheduling & tracking",
+  "desc": "Run your projects with an interactive Gantt chart, clear milestones, task dependencies and baselines to measure real progress. Automatic alerts, reusable templates and sharing with all stakeholders: stay in control of your deadlines.",
+  "features_section": {
+    "title": "Planning module features",
+    "desc": "Everything a property developer needs to schedule its projects, track progress and anticipate delays."
+  },
+  "features": [
+    {"title": "Interactive Gantt chart", "desc": "Visualise your entire project in an interactive Gantt chart: phases, tasks, durations and critical path. Drag and drop bars, adjust durations in real time and get an immediate overview of your site. No more MS Project files nobody updates."},
+    {"title": "Milestones and dependencies", "desc": "Define key milestones (planning permission cleared, foundations start, watertight, handover...) and link your tasks with finish-to-start, start-to-start or finish-to-finish dependencies. BeForBuild automatically calculates the knock-on effects: if a task slips, you immediately see the consequences across the whole schedule."},
+    {"title": "Baselines and comparison", "desc": "Save baselines at each key stage of your project and compare actual progress with the initial schedule. Spot drift at a glance, measure variances in days and document the causes of delay. An essential tool for your investor reports and site meetings."},
+    {"title": "Automatic schedule alerts", "desc": "Receive automatic alerts when a milestone approaches, a task falls behind or a critical dependency is impacted. Configure your alert thresholds (D-7, D-3, D-1) and stop discovering delays at site meetings. Anticipate instead of endure."},
+    {"title": "Schedule templates", "desc": "Create standard schedule templates (collective housing, subdivision, renovation...) and apply them to new projects in one click. Save hours of data entry and standardise your projects. Each template is customisable: add or remove phases according to the project's specifics."},
+    {"title": "Stakeholder synchronisation", "desc": "Share your schedule in real time with all project stakeholders: architect, engineering firms, contractors, design lead. Everyone sees the tasks that concern them, upcoming deadlines and overall progress. No more sending PDFs by email at every update — everyone works on the same version."}
+  ],
+  "why": {
+    "title": "Why replace Excel and MS Project?",
+    "paragraphs": [
+      "Most property developers still manage their schedule on shared Excel files or MS Project licences that only the technical director masters. Result: the schedule is never up to date, stakeholders work on outdated versions, and delays are discovered too late.",
+      "The BeForBuild Planning module is designed specifically for property developers: an interactive Gantt accessible from any browser, milestones and dependencies with automatic critical-path calculation, baselines to measure drift, proactive alerts and instant sharing with all stakeholders.",
+      "Result: you truly control your deadlines, every stakeholder knows what to deliver and when, and you have a complete history for your reports. The schedule is connected to the other modules — a site delay automatically impacts your cash-flow forecasts in the Bilan module."
+    ]
+  },
+  "faq_title": "Frequently asked questions — Planning module",
+  "faqs": [
+    ["Can I import an existing schedule from MS Project or Excel?", "Yes. BeForBuild lets you import your existing schedules so you do not start from scratch. Your phases, tasks and milestones appear directly in the interactive Gantt, ready to be enriched with dependencies and alerts."],
+    ["How do baselines work?", "A baseline is a snapshot of your schedule at a given moment. You can save as many as you need (initial baseline, post-permit, post-start...). BeForBuild overlays the baseline and the actual schedule to show the variances in days on each task and milestone."],
+    ["Can external stakeholders view the schedule?", "Yes. You can invite your stakeholders (architect, engineering firms, contractors, design lead) to view the project schedule. Each stakeholder sees the tasks that concern them, upcoming milestones and overall progress, without access to financial or contractual data."],
+    ["Is the Planning module connected to the other modules?", "Yes. The schedule is connected to the Bilan module (a site delay impacts cash-flow forecasts), the Contrats module (contractual phases are synchronised with schedule milestones) and the Documents module (site documents are attached to the corresponding phases). Data flows between modules for a unified view of the project."]
+  ],
+  "cta": {
+    "title": "Share a reliable schedule with all your stakeholders",
+    "desc": "Request a personalised demo of the Planning module and discover how BeForBuild can transform how you run your construction projects."
+  },
+  "card": {
+    "subtitle": "Scheduling & tracking",
+    "benefit": "A shared view of the schedule. No more forgotten milestones.",
+    "features": ["Interactive Gantt with dependencies", "Milestones and dependencies", "Baselines and version comparison", "Automatic schedule alerts"]
+  }
+}

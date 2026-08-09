@@ -1,0 +1,78 @@
+{
+  "title": "Vertragsmanagement für die Projektentwicklung | BeForBuild",
+  "meta": "Vertragsmanagement für Bauträger. Vertrags-, Phasen- und OS/OF-Verfolgung, Vorlagen, Klauseln, elektronische Signaturen. Demo anfragen.",
+  "h1": "Vertragsmanagement für die Projektentwicklung",
+  "subtitle": "Contrats-Modul · Vertragsmanagement",
+  "desc": "Steuern Sie den gesamten Lebenszyklus Ihrer Verträge in der Projektentwicklung: Bauverträge, Nachträge, Leistungsanordnungen, Rechnungsanordnungen und elektronische Signaturen. Vom ersten Rahmenvertrag bis zur Abnahme der Bauleistungen wird jede Frist verfolgt und jedes Dokument archiviert.",
+  "features_section": {
+    "title": "Funktionen des Contrats-Moduls",
+    "desc": "Alles, was ein Bauträger braucht, um sein Vertragsmanagement zu strukturieren und jeden Schritt seiner Projekte abzusichern."
+  },
+  "features": [
+    {
+      "title": "Vertrags-, Phasen- und Nachtragsverfolgung",
+      "desc": "Bündeln Sie alle Bauverträge, Planungsverträge und geistigen Leistungen in einem einzigen Dashboard. Jeder Vertrag wird in Phasen unterteilt mit Fortschrittsverfolgung, beauftragten Beträgen und vollständigem Nachtragshistorie. Sie behalten eine klare Sicht auf den vertraglichen Status jedes Projekts."
+    },
+    {
+      "title": "Leistungsanordnungen (OS) und Rechnungsanordnungen (OF)",
+      "desc": "Erstellen Sie Leistungsanordnungen in wenigen Klicks: Phasenstart, Aussetzung, Wiederaufnahme. Generieren Sie die zugehörigen Rechnungsanordnungen mit Beträgen, Gewährleistungseinbehalten und eventuellen Vertragsstrafen. Jede OS und OF wird zeitgestempelt, elektronisch signiert und dem Vertrag zugeordnet."
+    },
+    {
+      "title": "Wiederverwendbare Vorlagen und Klauseln",
+      "desc": "Erstellen Sie eine Bibliothek mit Vertragsvorlagen und Standardklauseln für die Projektentwicklung: Strafen, Kündigung, Gewährleistung, Subunternehmervergabe. Setzen Sie Ihre Verträge in Minuten zusammen, indem Sie die relevanten Klauseln auswählen, statt bei jedem Projekt neu zu beginnen."
+    },
+    {
+      "title": "Integrierte elektronische Signatur",
+      "desc": "Lassen Sie Ihre Verträge, Nachträge und Leistungsanordnungen direkt über die Plattform signieren – dank der integrierten elektronischen Signatur. Jeder Unterzeichner erhält einen sicheren Link, der Signaturstatus wird in Echtzeit verfolgt und das signierte Dokument automatisch im Projektarchiv abgelegt."
+    },
+    {
+      "title": "Frist-Warnungen",
+      "desc": "Verpassen Sie kein kritisches Datum mehr: Ende der Vorbereitungsphase, Phasenfrist, Nachtragsfrist, Garantieablauf. BeForBuild sendet automatische Warnungen, sobald sich eine Frist nähert, damit Sie frühzeitig handeln können."
+    },
+    {
+      "title": "Beteiligte und Delegationen",
+      "desc": "Verwalten Sie alle Beteiligten Ihrer Projekte: Planer, Unternehmen, Ingenieurbüros, Prüfingenieure, Subunternehmer. Weisen Sie Rollen zu, definieren Sie Signatur-Delegationen und geben Sie jedem Beteiligten einen sicheren Zugriff auf die ihn betreffenden Dokumente."
+    }
+  ],
+  "why": {
+    "title": "Warum Ihr Vertragsmanagement digitalisieren?",
+    "paragraphs": [
+      "In der Projektentwicklung erzeugt jede Operation Dutzende Verträge, Nachträge, Leistungsanordnungen und Rechnungen. Die manuelle Verwaltung — E-Mails, Briefe, verstreute Dateien — setzt den Bauträger großen Risiken aus: vergessene Fristen, nicht formalisierte Nachträge, nicht angewendete Strafen, Streitigkeiten mangels Nachvollziehbarkeit.",
+      "Das Contrats-Modul von BeForBuild bündelt die gesamte Vertragskette in einem einzigen Tool: Vertragserstellung aus Vorlagen, Aufteilung in Phasen, Ausstellung von OS und OF, elektronische Signatur, Fristverfolgung mit Warnungen und Beteiligtenverwaltung mit Delegationen.",
+      "Ergebnis: Sie sichern Ihre Projekte ab, sparen Zeit bei Erstellung und Nachverfolgung und jeder Mitarbeiter hat eine Echtzeit-Sicht auf den vertraglichen Status jedes Projekts. Das Modul ist mit Bilan verbunden, sodass jede vertragliche Verpflichtung automatisch in Ihren Finanzprognosen erscheint."
+    ]
+  },
+  "faq_title": "Häufig gestellte Fragen — Contrats-Modul",
+  "faqs": [
+    [
+      "Wie funktioniert die elektronische Signatur?",
+      "BeForBuild integriert eine elektronische Signaturlösung direkt in die Plattform. Wenn Sie einen Vertrag, einen Nachtrag oder eine Leistungsanordnung erstellen, können Sie ihn mit einem Klick zur Signatur senden. Jeder Unterzeichner erhält per E-Mail einen sicheren Link, signiert online und das signierte Dokument wird automatisch im Projekt archiviert."
+    ],
+    [
+      "Kann ich eigene Vertragsvorlagen erstellen?",
+      "Ja. Sie können so viele Vorlagen erstellen, wie Sie brauchen: Bauverträge, Planungsverträge, CCAP, CCTP usw. Jede Vorlage besteht aus wiederverwendbaren Klauseln, die Sie frei zusammenstellen können. Sie sparen erheblich Zeit bei der Erstellung, da Sie nie auf einer leeren Seite starten."
+    ],
+    [
+      "Sind vertragliche Verpflichtungen mit der Finanzbilanz verknüpft?",
+      "Ja. Das Contrats-Modul ist mit dem Bilan-Modul verbunden. Jeder unterzeichnete Vertrag, jeder validierte Nachtrag oder jede ausgestellte Rechnungsanordnung aktualisiert automatisch die beauftragten Ausgaben in der Projektbilanz. Sie haben immer eine aktuelle Finanzsicht, ohne doppelte Erfassung."
+    ],
+    [
+      "Wie verwalte ich externe Beteiligte und Delegationen?",
+      "Sie können jeden Beteiligten (Architekt, Unternehmen, Ingenieurbüro, OPC...) mit beschränktem Zugriff auf die ihn betreffenden Verträge und Dokumente auf die Plattform einladen. Signatur-Delegationen definieren, wer was signieren darf, mit je nach Organisation konfigurierbaren Freigabestufen."
+    ]
+  ],
+  "cta": {
+    "title": "Null vergessene Fristen",
+    "desc": "Fordern Sie eine persönliche Demo des Contrats-Moduls an und erfahren Sie, wie BeForBuild Ihr gesamtes Vertragsmanagement absichern kann."
+  },
+  "card": {
+    "subtitle": "Vertragsmanagement",
+    "benefit": "Null vergessene Fristen. Vollständige Nachvollziehbarkeit.",
+    "features": [
+      "Vertrags-, Phasen- und Nachtragsverfolgung",
+      "Leistungsanordnungen (OS) und Rechnungsanordnungen (OF)",
+      "Wiederverwendbare Vorlagen und Klauseln",
+      "Elektronische Signaturen"
+    ]
+  }
+}

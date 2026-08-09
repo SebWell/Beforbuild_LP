@@ -1,0 +1,78 @@
+{
+  "title": "GED inteligente para promotores inmobiliarios | BeForBuild",
+  "meta": "GED para promotores inmobiliarios con IA y OCR. 4 modos de vista, chat IA contextual, lectura automática de documentos, carga ZIP con clasificación. Solicite una demo.",
+  "h1": "GED inteligente para promotores inmobiliarios",
+  "subtitle": "Módulo Documents · Gestión documental inteligente",
+  "desc": "Sustituya las carpetas Drive dispersas, los adjuntos perdidos en los emails y las llaves USB que pasan de mano en mano. La GED de BeForBuild centraliza todos los documentos de sus operaciones con una IA integrada que los lee, los clasifica y los encuentra por usted en segundos.",
+  "features_section": {
+    "title": "Funcionalidades del módulo Documents",
+    "desc": "Todo lo que un promotor inmobiliario necesita para organizar, encontrar y explotar sus documentos de obra y de operación."
+  },
+  "features": [
+    {
+      "title": "4 modos de vista",
+      "desc": "Navegue por sus documentos en modo cuadrícula, lista, árbol o acordeón según su preferencia. Cada vista está pensada para un uso preciso: vista rápida en cuadrícula, orden detallado en lista, exploración jerárquica en árbol o consulta por categoría en acordeón. Cambie de un modo a otro con un clic."
+    },
+    {
+      "title": "Chat IA contextual (RAG)",
+      "desc": "Haga preguntas en lenguaje natural sobre sus documentos y obtenga respuestas precisas con las fuentes citadas. La IA se apoya en la tecnología RAG (Retrieval-Augmented Generation) para explorar toda su base documental y extraer la información pertinente en segundos, incluso en PDF de cientos de páginas."
+    },
+    {
+      "title": "OCR y lectura automática",
+      "desc": "Cada documento cargado se analiza automáticamente por OCR. Planos, cartas escaneadas, facturas, actas de obra: la IA extrae el texto, identifica el tipo de documento y lo hace buscable. No más renombrado manual de archivos ni clasificación a mano: BeForBuild lo hace por usted."
+    },
+    {
+      "title": "Carga ZIP con clasificación automática",
+      "desc": "Importe una carpeta completa en un solo ZIP. BeForBuild descomprime el archivo, analiza cada fichero por OCR, detecta el tipo de documento (licencia, estudio de suelo, CCTP, plano...) y lo clasifica automáticamente en el árbol del proyecto. Cientos de documentos organizados en minutos en lugar de horas."
+    },
+    {
+      "title": "Búsqueda en lenguaje natural",
+      "desc": "Escriba lo que busca como se lo diría a un colega: \"el informe geotécnico de la parcela de Montpellier\", \"la última factura del electricista\", \"el plano de la R+2\". La IA entiende el contexto, busca en todos sus documentos y le devuelve los resultados pertinentes al instante."
+    },
+    {
+      "title": "Tipos de documentos personalizables",
+      "desc": "Cree sus propias categorías de documentos para adaptarse a su organización: DCE, DOE, estudios técnicos, documentos administrativos, piezas de mercado... Cada tipo puede tener sus metadatos específicos. El árbol se adapta a sus procesos, no al revés."
+    }
+  ],
+  "why": {
+    "title": "¿Por qué adoptar una GED inteligente en lugar de Drive o los emails?",
+    "paragraphs": [
+      "En un proyecto de promoción inmobiliaria circulan cientos de documentos: planos, estudios, actas de reunión, facturas, cartas administrativas, informes de control. La mayoría de los promotores los almacenan en Google Drive, carpetas compartidas o adjuntos de email. Resultado: archivos duplicados, versiones contradictorias y horas perdidas buscando el documento correcto.",
+      "El módulo Documents de BeForBuild va más allá del simple almacenamiento. Gracias al OCR y a la IA, cada documento se lee, indexa y clasifica automáticamente al cargarlo. Puede hacer preguntas en lenguaje natural a su base documental y obtener respuestas con fuentes en segundos, en lugar de revisar manualmente decenas de PDF.",
+      "Resultado: encuentra cualquier documento en segundos, sus colaboradores e intervinientes trabajan sobre las mismas versiones, y la IA transforma sus documentos pasivos en una base de conocimiento activa que responde a sus preguntas. Un ahorro de tiempo considerable en cada operación."
+    ]
+  },
+  "faq_title": "Preguntas frecuentes — Módulo Documents",
+  "faqs": [
+    [
+      "¿Qué formatos de documentos se admiten?",
+      "BeForBuild admite todos los formatos habituales de la construcción: PDF, imágenes (JPG, PNG), documentos Office (Word, Excel), archivos DWG e IFC para planos. El OCR se aplica automáticamente a los PDF e imágenes para extraer el texto y hacer buscable el contenido."
+    ],
+    [
+      "¿Cómo funciona el chat IA sobre los documentos?",
+      "El chat IA utiliza la tecnología RAG (Retrieval-Augmented Generation). Cuando hace una pregunta, la IA busca los pasajes pertinentes en todos sus documentos indexados y genera una respuesta precisa citando sus fuentes. Puede verificar cada respuesta haciendo clic en los documentos fuente referenciados."
+    ],
+    [
+      "¿Puedo importar mis documentos existentes en masa?",
+      "Sí. La función de carga ZIP permite importar una carpeta completa en una sola operación. BeForBuild descomprime el archivo, analiza cada fichero por OCR y lo clasifica automáticamente según su tipo. También puede arrastrar y soltar varios archivos a la vez."
+    ],
+    [
+      "¿El módulo Documents está conectado a los demás módulos?",
+      "Sí. Los documentos se vinculan a cada proyecto y son accesibles desde todos los módulos. Un contrato firmado en el módulo Contrats, una factura seguida en el módulo Bilan, una planificación compartida en el módulo Planning: todo está centralizado y localizable desde la GED. La IA puede cruzar la información entre los documentos de todos los módulos."
+    ]
+  ],
+  "cta": {
+    "title": "Encuentre cualquier documento en segundos",
+    "desc": "Solicite una demostración personalizada del módulo Documents y descubra cómo la IA de BeForBuild transforma su gestión documental."
+  },
+  "card": {
+    "subtitle": "Gestión documental inteligente",
+    "benefit": "Todos sus documentos en un mismo lugar. Búsqueda instantánea por IA.",
+    "features": [
+      "4 modos de vista (cuadrícula, lista, árbol, acordeón)",
+      "Chat IA sobre sus documentos",
+      "Lectura automática de documentos escaneados",
+      "Carga ZIP con clasificación automática"
+    ]
+  }
+}

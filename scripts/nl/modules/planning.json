@@ -1,0 +1,78 @@
+{
+  "title": "Bouwplanningsoftware voor projectontwikkelaars | BeForBuild",
+  "meta": "Bouwplanning voor projectontwikkelaars. Interactieve Gantt, mijlpalen, afhankelijkheden, baselines, automatische planningwaarschuwingen. Demo aanvragen.",
+  "h1": "Bouwplanningsoftware voor projectontwikkelaars",
+  "subtitle": "Planning-module · Planning en opvolging",
+  "desc": "Stuur uw bouwplaatsen met een interactief Gantt-diagram, duidelijke mijlpalen, afhankelijkheden tussen taken en baselines om de reële voortgang te meten. Automatische waarschuwingen, herbruikbare sjablonen en delen met alle betrokkenen: houd uw deadlines onder controle.",
+  "features_section": {
+    "title": "Functies van de Planning-module",
+    "desc": "Alles wat een projectontwikkelaar nodig heeft om zijn projecten te plannen, de voortgang te volgen en vertragingen te anticiperen."
+  },
+  "features": [
+    {
+      "title": "Interactief Gantt-diagram",
+      "desc": "Visualiseer uw volledige operatie in een interactieve Gantt: fasen, taken, duur en kritiek pad. Verplaats de balken via drag-and-drop, pas de duur realtime aan en krijg een onmiddellijk overzicht van uw bouwplaats. Geen MS Project-bestanden meer die niemand bijwerkt."
+    },
+    {
+      "title": "Mijlpalen en afhankelijkheden",
+      "desc": "Definieer kerkmijlpalen (bouwvergunning, start fundering, ruwbouw, oplevering...) en koppel uw taken met einde-start-, start-start- of einde-einde-afhankelijkheden. BeForBuild berekent automatisch de cascade-effecten: schuift een taak, dan ziet u meteen de gevolgen voor de volledige planning."
+    },
+    {
+      "title": "Baselines en vergelijking",
+      "desc": "Sla baselines op in elke sleutelfase van uw project en vergelijk de reële voortgang met de oorspronkelijke planning. Herken afwijkingen in één oogopslag, meet verschillen in dagen en documenteer de oorzaken van vertraging. Een onmisbaar instrument voor uw investeerdersrapporten en bouwvergaderingen."
+    },
+    {
+      "title": "Automatische planningwaarschuwingen",
+      "desc": "Ontvang automatische waarschuwingen wanneer een mijlpaal nadert, een taak vertraging oploopt of een kritieke afhankelijkheid wordt geraakt. Configureer uw alarmdrempels (T-7, T-3, T-1) en ontdek vertragingen niet meer pas op de bouwvergadering. Anticipeer in plaats van te ondergaan."
+    },
+    {
+      "title": "Planningssjablonen",
+      "desc": "Maak standaard planningssjablonen (collectieve woningbouw, verkaveling, renovatie...) en pas ze met één klik toe op nieuwe projecten. Bespaar uren aan invoer en standaardiseer uw projecten. Elk sjabloon is aanpasbaar: voeg fasen toe of verwijder ze naargelang de specificiteit van het project."
+    },
+    {
+      "title": "Synchronisatie tussen betrokkenen",
+      "desc": "Deel uw planning in realtime met alle projectbetrokkenen: architect, studiebureaus, bedrijven, ontwerpleider. Iedereen ziet de taken die hem betreffen, de komende deadlines en de globale voortgang. Geen PDF's meer per e-mail bij elke update: iedereen werkt op dezelfde versie."
+    }
+  ],
+  "why": {
+    "title": "Waarom Excel en MS Project vervangen?",
+    "paragraphs": [
+      "De meeste projectontwikkelaars beheren hun planning nog op gedeelde Excel-bestanden of MS-Project-licenties die alleen de technisch directeur beheerst. Resultaat: de planning is nooit actueel, betrokkenen werken met verouderde versies en vertragingen worden te laat ontdekt.",
+      "De Planning-module van BeForBuild is specifiek voor projectontwikkelaars ontworpen: interactieve Gantt toegankelijk vanuit elke browser, mijlpalen en afhankelijkheden met automatische berekening van het kritieke pad, baselines om afwijkingen te meten, proactieve waarschuwingen en onmiddellijk delen met alle betrokkenen.",
+      "Resultaat: u controleert uw deadlines echt, elke betrokkene weet wat hij wanneer moet leveren en u hebt een volledige historiek voor uw rapporten. De planning is verbonden met de andere modules: een bouwvertraging heeft automatisch impact op uw cashflowprognoses in de Bilan-module."
+    ]
+  },
+  "faq_title": "Veelgestelde vragen — Planning-module",
+  "faqs": [
+    [
+      "Kan ik een bestaande planning importeren uit MS Project of Excel?",
+      "Ja. BeForBuild laat u uw bestaande planningen importeren zodat u niet van nul moet starten. Uw fasen, taken en mijlpalen verschijnen direct in de interactieve Gantt, klaar om verrijkt te worden met afhankelijkheden en waarschuwingen."
+    ],
+    [
+      "Hoe werken baselines?",
+      "Een baseline is een foto van uw planning op een bepaald moment. U kunt er zoveel opslaan als nodig (initieel, na vergunning, na start...). BeForBuild legt de baseline en de reële planning over elkaar om de afwijkingen in dagen op elke taak en mijlpaal te tonen."
+    ],
+    [
+      "Kunnen externe betrokkenen de planning raadplegen?",
+      "Ja. U kunt uw betrokkenen (architect, studiebureaus, bedrijven, ontwerpleider) uitnodigen om de projectplanning te bekijken. Elke betrokkene ziet de taken die hem betreffen, de komende mijlpalen en de globale voortgang, zonder toegang tot financiële of contractuele gegevens."
+    ],
+    [
+      "Is de Planning-module verbonden met de andere modules?",
+      "Ja. De planning is verbonden met de Bilan-module (een bouwvertraging heeft impact op cashflowprognoses), de Contrats-module (contractuele fasen worden gesynchroniseerd met planningsmijlpalen) en de Documents-module (bouwdocumenten worden gekoppeld aan de betreffende fasen). De gegevens stromen tussen de modules voor een uniform beeld."
+    ]
+  ],
+  "cta": {
+    "title": "Deel een betrouwbare planning met al uw betrokkenen",
+    "desc": "Vraag een persoonlijke demo van de Planning-module aan en ontdek hoe BeForBuild de sturing van uw bouwplaatsen kan transformeren."
+  },
+  "card": {
+    "subtitle": "Planning en opvolging",
+    "benefit": "Gedeeld beeld van de planning. Geen vergeten mijlpalen meer.",
+    "features": [
+      "Interactieve Gantt met afhankelijkheden",
+      "Mijlpalen en afhankelijkheden",
+      "Baselines en versievergelijking",
+      "Automatische planningwaarschuwingen"
+    ]
+  }
+}

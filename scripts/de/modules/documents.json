@@ -1,0 +1,78 @@
+{
+  "title": "Intelligente Dokumentenverwaltung für Bauträger | BeForBuild",
+  "meta": "Dokumentenverwaltung für Bauträger mit KI und OCR. 4 Ansichtsmodi, kontextueller KI-Chat, automatisches Lesen von Dokumenten, ZIP-Upload mit Klassifizierung. Demo anfragen.",
+  "h1": "Intelligente Dokumentenverwaltung für Bauträger",
+  "subtitle": "Documents-Modul · Intelligente Dokumentenverwaltung",
+  "desc": "Ersetzen Sie verstreute Drive-Ordner, in E-Mails verlorene Anhänge und USB-Sticks, die von Hand zu Hand wandern. Die Dokumentenverwaltung von BeForBuild bündelt alle Dokumente Ihrer Immobilienoperationen mit integrierter KI, die sie liest, klassifiziert und für Sie in Sekunden findet.",
+  "features_section": {
+    "title": "Funktionen des Documents-Moduls",
+    "desc": "Alles, was ein Bauträger braucht, um seine Bau- und Projektdokumente zu organisieren, wiederzufinden und zu nutzen."
+  },
+  "features": [
+    {
+      "title": "4 Ansichtsmodi",
+      "desc": "Durchsuchen Sie Ihre Dokumente je nach Vorliebe im Raster-, Listen-, Baum- oder Akkordeonmodus. Jede Ansicht ist für einen bestimmten Zweck gedacht: schnelle visuelle Vorschau im Raster, detailliertes Sortieren in der Liste, hierarchische Erkundung im Baum oder Kategorie-Browsing im Akkordeon. Wechseln Sie mit einem Klick zwischen den Modi."
+    },
+    {
+      "title": "Kontextueller KI-Chat (RAG)",
+      "desc": "Stellen Sie Fragen in natürlicher Sprache zu Ihren Dokumenten und erhalten Sie präzise Antworten mit zitierten Quellen. Die KI nutzt RAG-Technologie (Retrieval-Augmented Generation), um Ihre gesamte Dokumentenbasis zu durchsuchen und die relevanten Informationen in Sekunden zu extrahieren – auch aus PDFs mit Hunderten von Seiten."
+    },
+    {
+      "title": "OCR und automatisches Lesen",
+      "desc": "Jedes hochgeladene Dokument wird automatisch per OCR analysiert. Pläne, gescannte Briefe, Rechnungen, Baustellenprotokolle: Die KI extrahiert den Text, erkennt den Dokumenttyp und macht ihn durchsuchbar. Kein manuelles Umbenennen oder Sortieren mehr – BeForBuild übernimmt das."
+    },
+    {
+      "title": "ZIP-Upload mit automatischer Klassifizierung",
+      "desc": "Importieren Sie einen kompletten Ordner als einzelnes ZIP. BeForBuild entpackt das Archiv, analysiert jede Datei per OCR, erkennt den Dokumenttyp (Genehmigung, Bodengutachten, CCTP, Plan...) und sortiert es automatisch in die Projektstruktur ein. Hunderte Dokumente in Minuten statt Stunden organisiert."
+    },
+    {
+      "title": "Suche in natürlicher Sprache",
+      "desc": "Tippen Sie, wonach Sie suchen, wie Sie es einem Kollegen sagen würden: \"das geotechnische Gutachten des Grundstücks in Montpellier\", \"die letzte Rechnung des Elektrikers\", \"den Plan des 2. OG\". Die KI versteht den Kontext, durchsucht alle Dokumente und liefert sofort die relevanten Ergebnisse."
+    },
+    {
+      "title": "Anpassbare Dokumenttypen",
+      "desc": "Erstellen Sie Ihre eigenen Dokumentkategorien passend zu Ihrer Organisation: DCE, DOE, technische Studien, Verwaltungsdokumente, Vergabeunterlagen... Jeder Typ kann eigene Metadaten haben. Der Baum passt sich Ihren Prozessen an, nicht umgekehrt."
+    }
+  ],
+  "why": {
+    "title": "Warum eine intelligente Dokumentenverwaltung statt Drive oder E-Mail?",
+    "paragraphs": [
+      "In einem Bauprojekt zirkulieren Hunderte von Dokumenten: Pläne, Studien, Besprechungsprotokolle, Rechnungen, Verwaltungsschreiben, Prüfberichte. Die meisten Bauträger speichern sie auf Google Drive, in freigegebenen Ordnern oder als E-Mail-Anhänge. Ergebnis: duplizierte Dateien, widersprüchliche Versionen und Stunden, die mit der Suche nach dem richtigen Dokument verloren gehen.",
+      "Das Documents-Modul von BeForBuild geht über einfachen Speicher hinaus. Dank OCR und KI wird jedes Dokument beim Upload automatisch gelesen, indexiert und klassifiziert. Sie können Ihrer Dokumentenbasis Fragen in natürlicher Sprache stellen und erhalten in Sekunden Antworten mit Quellen – statt Dutzende PDFs manuell durchzugehen.",
+      "Ergebnis: Sie finden jedes Dokument in Sekunden, Ihre Mitarbeiter und Beteiligten arbeiten mit denselben Versionen, und die KI verwandelt passive Dokumente in eine aktive Wissensbasis, die Ihre Fragen beantwortet. Eine erhebliche Zeitersparnis bei jeder Operation."
+    ]
+  },
+  "faq_title": "Häufig gestellte Fragen — Documents-Modul",
+  "faqs": [
+    [
+      "Welche Dokumentformate werden unterstützt?",
+      "BeForBuild unterstützt alle gängigen Bauformate: PDF, Bilder (JPG, PNG), Office-Dokumente (Word, Excel), DWG- und IFC-Dateien für Pläne. OCR wird automatisch auf PDFs und Bilder angewendet, um den Text zu extrahieren und den Inhalt durchsuchbar zu machen."
+    ],
+    [
+      "Wie funktioniert der KI-Chat über Dokumente?",
+      "Der KI-Chat nutzt die RAG-Technologie (Retrieval-Augmented Generation). Wenn Sie eine Frage stellen, sucht die KI die relevanten Passagen in allen indexierten Dokumenten und erzeugt eine präzise Antwort unter Nennung der Quellen. Sie können jede Antwort über die referenzierten Quelldokumente überprüfen."
+    ],
+    [
+      "Kann ich meine bestehenden Dokumente in Massen importieren?",
+      "Ja. Die ZIP-Upload-Funktion ermöglicht den Import eines kompletten Ordners in einem einzigen Vorgang. BeForBuild entpackt das Archiv, analysiert jede Datei per OCR und klassifiziert sie automatisch nach Typ. Sie können auch mehrere Dateien gleichzeitig per Drag & Drop hochladen."
+    ],
+    [
+      "Ist das Documents-Modul mit den anderen Modulen verbunden?",
+      "Ja. Dokumente sind jedem Projekt zugeordnet und aus allen Modulen zugänglich. Ein im Contrats-Modul signierter Vertrag, eine im Bilan-Modul verfolgte Rechnung, ein im Planning-Modul geteilter Zeitplan: alles ist zentralisiert und aus der Dokumentenverwaltung auffindbar. Die KI kann Informationen zwischen den Dokumenten aller Module verknüpfen."
+    ]
+  ],
+  "cta": {
+    "title": "Finden Sie jedes Dokument in Sekunden",
+    "desc": "Fordern Sie eine persönliche Demo des Documents-Moduls an und erfahren Sie, wie die KI von BeForBuild Ihre Dokumentenverwaltung verändert."
+  },
+  "card": {
+    "subtitle": "Intelligente Dokumentenverwaltung",
+    "benefit": "Alle Dokumente an einem Ort. Sofortige KI-Suche.",
+    "features": [
+      "4 Ansichtsmodi (Raster, Liste, Baum, Akkordeon)",
+      "KI-Chat über Ihre Dokumente",
+      "Automatisches Lesen gescannter Dokumente",
+      "ZIP-Upload mit automatischer Klassifizierung"
+    ]
+  }
+}

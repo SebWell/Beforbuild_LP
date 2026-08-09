@@ -1,0 +1,78 @@
+{
+  "title": "CRM en verkoop vóór oplevering voor ontwikkelaars | BeForBuild",
+  "meta": "CRM en verkoop vóór oplevering voor projectontwikkelaars. Dynamische prijstabel, volging van reserveringen en akten, geautomatiseerde verkoopdocumenten. Demo aanvragen.",
+  "h1": "CRM en verkoop vóór oplevering voor ontwikkelaars",
+  "subtitle": "Commercial-module · Verkoop en kopers-CRM",
+  "desc": "Vervang uw Excel-prijstabellen en verspreide CRM's door één tool voor verkoop vóór oplevering. Volg elke eenheid, elke koper en elke reservering van het eerste bezoek tot de notariële akte, met een geconsolideerd realtime beeld van uw commercialisering.",
+  "features_section": {
+    "title": "Functies van de Commercial-module",
+    "desc": "Alles wat een projectontwikkelaar nodig heeft om de verkoop vóór oplevering te sturen en zijn kopers te beheren."
+  },
+  "features": [
+    {
+      "title": "Dynamische prijstabel",
+      "desc": "Bouw en pas uw prijstabel eenheid per eenheid aan, met automatische berekening van de prijs per m², btw, kortingen en opties. Zie in één oogopslag welke eenheden beschikbaar, gereserveerd of verkocht zijn. Elke wijziging wordt geregistreerd om de prijsevolutie van uw programma te kunnen traceren."
+    },
+    {
+      "title": "Volging van reserveringen en akten",
+      "desc": "Volg elke eenheid van de voorreservering tot de authentieke akte bij de notaris. Reserveringscontracten, oproepbare fondsen, vervulling van opschortende voorwaarden, notariële ondertekening: elke fase wordt gedocumenteerd met zijn deadlines en automatische waarschuwingen."
+    },
+    {
+      "title": "Kopers-CRM",
+      "desc": "Centraliseer alle informatie van uw kopers: contactgegevens, uitwisselingshistoriek, bezoeken, verzonden documenten en voorkeuren. Kwalificeer uw prospects, volg op op het juiste moment en laat geen potentiële koper meer door de mazen glippen. Een visuele pipeline toont de status van elke relatie in realtime."
+    },
+    {
+      "title": "Geautomatiseerde verkoopdocumenten",
+      "desc": "Genereer automatisch uw reserveringscontracten, beschrijvende notities, verkoopplannen en oproepbare fondsen uit de gegevens van eenheid en koper. Geen kopiëren-plakken tussen Word-bestanden meer: de documenten zijn vooraf ingevuld, conform en klaar om in enkele klikken te ondertekenen."
+    },
+    {
+      "title": "Financiële simulaties voor kopers",
+      "desc": "Bied uw kopers gepersonaliseerde financieringssimulaties: gesubsidieerde leningen, klassieke leningen, maandelijkse afbetalingen, notariskosten, garanties. Toon in seconden of hun project haalbaar is en versnel de aankoopbeslissing. Een krachtig overtuigingsmiddel voor uw commercieel team op het terrein."
+    },
+    {
+      "title": "Commercieel dashboard",
+      "desc": "Stuur uw commercialisering met kernindicatoren in realtime: commercialiseringsgraad, gereserveerde vs. verkochte omzet, gemiddelde verkoopduur, beschikbare voorraad per type. Identificeer de eenheden die slecht verkopen, pas uw prijzen aan en anticipeer uw cashflowstromen."
+    }
+  ],
+  "why": {
+    "title": "Waarom een dedicated tool voor verkoop vóór oplevering?",
+    "paragraphs": [
+      "De commercialisering is de cashflowmotor van een vastgoedontwikkelingsoperatie. Toch beheren de meeste ontwikkelaars hun prijstabel nog in Excel, hun kopers in een generiek CRM (of zelfs op notities) en hun verkoopdocumenten met de hand. Resultaat: prijsfouten, vergeten kopers, traag lopende reserveringen en geen betrouwbaar zicht op de commerciële voortgang.",
+      "De Commercial-module van BeForBuild centraliseert de volledige verkoopketen in één tool: dynamische prijstabel, kopers-CRM, volging van reserveringen en akten, automatische documentgeneratie, financiële simulaties en realtime dashboard. Elke eenheid wordt gevolgd van de verkoopstart tot de notariële akte.",
+      "Resultaat: u versnelt uw verkopen, vermindert fouten en krijgt een geconsolideerd realtime beeld van uw commercialisering. De module is verbonden met de financiële begroting voor een onmiddellijke impact op uw cashflow- en margesprognoses."
+    ]
+  },
+  "faq_title": "Veelgestelde vragen — Commercial-module",
+  "faqs": [
+    [
+      "Hoe werkt de dynamische prijstabel?",
+      "De prijstabel wordt eenheid per eenheid opgebouwd met oppervlakten, types, verdiepingen, oriëntaties en opties. Prijs per m², btw en kortingen worden automatisch berekend. U kunt prijzen individueel of per batch aanpassen, en elke wijziging wordt geregistreerd. De status van elke eenheid (beschikbaar, gereserveerd, verkocht) wordt realtime bijgewerkt."
+    ],
+    [
+      "Zijn de verkopen verbonden met de financiële begroting?",
+      "Ja. Elke reservering en elke ondertekende akte vloeit automatisch naar de Bilan-module. Uw omzet, cashflowprognose en marge worden realtime bijgewerkt volgens de commerciële voortgang. Geen herinvoer van gegevens tussen tools meer."
+    ],
+    [
+      "Kunnen reserveringscontracten automatisch worden gegenereerd?",
+      "Ja. Uit de informatie van eenheid en koper genereert BeForBuild automatisch het vooraf ingevulde reserveringscontract, de beschrijvende notitie en de verplichte bijlagen. De documenten voldoen aan de regelgeving voor verkoop vóór oplevering en kunnen rechtstreeks via het platform elektronisch worden ondertekend."
+    ],
+    [
+      "Beheert het CRM de koperopvolging?",
+      "Ja. Het kopers-CRM bevat een visuele pipeline met kwalificatiefasen (prospect, bezoek gedaan, offerte verstuurd, reservering). U kunt herinneringen en opvolgingen programmeren, de volledige uitwisselingshistoriek raadplegen en snel identificeren welke kopers opgevolgd moeten worden om uw verkooptempo aan te houden."
+    ]
+  ],
+  "cta": {
+    "title": "Stuur uw verkopen met een echt tool",
+    "desc": "Vraag een persoonlijke demo van de Commercial-module aan en ontdek hoe BeForBuild uw verkoop vóór oplevering kan versnellen."
+  },
+  "card": {
+    "subtitle": "Verkoop en kopers-CRM",
+    "benefit": "Stuur uw verkopen. Geen Excel-prijstabellen meer.",
+    "features": [
+      "Dynamische prijstabel",
+      "Volging van reserveringen en akten",
+      "Geautomatiseerde verkoopdocumenten",
+      "Financiële simulaties voor kopers"
+    ]
+  }
+}

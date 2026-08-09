@@ -1,0 +1,78 @@
+{
+  "title": "Software de planificación de obras para promotores inmobiliarios | BeForBuild",
+  "meta": "Planificación de obras para promotores inmobiliarios. Gantt interactivo, hitos, dependencias, líneas de base, alertas de planificación automáticas. Solicite una demo.",
+  "h1": "Software de planificación de obras para promotores inmobiliarios",
+  "subtitle": "Módulo Planning · Planificación y seguimiento",
+  "desc": "Dirija sus obras con un diagrama de Gantt interactivo, hitos claros, dependencias entre tareas y líneas de base para medir el avance real. Alertas automáticas, plantillas reutilizables y compartición con todos sus intervinientes: mantenga el control de sus plazos.",
+  "features_section": {
+    "title": "Funcionalidades del módulo Planning",
+    "desc": "Todo lo que un promotor inmobiliario necesita para planificar sus operaciones, seguir el avance y anticipar los retrasos."
+  },
+  "features": [
+    {
+      "title": "Diagrama de Gantt interactivo",
+      "desc": "Visualice toda su operación en un Gantt interactivo: fases, tareas, duraciones y camino crítico. Mueva las barras con arrastrar y soltar, ajuste las duraciones en tiempo real y obtenga una visión inmediata de su obra. Adiós a los archivos MS Project que nadie actualiza."
+    },
+    {
+      "title": "Hitos y dependencias",
+      "desc": "Defina hitos clave (licencia purgada, inicio de cimentaciones, cubierta, entrega...) y relacione sus tareas con dependencias fin-inicio, inicio-inicio o fin-fin. BeForBuild calcula automáticamente los impactos en cascada: si una tarea se desplaza, ve inmediatamente las consecuencias en toda la planificación."
+    },
+    {
+      "title": "Líneas de base y comparación",
+      "desc": "Registre líneas de base en cada etapa clave de su proyecto y compare el avance real con la planificación inicial. Identifique de un vistazo las derivas, mida las desviaciones en días y documente las causas de retraso. Una herramienta indispensable para sus reportings de inversores y reuniones de obra."
+    },
+    {
+      "title": "Alertas de planificación automáticas",
+      "desc": "Reciba alertas automáticas cuando se acerca un hito, una tarea se retrasa o se impacta una dependencia crítica. Configure sus umbrales de alerta (D-7, D-3, D-1) y no descubra más los retrasos en las reuniones de obra. Anticipe en lugar de sufrir."
+    },
+    {
+      "title": "Plantillas de planificación",
+      "desc": "Cree plantillas de planificación tipo (residencia colectiva, parcelación, rehabilitación...) y aplíquelas con un clic a sus nuevos proyectos. Ahorre horas de entrada de datos y estandarice sus operaciones. Cada plantilla es personalizable: añada o elimine fases según la especificidad del proyecto."
+    },
+    {
+      "title": "Sincronización entre intervinientes",
+      "desc": "Comparta su planificación en tiempo real con todos los intervinientes del proyecto: arquitecto, BET, empresas, director de obra. Cada uno ve las tareas que le conciernen, los vencimientos próximos y el avance global. No más envíos de PDF por email a cada actualización: todos trabajan sobre la misma versión."
+    }
+  ],
+  "why": {
+    "title": "¿Por qué sustituir Excel y MS Project?",
+    "paragraphs": [
+      "La mayoría de los promotores inmobiliarios gestionan aún su planificación en archivos Excel compartidos o licencias MS Project que solo domina el director técnico. Resultado: la planificación nunca está al día, los intervinientes trabajan sobre versiones obsoletas y los retrasos se descubren demasiado tarde.",
+      "El módulo Planning de BeForBuild está diseñado específicamente para promotores inmobiliarios: Gantt interactivo accesible desde cualquier navegador, hitos y dependencias con cálculo automático del camino crítico, líneas de base para medir las derivas, alertas proactivas y compartición instantánea con todos los intervinientes.",
+      "Resultado: domina realmente sus plazos, cada interviniente sabe qué debe entregar y cuándo, y dispone de un historial completo para sus reportings. La planificación está conectada a los demás módulos: un retraso de obra impacta automáticamente sus previsiones de tesorería en el módulo Bilan."
+    ]
+  },
+  "faq_title": "Preguntas frecuentes — Módulo Planning",
+  "faqs": [
+    [
+      "¿Se puede importar una planificación existente desde MS Project o Excel?",
+      "Sí. BeForBuild permite importar sus planificaciones existentes para no partir de cero. Recupera sus fases, tareas e hitos directamente en el Gantt interactivo, listos para enriquecerse con dependencias y alertas."
+    ],
+    [
+      "¿Cómo funcionan las líneas de base?",
+      "Una línea de base es una foto de su planificación en un momento dado. Puede registrar tantas como necesite (línea inicial, post-licencia, post-inicio...). BeForBuild superpone la línea de base y la planificación real para visualizar las desviaciones en días de cada tarea y hito."
+    ],
+    [
+      "¿Los intervinientes externos pueden consultar la planificación?",
+      "Sí. Puede invitar a sus intervinientes (arquitecto, BET, empresas, director de obra) a consultar la planificación del proyecto. Cada uno ve las tareas que le conciernen, los hitos próximos y el avance global, sin acceso a los datos financieros o contractuales."
+    ],
+    [
+      "¿El módulo Planning está conectado a los demás módulos?",
+      "Sí. La planificación está conectada al módulo Bilan (un retraso de obra impacta las previsiones de tesorería), al módulo Contrats (las fases contractuales se sincronizan con los hitos de planificación) y al módulo Documents (los documentos de obra se vinculan a las fases correspondientes). Los datos circulan entre módulos para una visión unificada de la operación."
+    ]
+  ],
+  "cta": {
+    "title": "Comparta una planificación fiable con todos sus intervinientes",
+    "desc": "Solicite una demostración personalizada del módulo Planning y descubra cómo BeForBuild puede transformar el pilotaje de sus obras."
+  },
+  "card": {
+    "subtitle": "Planificación y seguimiento",
+    "benefit": "Visión compartida de la planificación. No más hitos olvidados.",
+    "features": [
+      "Gantt interactivo con dependencias",
+      "Hitos y dependencias",
+      "Líneas de base y comparación de versiones",
+      "Alertas de planificación automáticas"
+    ]
+  }
+}

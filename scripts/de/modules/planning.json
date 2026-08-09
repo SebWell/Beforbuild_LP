@@ -1,0 +1,78 @@
+{
+  "title": "Bauzeitplanungs-Software für Bauträger | BeForBuild",
+  "meta": "Bauzeitplanung für Bauträger. Interaktives Gantt, Meilensteine, Abhängigkeiten, Baselines, automatische Planungswarnungen. Demo anfragen.",
+  "h1": "Bauzeitplanungs-Software für Bauträger",
+  "subtitle": "Planning-Modul · Planung und Nachverfolgung",
+  "desc": "Steuern Sie Ihre Baustellen mit einem interaktiven Gantt-Diagramm, klaren Meilensteinen, Abhängigkeiten zwischen Aufgaben und Baselines zur Messung des realen Fortschritts. Automatische Warnungen, wiederverwendbare Vorlagen und Teilen mit allen Beteiligten: behalten Sie Ihre Fristen im Griff.",
+  "features_section": {
+    "title": "Funktionen des Planning-Moduls",
+    "desc": "Alles, was ein Bauträger braucht, um seine Projekte zu planen, den Fortschritt zu verfolgen und Verzögerungen vorwegzunehmen."
+  },
+  "features": [
+    {
+      "title": "Interaktives Gantt-Diagramm",
+      "desc": "Visualisieren Sie Ihre gesamte Operation in einem interaktiven Gantt: Phasen, Aufgaben, Dauern und kritischer Pfad. Verschieben Sie Balken per Drag & Drop, passen Sie Dauern in Echtzeit an und erhalten Sie einen sofortigen Überblick über Ihre Baustelle. Schluss mit MS-Project-Dateien, die niemand aktualisiert."
+    },
+    {
+      "title": "Meilensteine und Abhängigkeiten",
+      "desc": "Definieren Sie Schlüsselmeilensteine (Baugenehmigung, Fundamentstart, Rohbau, Übergabe...) und verknüpfen Sie Aufgaben mit Ende-Anfang-, Anfang-Anfang- oder Ende-Ende-Abhängigkeiten. BeForBuild berechnet automatisch die Kaskadeneffekte: rutscht eine Aufgabe, sehen Sie sofort die Folgen für den gesamten Zeitplan."
+    },
+    {
+      "title": "Baselines und Vergleich",
+      "desc": "Speichern Sie Baselines in jeder Schlüsselphase Ihres Projekts und vergleichen Sie den realen Fortschritt mit dem ursprünglichen Zeitplan. Erkennen Sie Abweichungen auf einen Blick, messen Sie Abweichungen in Tagen und dokumentieren Sie Verzögerungsursachen. Ein unverzichtbares Tool für Investoren-Berichte und Baustellenbesprechungen."
+    },
+    {
+      "title": "Automatische Planungswarnungen",
+      "desc": "Erhalten Sie automatische Warnungen, wenn ein Meilenstein näher rückt, eine Aufgabe in Verzug gerät oder eine kritische Abhängigkeit betroffen ist. Konfigurieren Sie Ihre Alarmschwellen (T-7, T-3, T-1) und entdecken Sie Verzögerungen nicht mehr erst in der Baustellenbesprechung. Antizipieren statt erleiden."
+    },
+    {
+      "title": "Planungsvorlagen",
+      "desc": "Erstellen Sie Standard-Planungsvorlagen (Geschosswohnungsbau, Parzellierung, Sanierung...) und wenden Sie sie mit einem Klick auf neue Projekte an. Sparen Sie Stunden bei der Eingabe und standardisieren Sie Ihre Projekte. Jede Vorlage ist anpassbar: fügen Sie je nach Projektspezifik Phasen hinzu oder entfernen Sie sie."
+    },
+    {
+      "title": "Synchronisierung zwischen Beteiligten",
+      "desc": "Teilen Sie Ihren Zeitplan in Echtzeit mit allen Projektbeteiligten: Architekt, Ingenieurbüros, Unternehmen, Planer. Jeder sieht die ihn betreffenden Aufgaben, kommende Fristen und den Gesamtfortschritt. Kein Versenden von PDFs per E-Mail mehr – alle arbeiten an derselben Version."
+    }
+  ],
+  "why": {
+    "title": "Warum Excel und MS Project ersetzen?",
+    "paragraphs": [
+      "Die meisten Bauträger verwalten ihre Planung noch auf geteilten Excel-Dateien oder MS-Project-Lizenzen, die nur der technische Leiter beherrscht. Ergebnis: Der Zeitplan ist nie aktuell, die Beteiligten arbeiten mit veralteten Versionen und Verzögerungen werden zu spät erkannt.",
+      "Das Planning-Modul von BeForBuild ist speziell für Bauträger entwickelt: interaktives Gantt aus jedem Browser, Meilensteine und Abhängigkeiten mit automatischer kritischer-Pfad-Berechnung, Baselines zur Abweichungsmessung, proaktive Warnungen und sofortiges Teilen mit allen Beteiligten.",
+      "Ergebnis: Sie kontrollieren Ihre Fristen wirklich, jeder Beteiligte weiß, was er wann liefern muss, und Sie haben eine vollständige Historie für Ihre Berichte. Der Zeitplan ist mit den anderen Modulen verbunden – eine Baustellenverzögerung wirkt sich automatisch auf Ihre Liquiditätsprognosen im Bilan-Modul aus."
+    ]
+  },
+  "faq_title": "Häufig gestellte Fragen — Planning-Modul",
+  "faqs": [
+    [
+      "Kann ich einen bestehenden Zeitplan aus MS Project oder Excel importieren?",
+      "Ja. BeForBuild ermöglicht den Import Ihrer bestehenden Zeitpläne, damit Sie nicht von null beginnen. Ihre Phasen, Aufgaben und Meilensteine erscheinen direkt im interaktiven Gantt und können mit Abhängigkeiten und Warnungen angereichert werden."
+    ],
+    [
+      "Wie funktionieren Baselines?",
+      "Eine Baseline ist ein Schnappschuss Ihres Zeitplans zu einem bestimmten Zeitpunkt. Sie können beliebig viele speichern (Initial, nach Genehmigung, nach Start...). BeForBuild legt Baseline und realen Zeitplan übereinander, um die Abweichungen in Tagen bei jeder Aufgabe und jedem Meilenstein zu zeigen."
+    ],
+    [
+      "Können externe Beteiligte den Zeitplan einsehen?",
+      "Ja. Sie können Ihre Beteiligten (Architekt, Ingenieurbüros, Unternehmen, Planer) zur Ansicht des Projektzeitplans einladen. Jeder sieht die ihn betreffenden Aufgaben, kommende Meilensteine und den Gesamtfortschritt, ohne Zugriff auf Finanz- oder Vertragsdaten."
+    ],
+    [
+      "Ist das Planning-Modul mit den anderen Modulen verbunden?",
+      "Ja. Der Zeitplan ist mit dem Bilan-Modul verbunden (eine Baustellenverzögerung wirkt sich auf Liquiditätsprognosen aus), mit dem Contrats-Modul (vertragliche Phasen werden mit Planungsmeilensteinen synchronisiert) und mit dem Documents-Modul (Baustellendokumente werden den entsprechenden Phasen zugeordnet). Die Daten fließen zwischen den Modulen für eine einheitliche Sicht."
+    ]
+  ],
+  "cta": {
+    "title": "Teilen Sie einen zuverlässigen Zeitplan mit allen Beteiligten",
+    "desc": "Fordern Sie eine persönliche Demo des Planning-Moduls an und erfahren Sie, wie BeForBuild die Steuerung Ihrer Baustellen verändern kann."
+  },
+  "card": {
+    "subtitle": "Planung und Nachverfolgung",
+    "benefit": "Gemeinsame Sicht auf den Zeitplan. Keine vergessenen Meilensteine.",
+    "features": [
+      "Interaktives Gantt mit Abhängigkeiten",
+      "Meilensteine und Abhängigkeiten",
+      "Baselines und Versionsvergleich",
+      "Automatische Planungswarnungen"
+    ]
+  }
+}

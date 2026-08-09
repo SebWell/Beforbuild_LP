@@ -1,0 +1,78 @@
+{
+  "title": "Intelligent documentbeheer voor projectontwikkelaars | BeForBuild",
+  "meta": "Documentbeheer voor projectontwikkelaars met AI en OCR. 4 weergavemodi, contextuele AI-chat, automatisch lezen van documenten, ZIP-upload met classificatie. Demo aanvragen.",
+  "h1": "Intelligent documentbeheer voor projectontwikkelaars",
+  "subtitle": "Documents-module · Intelligent documentbeheer",
+  "desc": "Vervang verspreide Drive-mappen, verloren bijlagen in e-mails en USB-sticks die van hand tot hand gaan. Het documentbeheer van BeForBuild centraliseert alle documenten van uw vastgoedoperaties met geïntegreerde AI die ze leest, classificeert en in seconden voor u terugvindt.",
+  "features_section": {
+    "title": "Functies van de Documents-module",
+    "desc": "Alles wat een projectontwikkelaar nodig heeft om zijn bouw- en projectdocumenten te organiseren, terug te vinden en te benutten."
+  },
+  "features": [
+    {
+      "title": "4 weergavemodi",
+      "desc": "Navigeer door uw documenten in raster-, lijst-, boom- of accordeonmodus volgens uw voorkeur. Elke weergave is bedoeld voor een specifiek gebruik: snelle visuele preview in raster, gedetailleerd sorteren in lijst, hiërarchische verkenning in boom of browsen per categorie in accordeon. Schakel met één klik tussen de modi."
+    },
+    {
+      "title": "Contextuele AI-chat (RAG)",
+      "desc": "Stel vragen in natuurlijke taal over uw documenten en krijg nauwkeurige antwoorden met geciteerde bronnen. De AI maakt gebruik van RAG-technologie (Retrieval-Augmented Generation) om uw volledige documentbasis te doorzoeken en de relevante informatie in seconden te extraheren, zelfs uit PDF's van honderden pagina's."
+    },
+    {
+      "title": "OCR en automatisch lezen",
+      "desc": "Elk geüpload document wordt automatisch door OCR geanalyseerd. Plannen, gescande brieven, facturen, bouwplaatsverslagen: de AI extraheert de tekst, herkent het documenttype en maakt het doorzoekbaar. Geen handmatig hernoemen of sorteren meer — BeForBuild doet het voor u."
+    },
+    {
+      "title": "ZIP-upload met automatische classificatie",
+      "desc": "Importeer een volledige map als één ZIP. BeForBuild pakt het archief uit, analyseert elk bestand met OCR, herkent het documenttype (vergunning, bodemonderzoek, CCTP, plan...) en archiveert het automatisch in de projectstructuur. Honderden documenten georganiseerd in minuten in plaats van uren."
+    },
+    {
+      "title": "Zoeken in natuurlijke taal",
+      "desc": "Typ wat u zoekt zoals u het tegen een collega zou zeggen: \"het geotechnisch rapport van de grond in Montpellier\", \"de laatste factuur van de elektricien\", \"het plan van de 2e verdieping\". De AI begrijpt de context, doorzoekt al uw documenten en toont onmiddellijk de relevante resultaten."
+    },
+    {
+      "title": "Aanpasbare documenttypes",
+      "desc": "Maak uw eigen documentcategorieën passend bij uw organisatie: DCE, DOE, technische studies, administratieve documenten, aanbestedingsstukken... Elk type kan specifieke metadata hebben. De structuur past zich aan uw processen aan, niet omgekeerd."
+    }
+  ],
+  "why": {
+    "title": "Waarom intelligent documentbeheer verkiezen boven Drive of e-mail?",
+    "paragraphs": [
+      "Bij een vastgoedontwikkelingsproject circuleren honderden documenten: plannen, studies, vergaderverslagen, facturen, administratieve brieven, keuringsrapporten. De meeste ontwikkelaars slaan ze op op Google Drive, in gedeelde mappen of als e-mailbijlagen. Resultaat: gedupliceerde bestanden, tegenstrijdige versies en uren verloren om het juiste document te vinden.",
+      "De Documents-module van BeForBuild gaat verder dan eenvoudige opslag. Dankzij OCR en AI wordt elk document bij upload automatisch gelezen, geïndexeerd en geclassificeerd. U kunt uw documentbasis vragen stellen in natuurlijke taal en in seconden antwoorden met bronnen krijgen, in plaats van handmatig tientallen PDF's te doorlopen.",
+      "Resultaat: u vindt elk document in seconden, uw medewerkers en betrokkenen werken met dezelfde versies, en de AI verandert passieve documenten in een actieve kennisbank die uw vragen beantwoordt. Een aanzienlijke tijdswinst bij elke operatie."
+    ]
+  },
+  "faq_title": "Veelgestelde vragen — Documents-module",
+  "faqs": [
+    [
+      "Welke documentformaten worden ondersteund?",
+      "BeForBuild ondersteunt alle gangbare bouwformaten: PDF, afbeeldingen (JPG, PNG), Office-documenten (Word, Excel), DWG- en IFC-bestanden voor plannen. OCR wordt automatisch toegepast op PDF's en afbeeldingen om de tekst te extraheren en de inhoud doorzoekbaar te maken."
+    ],
+    [
+      "Hoe werkt de AI-chat over documenten?",
+      "De AI-chat gebruikt RAG-technologie (Retrieval-Augmented Generation). Wanneer u een vraag stelt, zoekt de AI de relevante passages in al uw geïndexeerde documenten en genereert een nauwkeurig antwoord met vermelding van de bronnen. U kunt elk antwoord verifiëren via de gerefereerde brondocumenten."
+    ],
+    [
+      "Kan ik mijn bestaande documenten in massa importeren?",
+      "Ja. Met de ZIP-uploadfunctie kunt u een volledige map in één bewerking importeren. BeForBuild pakt het archief uit, analyseert elk bestand met OCR en classificeert het automatisch volgens type. U kunt ook meerdere bestanden tegelijk verslepen."
+    ],
+    [
+      "Is de Documents-module verbonden met de andere modules?",
+      "Ja. Documenten worden aan elk project gekoppeld en zijn toegankelijk vanuit alle modules. Een in de Contrats-module ondertekend contract, een in de Bilan-module gevolgde factuur, een in de Planning-module gedeelde planning: alles is gecentraliseerd en vindbaar vanuit het documentbeheer. De AI kan informatie tussen de documenten van alle modules verknopen."
+    ]
+  ],
+  "cta": {
+    "title": "Vind elk document in seconden",
+    "desc": "Vraag een persoonlijke demo van de Documents-module aan en ontdek hoe de AI van BeForBuild uw documentbeheer transformeert."
+  },
+  "card": {
+    "subtitle": "Intelligent documentbeheer",
+    "benefit": "Al uw documenten op één plaats. Onmiddellijke AI-zoekopdracht.",
+    "features": [
+      "4 weergavemodi (raster, lijst, boom, accordeon)",
+      "AI-chat over uw documenten",
+      "Automatisch lezen van gescande documenten",
+      "ZIP-upload met automatische classificatie"
+    ]
+  }
+}
