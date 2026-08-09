@@ -3,6 +3,7 @@
 import { useState, type JSX } from "react";
 import { Icon } from "@/components/icons";
 import { withLang, type Lang } from "@/lib/i18n";
+import { calFor } from "@/lib/site";
 
 // Section pricing (offre découverte + toggle mensuel/annuel + 3 tiers).
 // Reproduit exactement le comportement de l'ancien site (swap prix + href).
@@ -144,7 +145,7 @@ export function PricingSection({
             dangerouslySetInnerHTML={{ __html: pricing.custom.text }}
           />
           <a
-            href="https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com"
+            href={calFor(lang)}
             className="btn-outline"
           >
             {pricing.custom.cta}

@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { TeaserVideo } from "@/components/teaser-video";
 import type { ModuleCard } from "@/lib/db";
 import { localizedPath, type Lang, type Dict } from "@/lib/i18n";
-import { LINKS } from "@/lib/site";
+import { LINKS, calFor } from "@/lib/site";
 
 export type HomeData = {
   hero: { badge: string; h1: string; subtitle: string; desc: string; cta_demo: string; cta_modules: string; photo_alt: string };
@@ -71,7 +71,7 @@ export function Home({
               <p className="hero-subtitle">{d.hero.subtitle}</p>
               <p className="hero-desc">{d.hero.desc}</p>
               <div className="hero-btns">
-                <a href={LINKS.cal} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {d.hero.cta_demo}
                   <Icon name="arrow-right" size={14} />
                 </a>
@@ -326,7 +326,7 @@ export function Home({
               <h2 className="cta-title">{d.contact.title}</h2>
               <p className="cta-desc">{d.contact.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={LINKS.cal} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {d.contact.cta_demo}
                   <Icon name="arrow-right" size={14} />
                 </a>

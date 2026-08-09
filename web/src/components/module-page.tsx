@@ -4,7 +4,7 @@ import { Accordion } from "@/components/accordion";
 import { Icon } from "@/components/icons";
 import type { ModuleData } from "@/lib/db";
 import { localizedPath, type Lang, type Dict } from "@/lib/i18n";
-import { LINKS } from "@/lib/site";
+import { LINKS, calFor } from "@/lib/site";
 
 export function ModulePage({
   d,
@@ -31,7 +31,7 @@ export function ModulePage({
             <p className="subtitle">{d.subtitle}</p>
             <p className="desc">{d.desc}</p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <a href={LINKS.cal} className="btn-primary">
+              <a href={calFor(lang)} className="btn-primary">
                 {dict.demo}
                 <Icon name="arrow-right" size={14} />
               </a>
@@ -117,7 +117,7 @@ export function ModulePage({
               <h2 className="cta-title">{d.cta.title}</h2>
               <p className="cta-desc">{d.cta.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={LINKS.cal} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {dict.demo}
                   <Icon name="arrow-right" size={14} />
                 </a>

@@ -4,7 +4,7 @@ import { Accordion } from "@/components/accordion";
 import { Icon } from "@/components/icons";
 import type { LandingData, ModuleCard } from "@/lib/db";
 import { localizedPath, type Lang, type Dict } from "@/lib/i18n";
-import { LINKS } from "@/lib/site";
+import { LINKS, calFor } from "@/lib/site";
 
 // Page métier (landing SEO), ex. /marchand-de-biens. Reprend le design des pages modules.
 export function LandingPage({
@@ -34,7 +34,7 @@ export function LandingPage({
             <p className="subtitle">{d.lead}</p>
             <p className="desc">{d.desc}</p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <a href={LINKS.cal} className="btn-primary">
+              <a href={calFor(lang)} className="btn-primary">
                 {dict.demo}
                 <Icon name="arrow-right" size={14} />
               </a>
@@ -141,7 +141,7 @@ export function LandingPage({
               <h2 className="cta-title">{d.cta.title}</h2>
               <p className="cta-desc">{d.cta.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={LINKS.cal} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {dict.demo}
                   <Icon name="arrow-right" size={14} />
                 </a>

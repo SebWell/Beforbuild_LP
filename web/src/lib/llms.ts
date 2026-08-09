@@ -1,5 +1,5 @@
 import { loadLandingRefs, loadModuleCards, loadHome } from "@/lib/db";
-import { SITE_URL, LINKS } from "@/lib/site";
+import { SITE_URL, LINKS, calFor } from "@/lib/site";
 import { withLang, type Lang } from "@/lib/i18n";
 
 // Corpus GEO (/llms.txt) généré au runtime depuis D1, par langue.
@@ -315,7 +315,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     api: LINKS.api,
     mcp: LINKS.mcp,
     solo: withLang(LINKS.registerSolo, lang),
-    cal: LINKS.cal,
+    cal: calFor(lang),
   };
 
   const modulesText = modules
@@ -409,7 +409,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     `- [${d.lien_app}](${withLang(LINKS.app, lang)})`,
     `- [${d.lien_mcp}](${LINKS.mcpHealth})`,
     `- [${d.lien_api}](${LINKS.api})`,
-    `- [${d.lien_cal}](${LINKS.cal})`,
+    `- [${d.lien_cal}](${calFor(lang)})`,
     "",
   ].join("\n");
 }
