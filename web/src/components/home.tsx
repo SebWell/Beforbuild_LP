@@ -20,7 +20,8 @@ export type HomeData = {
   };
   modules_section: { title: string; desc: string; link?: { text: string; href: string } };
   ia: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
-  api: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
+  api: { title: string; desc: string; docs_note?: string; cards: { icon: string; title: string; desc: string }[] };
+  collaboration: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   process: { title: string; steps: { num: string; title: string; desc: string; points: string[] }[] };
   pricing: {
     header_title: string;
@@ -258,6 +259,36 @@ export function Home({
             </div>
             <div className="api-grid">
               {d.api.cards.map((card, i) => (
+                <div className="process-card api-card" key={i}>
+                  <div className="api-icon">
+                    <Icon name={card.icon} size={22} />
+                  </div>
+                  <div>
+                    <div className="process-title">{card.title}</div>
+                    <div className="process-desc">{card.desc}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            {d.api.docs_note ? (
+              <p style={{ textAlign: "center", color: "var(--muted)", fontSize: 14, marginTop: 24 }}>
+                {d.api.docs_note}
+              </p>
+            ) : null}
+          </div>
+        </section>
+      </FadeIn>
+
+      {/* COLLABORATION */}
+      <FadeIn>
+        <section className="section section-alt">
+          <div className="container">
+            <div className="section-header">
+              <h2>{d.collaboration.title}</h2>
+              <p>{d.collaboration.desc}</p>
+            </div>
+            <div className="platform-grid">
+              {d.collaboration.cards.map((card, i) => (
                 <div className="process-card api-card" key={i}>
                   <div className="api-icon">
                     <Icon name={card.icon} size={22} />

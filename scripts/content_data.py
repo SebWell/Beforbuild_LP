@@ -412,10 +412,20 @@ HOME = {
     },
     "api": {
         "title": "Une plateforme ouverte et connectable",
-        "desc": "BeForBuild n'est pas une boîte noire. Votre écosystème se branche directement dessus.",
+        "desc": "BeForBuild n'est pas une boîte noire. Votre écosystème se branche directement dessus : services, outils et agents IA.",
         "cards": [
-            {"icon": "activity", "title": "API complète", "desc": "Toutes les données de BeForBuild sont accessibles via une API. Connectez vos outils existants, automatisez vos processus, intégrez BeForBuild dans votre écosystème."},
-            {"icon": "layers", "title": "Connexions MCP pour agents IA", "desc": "Vos agents IA (ChatGPT, Claude, Copilot...) peuvent interroger et piloter BeForBuild directement. Vos assistants virtuels accèdent à vos projets, documents et bilans en temps réel."},
+            {"icon": "activity", "title": "API REST complète", "desc": "Toutes les données de BeForBuild sont accessibles via une API REST complète : projets, bilans, contrats, documents. Connectez vos outils existants, automatisez vos processus, intégrez BeForBuild dans votre écosystème."},
+            {"icon": "layers", "title": "Serveur MCP pour agents IA", "desc": "Vos agents IA (ChatGPT, Claude, Copilot, Perplexity...) peuvent interroger et piloter BeForBuild via le serveur MCP intégré. Vos assistants virtuels accèdent à vos projets, documents et bilans en temps réel."},
+        ],
+        "docs_note": "Toute la documentation API et MCP est disponible directement dans l'application.",
+    },
+    "collaboration": {
+        "title": "Conçue pour travailler à plusieurs",
+        "desc": "Vos opérations mobilisent des équipes et des intervenants : chacun accède exactement à ce qu'il doit voir.",
+        "cards": [
+            {"icon": "user", "title": "Autorisations granulaires", "desc": "Des droits paramétrés par opération, par service et par poste : chaque collaborateur et chaque intervenant ne voit que ce qui le concerne."},
+            {"icon": "users", "title": "Collaboration en temps réel", "desc": "Toute l'équipe travaille sur la même base de projets, avec un historique complet des actions, validations et documents."},
+            {"icon": "shield", "title": "Délégations et signatures", "desc": "Définissez qui peut valider, modifier ou signer, avec des niveaux adaptés à votre organisation et à chaque opération."},
         ],
     },
     "process": {

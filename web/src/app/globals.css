@@ -678,6 +678,12 @@ h3 {
   gap: 20px;
 }
 
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
 .api-card {
   display: flex;
   gap: 16px;
@@ -1391,6 +1397,11 @@ h3 {
 
   .api-grid {
     grid-template-columns: 1fr;
+  }
+
+  .platform-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
   }
 
   .hero-btns {
