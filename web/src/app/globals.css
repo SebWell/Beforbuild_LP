@@ -109,7 +109,7 @@ body {
   color: var(--brand-dark);
 }
 
-.navbar-cta {
+.navbar-links a.navbar-cta {
   background: var(--brand);
   color: #fff;
   padding: 6px 16px;
@@ -118,7 +118,7 @@ body {
   transition: background 0.2s;
 }
 
-.navbar-cta:hover {
+.navbar-links a.navbar-cta:hover {
   background: var(--brand-dark);
   color: #fff;
 }
@@ -166,13 +166,19 @@ body {
   border-bottom: none;
 }
 
-.mobile-menu .navbar-cta {
+.mobile-menu a.navbar-cta {
   display: block;
   text-align: center;
   margin-top: 12px;
   padding: 10px 20px;
   border-radius: 6px;
   font-weight: 600;
+  color: #fff;
+}
+
+.mobile-menu a.navbar-cta:hover {
+  background: var(--brand-dark);
+  color: #fff;
 }
 
 /* -- TYPOGRAPHY -- */
