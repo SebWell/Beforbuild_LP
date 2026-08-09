@@ -1,9 +1,9 @@
 {
   "title": "Property flipping software: deal appraisal, renovation and resale | BeForBuild",
-  "meta": "Software for property flippers. Deal appraisal for buy-renovate-resell, renovation budget, renovation project tracking, margin VAT, resale CRM. Request a demo.",
+  "meta": "Software for property flippers. Deal appraisal for buy-renovate-resell, renovation budget, renovation project tracking, resale CRM. Request a demo.",
   "h1": "Property flipping software: manage every deal from purchase to resale",
   "lead": "Deal appraisal, renovation budget, project tracking, tax: everything a property flipper needs to master, in one platform.",
-  "desc": "BeForBuild structures your buy-renovate-resell activity the way a developer structures its projects. Every property is a project: acquisition appraisal, renovation budget, site tracking, margin tax and resale, all connected and shared with your partners.",
+  "desc": "BeForBuild structures your buy-renovate-resell activity the way a developer structures its projects. Every property is a project: acquisition appraisal, renovation budget, site tracking and resale, all connected and shared with your partners.",
   "pains_title": "The property flipper's challenges",
   "pains": [
     {
@@ -15,8 +15,8 @@
       "desc": "Quotes, invoices, contractor statements, real progress: without a dedicated tool, the renovation budget drifts and your margin shrinks without you seeing it."
     },
     {
-      "title": "Tricky margin tax",
-      "desc": "Margin VAT, transfer duties, capital gains: the property flipper regime requires clean traceability between the purchase price and the resale price."
+      "title": "Carrying costs that add up",
+      "desc": "Purchase price, renovation, holding and financing costs: without a clear cash-flow view, your real margin is hard to measure before the resale."
     },
     {
       "title": "Resale without a CRM",
@@ -32,8 +32,8 @@
       "desc": "Purchase price, works, transfer fees, financing costs, net margin: a structured appraisal per property, with profitability simulations before you buy."
     },
     {
-      "title": "Margin VAT and tax",
-      "desc": "Track purchase and resale prices to calculate the taxable margin and prepare your VAT returns without re-entering data."
+      "title": "Budget and cash-flow control",
+      "desc": "Track committed budget, cash flow and projected margin on every deal, without waiting for the end of the project."
     },
     {
       "title": "Renovation tracking and works budget",
@@ -51,8 +51,8 @@
       "The Bilan module structures each deal: acquisition price, transfer and notary fees, renovation budget, financing costs, sales costs. Net margin and key ratios are calculated automatically, with simulations to test the impact of the purchase price, works or resale price."
     ],
     [
-      "Does the software handle margin VAT?",
-      "Yes. You enter the purchase and resale price of each property; BeForBuild calculates the margin and helps you prepare your margin VAT return, with the history of each deal."
+      "Does BeForBuild handle accounting?",
+      "No. BeForBuild tracks your operations: deal appraisal, renovation budget, project tracking and resale. Accounting and tax remain in your accounting software."
     ],
     [
       "Can I track several properties at once?",

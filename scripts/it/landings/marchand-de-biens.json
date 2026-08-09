@@ -1,9 +1,9 @@
 {
   "title": "Software per il marchand de biens: bilancio, lavori e rivendita | BeForBuild",
-  "meta": "Software per il marchand de biens (acquisto-rivendita). Bilancio d'operazione, budget lavori, monitoraggio ristrutturazione, IVA sul margine, CRM di rivendita. Richiedi una demo.",
+  "meta": "Software per il marchand de biens (acquisto-rivendita). Bilancio d'operazione, budget lavori, monitoraggio ristrutturazione, CRM di rivendita. Richiedi una demo.",
   "h1": "Il software per il marchand de biens: gestite ogni operazione dall'acquisto alla rivendita",
   "lead": "Bilancio d'operazione, budget lavori, monitoraggio ristrutturazione, fiscalità: tutto ciò che un marchand de biens deve padroneggiare, in un'unica piattaforma.",
-  "desc": "BeForBuild struttura la vostra attività di acquisto-rivendita come un promotore struttura le sue operazioni. Ogni immobile è un progetto: bilancio di acquisizione, budget lavori, monitoraggio cantiere, fiscalità sul margine e rivendita, tutto connesso e condiviso con i vostri partner.",
+  "desc": "BeForBuild struttura la vostra attività di acquisto-rivendita come un promotore struttura le sue operazioni. Ogni immobile è un progetto: bilancio di acquisizione, budget lavori, monitoraggio cantiere e rivendita, tutto connesso e condiviso con i vostri partner.",
   "pains_title": "Le sfide del marchand de biens",
   "pains": [
     {
@@ -15,8 +15,8 @@
       "desc": "Preventivi, fatture, stati avanzamento lavori, progresso reale: senza uno strumento dedicato, il budget lavori deriva e il margine si riduce senza che lo vediate."
     },
     {
-      "title": "Una fiscalità sul margine delicata",
-      "desc": "IVA sul margine, imposte di registro, plusvalenze: il regime del marchand de biens esige una tracciabilità pulita tra prezzo di acquisto e prezzo di rivendita."
+      "title": "Costi di gestione che si accumulano",
+      "desc": "Prezzo di acquisto, ristrutturazione, gestione e finanziamento: senza una visione chiara della tesoreria, il margine reale è difficile da misurare prima della rivendita."
     },
     {
       "title": "Una rivendita senza CRM",
@@ -32,8 +32,8 @@
       "desc": "Prezzo di acquisto, lavori, imposte di registro, oneri finanziari, margine netto: un bilancio strutturato per immobile, con simulazioni di redditività prima di acquistare."
     },
     {
-      "title": "IVA sul margine e fiscalità",
-      "desc": "Monitorate prezzi di acquisto e rivendita per calcolare il margine imponibile e preparare le dichiarazioni IVA senza reinserire dati."
+      "title": "Controllo del budget e della tesoreria",
+      "desc": "Monitorate budget impegnato, tesoreria e margine previsto di ogni operazione, senza attendere la fine."
     },
     {
       "title": "Monitoraggio ristrutturazione e budget lavori",
@@ -51,8 +51,8 @@
       "Il modulo Bilan struttura ogni operazione: prezzo di acquisizione, spese di registro e notarili, budget lavori, oneri finanziari, spese di commercializzazione. Il margine netto e gli indicatori chiave sono calcolati automaticamente, con simulazioni per testare l'impatto del prezzo di acquisto, dei lavori o del prezzo di rivendita."
     ],
     [
-      "Il software gestisce l'IVA sul margine?",
-      "Sì. Inserite il prezzo di acquisto e il prezzo di rivendita di ogni immobile; BeForBuild calcola il margine e vi aiuta a preparare la dichiarazione IVA sul margine, con lo storico di ogni operazione."
+      "BeForBuild gestisce la contabilità?",
+      "No. BeForBuild monitora le vostre operazioni: bilancio di acquisto-rivendita, budget lavori, monitoraggio della ristrutturazione e rivendita. Contabilità e fiscalità restano nel vostro software contabile."
     ],
     [
       "Posso seguire più immobili contemporaneamente?",

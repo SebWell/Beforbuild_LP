@@ -1,9 +1,9 @@
 {
   "title": "Software para marchantes de bienes: presupuesto, obra y reventa | BeForBuild",
-  "meta": "Software para marchantes de bienes. Presupuesto de operación de compra-reventa, presupuesto de obra, seguimiento de reforma, IVA sobre margen, CRM de reventa. Solicite una demo.",
+  "meta": "Software para marchantes de bienes. Presupuesto de operación de compra-reventa, presupuesto de obra, seguimiento de reforma, CRM de reventa. Solicite una demo.",
   "h1": "El software para marchantes de bienes: gestione cada operación de la compra a la reventa",
   "lead": "Presupuesto de operación, presupuesto de obra, seguimiento de reforma, fiscalidad: todo lo que un marchante de bienes debe dominar, reunido en una sola plataforma.",
-  "desc": "BeForBuild estructura su actividad de compra-reventa como un promotor estructura sus operaciones. Cada inmueble es un proyecto: presupuesto de adquisición, presupuesto de obra, seguimiento de reforma, fiscalidad sobre margen y reventa, todo conectado y compartido con sus socios.",
+  "desc": "BeForBuild estructura su actividad de compra-reventa como un promotor estructura sus operaciones. Cada inmueble es un proyecto: presupuesto de adquisición, presupuesto de obra, seguimiento de reforma y reventa, todo conectado y compartido con sus socios.",
   "pains_title": "Los retos del marchante de bienes",
   "pains": [
     {
@@ -15,8 +15,8 @@
       "desc": "Presupuestos, facturas, certificaciones de empresas, avance real: sin una herramienta dedicada, el presupuesto de obra se desvía y su margen se reduce sin que lo vea."
     },
     {
-      "title": "Una fiscalidad sobre el margen delicada",
-      "desc": "IVA sobre margen, derechos de transmisión, plusvalía: el régimen del marchante de bienes exige una trazabilidad limpia entre el precio de compra y el precio de reventa."
+      "title": "Costes de mantenimiento que se acumulan",
+      "desc": "Precio de compra, reforma, mantenimiento y financiación: sin una visión clara de la tesorería, el margen real es difícil de medir antes de la reventa."
     },
     {
       "title": "Una reventa sin CRM",
@@ -32,8 +32,8 @@
       "desc": "Precio de compra, obras, gastos de transmisión, costes financieros, margen neto: un presupuesto estructurado por inmueble, con simulaciones de rentabilidad antes de comprar."
     },
     {
-      "title": "IVA sobre margen y fiscalidad",
-      "desc": "Siga los precios de compra y reventa para calcular el margen imponible y preparar sus declaraciones de IVA sin reintroducir datos."
+      "title": "Control del presupuesto y la tesorería",
+      "desc": "Siga el presupuesto comprometido, la tesorería y el margen proyectado de cada operación, sin esperar al final."
     },
     {
       "title": "Seguimiento de reforma y presupuesto de obra",
@@ -51,8 +51,8 @@
       "El módulo Bilan estructura cada operación: precio de adquisición, gastos de transmisión y notaría, presupuesto de obra, costes financieros, gastos de comercialización. El margen neto y los ratios clave se calculan automáticamente, con simulaciones para probar el impacto del precio de compra, la obra o el precio de reventa."
     ],
     [
-      "¿El software gestiona el IVA sobre margen?",
-      "Sí. Introduce el precio de compra y el precio de reventa de cada inmueble; BeForBuild calcula el margen y le ayuda a preparar la declaración de IVA sobre margen, con el historial de cada operación."
+      "¿BeForBuild gestiona la contabilidad?",
+      "No. BeForBuild hace el seguimiento de sus operaciones: presupuesto de compra-reventa, presupuesto de obra, seguimiento de la reforma y reventa. La contabilidad y la fiscalidad permanecen en su software contable."
     ],
     [
       "¿Puedo seguir varios inmuebles a la vez?",

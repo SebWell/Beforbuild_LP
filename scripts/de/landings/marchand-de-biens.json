@@ -3,7 +3,7 @@
   "meta": "Software für gewerbliche Immobilienhändler (Ankauf-Verkauf). Operationsbilanz, Sanierungsbudget, Sanierungsverfolgung, Marge-Umsatzsteuer, Wiederverkaufs-CRM. Demo anfragen.",
   "h1": "Die Software für Immobilienhändler: Steuern Sie jede Operation vom Ankauf bis zum Wiederverkauf",
   "lead": "Operationsbilanz, Sanierungsbudget, Sanierungsverfolgung, Steuern: alles, was ein Immobilienhändler beherrschen muss, in einer Plattform.",
-  "desc": "BeForBuild strukturiert Ihre Ankauf-Verkauf-Tätigkeit so, wie ein Bauträger seine Projekte strukturiert. Jede Immobilie ist ein Projekt: Ankaufbilanz, Sanierungsbudget, Baustellenverfolgung, Margenbesteuerung und Wiederverkauf, alles vernetzt und mit Ihren Partnern geteilt.",
+  "desc": "BeForBuild strukturiert Ihre Ankauf-Verkauf-Tätigkeit so, wie ein Bauträger seine Projekte strukturiert. Jede Immobilie ist ein Projekt: Ankaufbilanz, Sanierungsbudget, Baustellenverfolgung und Wiederverkauf, alles vernetzt und mit Ihren Partnern geteilt.",
   "pains_title": "Die Herausforderungen des Immobilienhändlers",
   "pains": [
     {
@@ -15,8 +15,8 @@
       "desc": "Angebote, Rechnungen, Unternehmensabrechnungen, realer Fortschritt: Ohne ein dediziertes Tool driftet das Sanierungsbudget und Ihre Marge schrumpft, ohne dass Sie es sehen."
     },
     {
-      "title": "Heikle Margenbesteuerung",
-      "desc": "Margen-Umsatzsteuer, Grunderwerbsteuer, Gewinne: Das Regime des gewerblichen Immobilienhändlers erfordert eine saubere Nachvollziehbarkeit zwischen Kaufpreis und Wiederverkaufspreis."
+      "title": "Haltekosten, die sich ansammeln",
+      "desc": "Kaufpreis, Sanierung, Haltung und Finanzierung: Ohne klare Liquiditätssicht ist die reale Marge vor dem Wiederverkauf schwer zu messen."
     },
     {
       "title": "Wiederverkauf ohne CRM",
@@ -32,8 +32,8 @@
       "desc": "Kaufpreis, Arbeiten, Erwerbsnebenkosten, Finanzierungskosten, Netto-Marge: eine strukturierte Bilanz pro Immobilie, mit Rentabilitätssimulationen vor dem Kauf."
     },
     {
-      "title": "Margen-Umsatzsteuer und Steuern",
-      "desc": "Verfolgen Sie Kauf- und Wiederverkaufspreise, um die steuerpflichtige Marge zu berechnen und Ihre Umsatzsteuererklärungen ohne erneute Eingabe vorzubereiten."
+      "title": "Budget- und Liquiditätskontrolle",
+      "desc": "Verfolgen Sie beauftragtes Budget, Liquidität und prognostizierte Marge jeder Operation, ohne das Ende abzuwarten."
     },
     {
       "title": "Sanierungsverfolgung und Sanierungsbudget",
@@ -51,8 +51,8 @@
       "Das Bilan-Modul strukturiert jede Operation: Anschaffungspreis, Erwerbs- und Notarkosten, Sanierungsbudget, Finanzierungskosten, Vermarktungskosten. Die Netto-Marge und die Kennzahlen werden automatisch berechnet, mit Simulationen zur Prüfung der Auswirkungen von Kaufpreis, Arbeiten oder Wiederverkaufspreis."
     ],
     [
-      "Verwaltet die Software die Margen-Umsatzsteuer?",
-      "Ja. Sie geben Kauf- und Wiederverkaufspreis jeder Immobilie ein; BeForBuild berechnet die Marge und hilft Ihnen, die Margen-Umsatzsteuererklärung mit dem Verlauf jeder Operation vorzubereiten."
+      "Übernimmt BeForBuild die Buchhaltung?",
+      "Nein. BeForBuild verfolgt Ihre Operationen: Ankauf-Verkauf-Bilanz, Sanierungsbudget, Sanierungsverfolgung und Wiederverkauf. Buchhaltung und Steuern bleiben in Ihrer Buchhaltungssoftware."
     ],
     [
       "Kann ich mehrere Immobilien gleichzeitig verfolgen?",

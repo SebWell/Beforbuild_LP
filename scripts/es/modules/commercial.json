@@ -1,12 +1,12 @@
 {
-  "title": "CRM y comercialización VEFA para promotores | BeForBuild",
-  "meta": "CRM y comercialización VEFA para promotores inmobiliarios. Tabla de precios dinámica, seguimiento de reservas y actas, documentos comerciales automatizados. Solicite una demo.",
-  "h1": "CRM y comercialización VEFA para promotores",
+  "title": "CRM y comercialización sobre plano para promotores | BeForBuild",
+  "meta": "CRM y comercialización sobre plano para promotores inmobiliarios. Tabla de precios dinámica, seguimiento de reservas y actas, documentos comerciales automatizados. Solicite una demo.",
+  "h1": "CRM y comercialización sobre plano para promotores",
   "subtitle": "Módulo Commercial · Ventas y CRM de compradores",
-  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta VEFA. Siga cada lote, cada comprador y cada reserva desde la primera visita hasta el acta notarial, con una visión consolidada de su comercialización en tiempo real.",
+  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta sobre plano. Siga cada lote, cada comprador y cada reserva desde la primera visita hasta el acta notarial, con una visión consolidada de su comercialización en tiempo real.",
   "features_section": {
     "title": "Funcionalidades del módulo Commercial",
-    "desc": "Todo lo que un promotor inmobiliario necesita para dirigir su comercialización VEFA y gestionar sus compradores."
+    "desc": "Todo lo que un promotor inmobiliario necesita para dirigir su comercialización sobre plano y gestionar sus compradores."
   },
   "features": [
     {
@@ -35,10 +35,10 @@
     }
   ],
   "why": {
-    "title": "¿Por qué una herramienta dedicada a la comercialización VEFA?",
+    "title": "¿Por qué una herramienta dedicada a la comercialización sobre plano?",
     "paragraphs": [
       "La comercialización es el motor de tesorería de una operación de promoción inmobiliaria. Sin embargo, la mayoría de los promotores gestionan aún su tabla de precios en Excel, sus compradores en un CRM genérico (o incluso notas), y sus documentos comerciales a mano. Resultado: errores de precio, compradores olvidados, reservas que se estancan y ninguna visibilidad fiable del avance comercial.",
-      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta VEFA en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas y actas, generación automática de documentos, simulaciones financieras y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta el acta notarial.",
+      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta sobre plano en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas y actas, generación automática de documentos, simulaciones financieras y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta el acta notarial.",
       "Resultado: acelera sus ventas, reduce los errores y dispone de una visión consolidada de su comercialización en tiempo real. El módulo está conectado a la cuenta financiera para un impacto inmediato en sus proyecciones de tesorería y margen."
     ]
   },
@@ -54,7 +54,7 @@
     ],
     [
       "¿Se pueden generar automáticamente los contratos de reserva?",
-      "Sí. A partir de la información del lote y del comprador, BeForBuild genera automáticamente el contrato de reserva rellenado, la nota descriptiva y los anexos obligatorios. Los documentos cumplen la normativa VEFA y pueden firmarse electrónicamente directamente desde la plataforma."
+      "Sí. A partir de la información del lote y del comprador, BeForBuild genera automáticamente el contrato de reserva rellenado, la nota descriptiva y los anexos obligatorios. Los documentos cumplen la normativa de la venta sobre plano y pueden firmarse electrónicamente directamente desde la plataforma."
     ],
     [
       "¿El CRM gestiona los relanzamientos de compradores?",
@@ -63,7 +63,7 @@
   ],
   "cta": {
     "title": "Dirija sus ventas con una herramienta real",
-    "desc": "Solicite una demostración personalizada del módulo Commercial y descubra cómo BeForBuild puede acelerar su comercialización VEFA."
+    "desc": "Solicite una demostración personalizada del módulo Commercial y descubra cómo BeForBuild puede acelerar su comercialización sobre plano."
   },
   "card": {
     "subtitle": "Ventas y CRM de compradores",

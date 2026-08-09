@@ -1,6 +1,6 @@
 {
   "title": "Bauträger-Bilanz, Liquidität und Simulationen | BeForBuild",
-  "meta": "Software für die Bauträger-Bilanz. Normierte Bilanz, Echtzeit-Liquidität, Simulationen und Szenarien, Budget-Warnungen, OAT-Verfolgung. Demo anfragen.",
+  "meta": "Software für die Bauträger-Bilanz. Normierte Bilanz, Echtzeit-Liquidität, Simulationen und Szenarien, Budget-Warnungen, Versionsverlauf. Demo anfragen.",
   "h1": "Bauträger-Bilanz, Liquidität und Simulationen",
   "subtitle": "Bilan-Modul · Finanz-Controlling und Bauträger-Bilanz",
   "desc": "Ersetzen Sie Ihre Excel-Dateien durch eine strukturierte, in Echtzeit angebundene Bauträger-Bilanz. Einnahmen, Ausgaben, Marge, Liquidität, Simulationen: Steuern Sie die Rentabilität jeder Immobilienoperation mit zuverlässigen, aktuellen Daten, die alle Mitarbeiter teilen.",
@@ -26,8 +26,8 @@
       "desc": "Werden Sie automatisch benachrichtigt, sobald eine Ausgabenposition das Budget überschreitet. Die Warnungen greifen bei einstellbaren Schwellen (5%, 10%, 15% Überschreitung) und erscheinen in Echtzeit auf Ihrem Dashboard. Kein manuelles Prüfen jeder Bilanzzeile mehr."
     },
     {
-      "title": "OAT-Verfolgung",
-      "desc": "Verfolgen Sie die Entwicklung der OAT-Sätze (französische Staatsanleihen) direkt in der Plattform. Diese Referenzsätze beeinflussen die Finanzierungskosten Ihrer Projekte und die Kreditbedingungen Ihrer Käufer. BeForBuild integriert die Daten in Echtzeit, damit Sie die Auswirkungen von Zinsänderungen antizipieren."
+      "title": "Versionsverlauf",
+      "desc": "Speichern Sie jederzeit einen Snapshot Ihrer Bilanz und vergleichen Sie die Versionen im Projektverlauf. Erkennen Sie Änderungen, prüfen Sie Annahmen und behalten Sie die vollständige Historie jeder Aktualisierung."
     },
     {
       "title": "Bau- und Marketingbudgets",
@@ -72,7 +72,7 @@
       "Normierte Bilanz (Einnahmen, Ausgaben, Marge)",
       "Liquidität und Mittelabrufe",
       "Simulationen und Szenarien",
-      "Budget-Warnungen und OAT-Verfolgung"
+      "Budget-Warnungen und Versionsverlauf"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "title": "Ontwikkelaarsbegroting, cashflow en simulaties | BeForBuild",
-  "meta": "Software voor de ontwikkelaarsbegroting. Genormeerde begroting, realtime cashflow, simulaties en scenario's, budgetwaarschuwingen, OAT-volging. Demo aanvragen.",
+  "meta": "Software voor de ontwikkelaarsbegroting. Genormeerde begroting, realtime cashflow, simulaties en scenario's, budgetwaarschuwingen, versiegeschiedenis. Demo aanvragen.",
   "h1": "Ontwikkelaarsbegroting, cashflow en simulaties",
   "subtitle": "Bilan-module · Financieel beheer en ontwikkelaarsbegroting",
   "desc": "Vervang uw Excel-bestanden door een gestructureerde, realtime verbonden ontwikkelaarsbegroting. Opbrengsten, uitgaven, marge, cashflow, simulaties: beheer de winstgevendheid van elke vastgoedoperatie met betrouwbare, actuele gegevens die alle medewerkers delen.",
@@ -26,8 +26,8 @@
       "desc": "Word automatisch gewaarschuwd zodra een uitgavenpost het budget overschrijdt. De waarschuwingen activeren op instelbare drempels (5%, 10%, 15% overschrijding) en verschijnen realtime op uw dashboard. Geen handmatige controle van elke begrotingslijn meer."
     },
     {
-      "title": "OAT-volging",
-      "desc": "Volg de evolutie van de OAT-tarieven (Franse staatsobligaties) rechtstreeks in het platform. Deze referentiekoersen beïnvloeden de financieringskosten van uw projecten en de kredietvoorwaarden van uw kopers. BeForBuild integreert de gegevens in realtime zodat u het effect van rentewijzigingen anticipeert."
+      "title": "Versiegeschiedenis",
+      "desc": "Sla op elk moment een snapshot van uw begroting op en vergelijk de versies tijdens het project. Herken wijzigingen, herzie veronderstellingen en bewaar de volledige historiek van elke update."
     },
     {
       "title": "Bouw- en marketingbudgetten",
@@ -72,7 +72,7 @@
       "Genormeerde begroting (opbrengsten, uitgaven, marge)",
       "Cashflow en oproepbare fondsen",
       "Simulaties en scenario's",
-      "Budgetwaarschuwingen en OAT-volging"
+      "Budgetwaarschuwingen en versiegeschiedenis"
     ]
   }
 }

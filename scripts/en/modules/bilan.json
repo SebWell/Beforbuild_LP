@@ -1,6 +1,6 @@
 {
   "title": "Developer profit plan, cash flow and simulations | BeForBuild",
-  "meta": "Real estate developer profit software. Standardised profit plan, real-time cash flow, simulations and scenarios, budget alerts, OAT tracking. Request a demo.",
+  "meta": "Real estate developer profit software. Standardised profit plan, real-time cash flow, simulations and scenarios, budget alerts, snapshots & version history. Request a demo.",
   "h1": "Developer profit plan, cash flow and simulations",
   "subtitle": "Bilan module · Financial tracking & developer profit plan",
   "desc": "Replace your Excel spreadsheets with a structured developer profit plan connected in real time. Revenue, expenses, margin, cash flow, simulations: manage the profitability of every real estate project with reliable, up-to-date data shared across your team.",
@@ -9,12 +9,30 @@
     "desc": "Everything a property developer needs to manage the profitability of its projects and stay on top of cash flow."
   },
   "features": [
-    {"title": "Standardised developer profit plan", "desc": "Structure your projects with a profit plan built to industry standards: revenue (off-plan sales, commercial units, parking), expenses (land, works, fees, financial costs) and net margin. Each line is categorised according to the standard developer structure, with automatic calculation of key ratios."},
-    {"title": "Cash flow and funding calls", "desc": "Track your cash flow in real time with a dedicated dashboard. View incoming flows (off-plan funding calls, bank releases) and outgoing flows (works progress, fees, taxes) month by month. Anticipate financing needs and avoid cash-flow dead ends before they happen."},
-    {"title": "Simulations and scenarios", "desc": "Test the impact of every assumption on your margin: selling price changes, construction cost increases, sales timelines, rate changes. Compare several scenarios side by side to make informed decisions and present solid projections to your financial partners."},
-    {"title": "Budget alerts", "desc": "Be warned automatically as soon as an expense line exceeds the budget. Alerts trigger on customisable thresholds (5%, 10%, 15% over budget) and appear in real time on your dashboard. No more manually checking every line of your profit plan."},
-    {"title": "OAT tracking", "desc": "Track the evolution of OAT rates (French government bonds) directly in the platform. These benchmark rates affect the financing cost of your projects and your buyers' credit conditions. BeForBuild integrates real-time data so you can anticipate the impact of rate changes on your profit plans."},
-    {"title": "Works and marketing budgets", "desc": "Detail your works budgets (structure, finishes, external works, amenities) and marketing budgets (brochures, 3D mockups, advertising, sales) with committed/invoiced/paid tracking. Every expense is linked to the overall profit plan for a consolidated view of your project's profitability."}
+    {
+      "title": "Standardised developer profit plan",
+      "desc": "Structure your projects with a profit plan built to industry standards: revenue (off-plan sales, commercial units, parking), expenses (land, works, fees, financial costs) and net margin. Each line is categorised according to the standard developer structure, with automatic calculation of key ratios."
+    },
+    {
+      "title": "Cash flow and funding calls",
+      "desc": "Track your cash flow in real time with a dedicated dashboard. View incoming flows (off-plan funding calls, bank releases) and outgoing flows (works progress, fees, taxes) month by month. Anticipate financing needs and avoid cash-flow dead ends before they happen."
+    },
+    {
+      "title": "Simulations and scenarios",
+      "desc": "Test the impact of every assumption on your margin: selling price changes, construction cost increases, sales timelines, rate changes. Compare several scenarios side by side to make informed decisions and present solid projections to your financial partners."
+    },
+    {
+      "title": "Budget alerts",
+      "desc": "Be warned automatically as soon as an expense line exceeds the budget. Alerts trigger on customisable thresholds (5%, 10%, 15% over budget) and appear in real time on your dashboard. No more manually checking every line of your profit plan."
+    },
+    {
+      "title": "Snapshots & version history",
+      "desc": "Save a snapshot of your profit plan at any time and compare versions over the life of the project. Spot changes, review assumptions and keep a full history of every update."
+    },
+    {
+      "title": "Works and marketing budgets",
+      "desc": "Detail your works budgets (structure, finishes, external works, amenities) and marketing budgets (brochures, 3D mockups, advertising, sales) with committed/invoiced/paid tracking. Every expense is linked to the overall profit plan for a consolidated view of your project's profitability."
+    }
   ],
   "why": {
     "title": "Why ditch Excel for your developer profit plan?",
@@ -26,10 +44,22 @@
   },
   "faq_title": "Frequently asked questions — Bilan module",
   "faqs": [
-    ["What is the structure of the developer profit plan in BeForBuild?", "The profit plan follows the standard developer structure: revenue (off-plan sales per unit, parking, commercial units), expenses broken down by line (land, works, technical fees, financial costs, sales, insurance, taxes), and net margin with automatic calculation of key ratios (margin on turnover, margin on cost)."],
-    ["How does cash-flow tracking work?", "Cash flow is fed automatically by the profit plan data: scheduled off-plan funding calls, planned bank releases, validated works progress, recorded invoices. You see the forecast cash balance month by month and can anticipate financing needs or surpluses. Variances between forecast and actual are highlighted."],
-    ["Can I compare several financial scenarios?", "Yes. The Simulations feature lets you create as many scenarios as needed by varying the assumptions: selling price, construction cost, sales pace, financing rate, timelines. Each scenario shows its impact on margin and cash flow, and you can compare them side by side for your investment committees."],
-    ["Is the Bilan module connected to the other modules?", "Yes. The profit plan is fed by data from the other modules: signed contracts (Contrats module) automatically flow into works expenses, sales (Commercial module) feed revenue, the schedule (Planning module) aligns cash-flow flows with the real phasing, and financial documents are centralised in the Documents module."]
+    [
+      "What is the structure of the developer profit plan in BeForBuild?",
+      "The profit plan follows the standard developer structure: revenue (off-plan sales per unit, parking, commercial units), expenses broken down by line (land, works, technical fees, financial costs, sales, insurance, taxes), and net margin with automatic calculation of key ratios (margin on turnover, margin on cost)."
+    ],
+    [
+      "How does cash-flow tracking work?",
+      "Cash flow is fed automatically by the profit plan data: scheduled off-plan funding calls, planned bank releases, validated works progress, recorded invoices. You see the forecast cash balance month by month and can anticipate financing needs or surpluses. Variances between forecast and actual are highlighted."
+    ],
+    [
+      "Can I compare several financial scenarios?",
+      "Yes. The Simulations feature lets you create as many scenarios as needed by varying the assumptions: selling price, construction cost, sales pace, financing rate, timelines. Each scenario shows its impact on margin and cash flow, and you can compare them side by side for your investment committees."
+    ],
+    [
+      "Is the Bilan module connected to the other modules?",
+      "Yes. The profit plan is fed by data from the other modules: signed contracts (Contrats module) automatically flow into works expenses, sales (Commercial module) feed revenue, the schedule (Planning module) aligns cash-flow flows with the real phasing, and financial documents are centralised in the Documents module."
+    ]
   ],
   "cta": {
     "title": "Manage your finances in real time",
@@ -38,6 +68,11 @@
   "card": {
     "subtitle": "Financial tracking & developer profit plan",
     "benefit": "No more Excel profit plans. Real-time financial visibility.",
-    "features": ["Standardised profit plan (revenue, expenses, margin)", "Cash flow and funding calls", "Simulations and scenarios", "Budget alerts and OAT tracking"]
+    "features": [
+      "Standardised profit plan (revenue, expenses, margin)",
+      "Cash flow and funding calls",
+      "Simulations and scenarios",
+      "Budget alerts, snapshots & version history"
+    ]
   }
 }

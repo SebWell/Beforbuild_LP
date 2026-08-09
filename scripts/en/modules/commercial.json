@@ -1,5 +1,5 @@
 {
-  "title": "CRM and off-plan (VEFA) sales for developers | BeForBuild",
+  "title": "CRM and off-plan sales for developers | BeForBuild",
   "meta": "CRM and off-plan sales for property developers. Dynamic price grid, reservation and deed tracking, automated sales documents. Request a demo.",
   "h1": "CRM and off-plan sales for developers",
   "subtitle": "Commercial module · Sales & buyer CRM",
@@ -9,12 +9,30 @@
     "desc": "Everything a property developer needs to run its off-plan sales and manage its buyers."
   },
   "features": [
-    {"title": "Dynamic price grid", "desc": "Build and adjust your price grid unit by unit, with automatic calculation of price per m², VAT, discounts and options. See at a glance which units are available, reserved or sold. Every change is recorded to keep a trace of your programme's price evolution."},
-    {"title": "Reservation and deed tracking", "desc": "Track each unit from pre-reservation to the notary deed. Reservation contracts, funding calls, lifting of suspensive conditions, notarial signature: every step is traced with its deadlines and automatic alerts so nothing is missed."},
-    {"title": "Buyer CRM", "desc": "Centralise all your buyers' information: contact details, exchange history, visits, documents sent and preferences. Qualify your prospects, follow up at the right time and stop letting potential buyers slip through the cracks. A visual pipeline gives you the state of every relationship in real time."},
-    {"title": "Automated sales documents", "desc": "Automatically generate your reservation contracts, descriptive notices, sales plans and funding calls from the unit and buyer data. No more copy-pasting between Word files: documents are pre-filled, compliant and ready to sign in a few clicks."},
-    {"title": "Buyer financial simulations", "desc": "Offer your buyers personalised financing simulations: subsidised loans, standard loans, monthly payments, notary fees, guarantees. Show them in seconds whether their project is feasible and accelerate the purchase decision. A powerful persuasion tool for your sales team on the ground."},
-    {"title": "Sales dashboard", "desc": "Run your sales with key indicators in real time: sales rate, reserved vs notarised turnover, average sale time, available stock by unit type. Identify the units that are selling poorly, adjust your prices and anticipate your cash-flow."}
+    {
+      "title": "Dynamic price grid",
+      "desc": "Build and adjust your price grid unit by unit, with automatic calculation of price per m², VAT, discounts and options. See at a glance which units are available, reserved or sold. Every change is recorded to keep a trace of your programme's price evolution."
+    },
+    {
+      "title": "Reservation and deed tracking",
+      "desc": "Track each unit from pre-reservation to the notary deed. Reservation contracts, funding calls, lifting of suspensive conditions, notarial signature: every step is traced with its deadlines and automatic alerts so nothing is missed."
+    },
+    {
+      "title": "Buyer CRM",
+      "desc": "Centralise all your buyers' information: contact details, exchange history, visits, documents sent and preferences. Qualify your prospects, follow up at the right time and stop letting potential buyers slip through the cracks. A visual pipeline gives you the state of every relationship in real time."
+    },
+    {
+      "title": "Automated sales documents",
+      "desc": "Automatically generate your reservation contracts, descriptive notices, sales plans and funding calls from the unit and buyer data. No more copy-pasting between Word files: documents are pre-filled, compliant and ready to sign in a few clicks."
+    },
+    {
+      "title": "Buyer financial simulations",
+      "desc": "Offer your buyers personalised financing simulations: subsidised loans, standard loans, monthly payments, notary fees, guarantees. Show them in seconds whether their project is feasible and accelerate the purchase decision. A powerful persuasion tool for your sales team on the ground."
+    },
+    {
+      "title": "Sales dashboard",
+      "desc": "Run your sales with key indicators in real time: sales rate, reserved vs notarised turnover, average sale time, available stock by unit type. Identify the units that are selling poorly, adjust your prices and anticipate your cash-flow."
+    }
   ],
   "why": {
     "title": "Why a dedicated off-plan sales tool?",
@@ -26,10 +44,22 @@
   },
   "faq_title": "Frequently asked questions — Commercial module",
   "faqs": [
-    ["How does the dynamic price grid work?", "The price grid is built unit by unit with surfaces, unit types, floors, orientations and options. Price per m², VAT and discounts are calculated automatically. You can adjust prices individually or by batch, and every change is recorded. Each unit's status (available, reserved, sold) is updated in real time."],
-    ["Are sales connected to the financial plan?", "Yes. Every reservation and signed deed automatically feeds into the Bilan module. Your turnover, forecast cash flow and margin are updated in real time according to sales progress. No more re-entering data between tools."],
-    ["Can reservation contracts be generated automatically?", "Yes. From the unit and buyer information, BeForBuild automatically generates the pre-filled reservation contract, the descriptive notice and the required appendices. The documents comply with off-plan sales regulations and can be signed electronically directly from the platform."],
-    ["Does the CRM manage buyer follow-up?", "Yes. The buyer CRM includes a visual pipeline with qualification stages (prospect, visit completed, offer sent, reservation). You can schedule reminders and follow-ups, view the full exchange history, and quickly identify which buyers to follow up with to keep up your sales pace."]
+    [
+      "How does the dynamic price grid work?",
+      "The price grid is built unit by unit with surfaces, unit types, floors, orientations and options. Price per m², VAT and discounts are calculated automatically. You can adjust prices individually or by batch, and every change is recorded. Each unit's status (available, reserved, sold) is updated in real time."
+    ],
+    [
+      "Are sales connected to the financial plan?",
+      "Yes. Every reservation and signed deed automatically feeds into the Bilan module. Your turnover, forecast cash flow and margin are updated in real time according to sales progress. No more re-entering data between tools."
+    ],
+    [
+      "Can reservation contracts be generated automatically?",
+      "Yes. From the unit and buyer information, BeForBuild automatically generates the pre-filled reservation contract, the descriptive notice and the required appendices. The documents comply with off-plan sales regulations and can be signed electronically directly from the platform."
+    ],
+    [
+      "Does the CRM manage buyer follow-up?",
+      "Yes. The buyer CRM includes a visual pipeline with qualification stages (prospect, visit completed, offer sent, reservation). You can schedule reminders and follow-ups, view the full exchange history, and quickly identify which buyers to follow up with to keep up your sales pace."
+    ]
   ],
   "cta": {
     "title": "Run your sales with a real tool",
@@ -38,6 +68,11 @@
   "card": {
     "subtitle": "Sales & buyer CRM",
     "benefit": "Run your sales. No more Excel price grids.",
-    "features": ["Dynamic price grid", "Reservation and deed tracking", "Automated sales documents", "Buyer financial simulations"]
+    "features": [
+      "Dynamic price grid",
+      "Reservation and deed tracking",
+      "Automated sales documents",
+      "Buyer financial simulations"
+    ]
   }
 }

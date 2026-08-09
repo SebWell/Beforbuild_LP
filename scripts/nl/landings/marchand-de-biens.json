@@ -1,9 +1,9 @@
 {
   "title": "Software voor onroerendgoedhandelaren: begroting, renovatie en doorverkoop | BeForBuild",
-  "meta": "Software voor onroerendgoedhandelaren (aan- en verkoop). Operatiebegroting, renovatiebudget, renovatieopvolging, marge-btw, doorverkoop-CRM. Demo aanvragen.",
+  "meta": "Software voor onroerendgoedhandelaren (aan- en verkoop). Operatiebegroting, renovatiebudget, renovatieopvolging, doorverkoop-CRM. Demo aanvragen.",
   "h1": "De software voor onroerendgoedhandelaren: stuur elke operatie van aankoop tot doorverkoop",
   "lead": "Operatiebegroting, renovatiebudget, renovatieopvolging, fiscaliteit: alles wat een onroerendgoedhandelaar moet beheersen, in één platform.",
-  "desc": "BeForBuild structureert uw aan- en verkoopactiviteit zoals een projectontwikkelaar zijn projecten structureert. Elk pand is een project: aankoopbegroting, renovatiebudget, bouwplaatsopvolging, margefiscaliteit en doorverkoop, alles verbonden en gedeeld met uw partners.",
+  "desc": "BeForBuild structureert uw aan- en verkoopactiviteit zoals een projectontwikkelaar zijn projecten structureert. Elk pand is een project: aankoopbegroting, renovatiebudget, bouwplaatsopvolging en doorverkoop, alles verbonden en gedeeld met uw partners.",
   "pains_title": "De uitdagingen van de onroerendgoedhandelaar",
   "pains": [
     {
@@ -15,8 +15,8 @@
       "desc": "Offertes, facturen, ondernemingsstaten, reële voortgang: zonder dedicated tool drijft het renovatiebudget af en krimpt uw marge zonder dat u het ziet."
     },
     {
-      "title": "Een delicate margefiscaliteit",
-      "desc": "Marge-btw, overdrachtsrechten, meerwaarde: het regime van de onroerendgoedhandelaar vereist een zuivere traceerbaarheid tussen aankoopprijs en doorverkoopprijs."
+      "title": "Vaste kosten die zich opstapelen",
+      "desc": "Aankoopprijs, renovatie, bezit en financiering: zonder een duidelijk zicht op de cashflow is de reële marge moeilijk te meten vóór de doorverkoop."
     },
     {
       "title": "Doorverkoop zonder CRM",
@@ -32,8 +32,8 @@
       "desc": "Aankoopprijs, werken, overdrachtsrechten, financieringskosten, nettomarge: een gestructureerde begroting per pand, met rendabiliteitssimulaties vóór de aankoop."
     },
     {
-      "title": "Marge-btw en fiscaliteit",
-      "desc": "Volg aan- en doorverkoopprijzen om de belastbare marge te berekenen en uw btw-aangiftes voor te bereiden zonder herinvoer."
+      "title": "Controle over budget en cashflow",
+      "desc": "Volg het vastgelegde budget, de cashflow en de verwachte marge van elke operatie, zonder te wachten op het einde."
     },
     {
       "title": "Renovatieopvolging en werkbudget",
@@ -51,8 +51,8 @@
       "De Bilan-module structureert elke operatie: aankoopprijs, overdrachts- en notariskosten, renovatiebudget, financieringskosten, commercialiseringskosten. De nettomarge en kernratio's worden automatisch berekend, met simulaties om de impact van de aankoopprijs, de werken of de doorverkoopprijs te testen."
     ],
     [
-      "Beheert de software de marge-btw?",
-      "Ja. U geeft de aan- en doorverkoopprijs van elk pand in; BeForBuild berekent de marge en helpt u de marge-btw-aangifte voor te bereiden, met de historiek van elke operatie."
+      "Beheert BeForBuild de boekhouding?",
+      "Nee. BeForBuild volgt uw operaties op: aan- en verkoopbegroting, renovatiebudget, renovatieopvolging en doorverkoop. Boekhouding en fiscaliteit blijven in uw boekhoudsoftware."
     ],
     [
       "Kan ik meerdere panden tegelijk volgen?",

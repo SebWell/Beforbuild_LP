@@ -1,6 +1,6 @@
 {
   "title": "Bilancio di progetto, tesoreria e simulazioni | BeForBuild",
-  "meta": "Software bilancio per promotori immobiliari. Bilancio normalizzato, tesoreria in tempo reale, simulazioni e scenari, alert di sforamento, monitoraggio OAT. Richiedi una demo.",
+  "meta": "Software bilancio per promotori immobiliari. Bilancio normalizzato, tesoreria in tempo reale, simulazioni e scenari, alert di sforamento, cronologia delle versioni. Richiedi una demo.",
   "h1": "Bilancio di progetto, tesoreria e simulazioni",
   "subtitle": "Modulo Bilan · Monitoraggio finanziario e bilancio di progetto",
   "desc": "Sostituite i vostri fogli Excel con un bilancio di progetto strutturato e connesso in tempo reale. Ricavi, spese, margine, tesoreria, simulazioni: gestite la redditività di ogni operazione immobiliare con dati affidabili e aggiornati, condivisi tra tutti i collaboratori.",
@@ -26,8 +26,8 @@
       "desc": "Siate avvisati automaticamente quando una voce di spesa supera il budget previsto. Gli alert si attivano su soglie personalizzabili (5%, 10%, 15% di sforamento) e appaiono in tempo reale sulla dashboard. Niente più controlli manuali di ogni riga del bilancio."
     },
     {
-      "title": "Monitoraggio OAT",
-      "desc": "Monitorate l'evoluzione dei tassi OAT (obbligazioni assimilabili del Tesoro) direttamente nella piattaforma. Questi tassi di riferimento influenzano il costo di finanziamento delle vostre operazioni e le condizioni di credito dei vostri acquirenti. BeForBuild integra i dati in tempo reale per anticipare l'effetto delle variazioni dei tassi."
+      "title": "Cronologia delle versioni",
+      "desc": "Salvate un'istantanea del bilancio in qualsiasi momento e confrontate le versioni nel corso del progetto. Rilevate i cambiamenti, rivedete le ipotesi e conservate lo storico completo di ogni aggiornamento."
     },
     {
       "title": "Budget lavori e marketing",
@@ -72,7 +72,7 @@
       "Bilancio normalizzato (ricavi, spese, margine)",
       "Tesoreria e richieste di fondi",
       "Simulazioni e scenari",
-      "Alert di sforamento e monitoraggio OAT"
+      "Alert di sforamento e cronologia delle versioni"
     ]
   }
 }
