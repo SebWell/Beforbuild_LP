@@ -396,6 +396,10 @@ HOME = {
     "modules_section": {
         "title": "5 modules métier pour la promotion immobilière",
         "desc": "Du bilan à la commercialisation : chaque étape de l'opération est couverte. Les modules fonctionnent ensemble sur une base de projets partagée.",
+        "link": {
+            "text": "Vous êtes marchand de biens ? Découvrez notre page dédiée à l'achat-revente.",
+            "href": "/marchand-de-biens",
+        },
     },
     "ia": {
         "title": "Intelligence artificielle pour la promotion immobilière",
@@ -516,3 +520,41 @@ HOME = {
         "mailto_subject": "Prise%20de%20contact%20BeForBuild",
     },
 }
+
+# ── Landings (pages métier SEO, ex. marchand de biens) ─────────────────────────
+LANDINGS = [
+    {
+        "slug": "marchand-de-biens",
+        "title": "Logiciel marchand de biens : bilan, travaux et revente | BeForBuild",
+        "meta": "Logiciel marchand de biens. Bilan d'opération achat-revente, budget travaux, suivi de chantier de rénovation, TVA sur marge, CRM de revente. Demandez une démo.",
+        "h1": "Le logiciel marchand de biens : pilotez chaque opération de l'achat à la revente",
+        "lead": "Bilan d'opération, budget travaux, suivi de chantier, fiscalité : tout ce qu'un marchand de biens doit maîtriser, réuni dans une seule plateforme.",
+        "desc": "BeForBuild structure votre activité d'achat-revente comme un promoteur structure ses opérations. Chaque bien est un projet : bilan d'acquisition, budget travaux, suivi de chantier, fiscalité sur marge et revente, le tout connecté et partagé avec vos partenaires.",
+        "pains_title": "Les défis du marchand de biens",
+        "pains": [
+            {"icon": "dollar", "title": "Des bilans d'opération fragiles", "desc": "Chaque bien mérite un bilan précis : prix d'achat, travaux, frais, marge. Sur Excel, chaque opération est un nouveau fichier fragile, sans vision globale de votre portefeuille."},
+            {"icon": "monitor", "title": "Un suivi des travaux dispersé", "desc": "Devis, factures, situations d'entreprises, avancement réel : sans outil dédié, le budget travaux dérive et la marge fond sans que vous le voyiez."},
+            {"icon": "alert", "title": "Une fiscalité marge délicate", "desc": "TVA sur marge, droits de mutation, plus-value : le régime du marchand de biens exige une traçabilité propre entre le prix d'achat et le prix de revente."},
+            {"icon": "users", "title": "Une revente sans CRM", "desc": "Prospects, visites, offres, mandats : sans suivi des acquéreurs, vous revendez au premier venu au lieu de maximiser la marge."},
+        ],
+        "modules_title": "Les 5 modules, pensés pour l'achat-revente",
+        "modules_desc": "BeForBuild couvre tout le cycle de votre opération : les modules fonctionnent ensemble sur une base de biens partagée.",
+        "highlights_title": "Ce que BeForBuild change pour vous",
+        "highlights": [
+            {"icon": "dollar", "title": "Bilan d'opération achat-revente", "desc": "Prix d'acquisition, travaux, frais de mutation, frais financiers, marge nette : un bilan structuré par bien, avec simulations de rentabilité avant d'acheter."},
+            {"icon": "bars", "title": "TVA sur marge et fiscalité", "desc": "Suivez prix d'achat et prix de revente pour calculer la marge imposable et préparer vos déclarations TVA sans ressaisie."},
+            {"icon": "calendar-list", "title": "Suivi de chantier et budget travaux", "desc": "Planifiez la rénovation, suivez l'avancement, engagez et facturez chaque lot travaux pour garder la maîtrise de votre marge."},
+            {"icon": "users", "title": "CRM de revente", "desc": "Centralisez prospects, visites, offres et acquéreurs pour revendre au meilleur prix, au bon moment."},
+        ],
+        "faq_title": "Questions fréquentes · Logiciel marchand de biens",
+        "faqs": [
+            ["Comment BeForBuild calcule-t-il la marge d'une opération ?", "Le module Bilan structure chaque opération : prix d'acquisition, frais de mutation et de notaire, budget travaux, frais financiers, frais de commercialisation. La marge nette et les ratios clés sont calculés automatiquement, avec des simulations pour tester l'impact du prix d'achat, des travaux ou du prix de revente."],
+            ["Le logiciel gère-t-il la TVA sur marge ?", "Oui. Vous renseignez le prix d'achat et le prix de revente de chaque bien ; BeForBuild calcule la marge et vous aide à préparer la déclaration TVA sur marge, avec l'historique de chaque opération."],
+            ["Puis-je suivre plusieurs biens en même temps ?", "Oui. Chaque bien est un projet indépendant, avec son bilan, son budget travaux, son planning et ses documents. Un tableau de bord consolidé vous donne la vision de l'ensemble de votre portefeuille : marge par bien, trésorerie globale, chantiers en cours."],
+            ["Le suivi de chantier est-il adapté à la rénovation ?", "Oui. Le module Planning suit vos lots et vos délais (plomberie, électricité, peinture...), le module Contrats gère les devis et factures des entreprises, et le module Documents centralise tous les justificatifs. BeForBuild est conçu pour les opérations de rénovation comme pour la construction."],
+            ["Est-ce que ça remplace mon Excel ?", "Oui, sans tout réécrire. Vous importez vos bilans existants et vos données, puis BeForBuild structure le reste : bilan par bien, budget travaux, suivi de chantier, CRM de revente. Un seul outil au lieu d'une dizaine de fichiers."],
+        ],
+        "cta_title": "Prêt à structurer votre activité d'achat-revente",
+        "cta_desc": "Demandez une démonstration personnalisée et découvrez BeForBuild sur vos propres opérations : bilan, travaux, fiscalité et revente.",
+    },
+]

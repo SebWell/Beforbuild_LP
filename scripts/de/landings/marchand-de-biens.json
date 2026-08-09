@@ -1,0 +1,72 @@
+{
+  "title": "Software für gewerbliche Immobilienhändler: Bilanz, Sanierung und Wiederverkauf | BeForBuild",
+  "meta": "Software für gewerbliche Immobilienhändler (Ankauf-Verkauf). Operationsbilanz, Sanierungsbudget, Sanierungsverfolgung, Marge-Umsatzsteuer, Wiederverkaufs-CRM. Demo anfragen.",
+  "h1": "Die Software für Immobilienhändler: Steuern Sie jede Operation vom Ankauf bis zum Wiederverkauf",
+  "lead": "Operationsbilanz, Sanierungsbudget, Sanierungsverfolgung, Steuern: alles, was ein Immobilienhändler beherrschen muss, in einer Plattform.",
+  "desc": "BeForBuild strukturiert Ihre Ankauf-Verkauf-Tätigkeit so, wie ein Bauträger seine Projekte strukturiert. Jede Immobilie ist ein Projekt: Ankaufbilanz, Sanierungsbudget, Baustellenverfolgung, Margenbesteuerung und Wiederverkauf, alles vernetzt und mit Ihren Partnern geteilt.",
+  "pains_title": "Die Herausforderungen des Immobilienhändlers",
+  "pains": [
+    {
+      "title": "Fragile Operationsbilanzen",
+      "desc": "Jede Immobilie verdient eine präzise Bilanz: Kaufpreis, Arbeiten, Kosten, Marge. In Excel ist jede Operation eine neue fragile Datei, ohne globalen Überblick über Ihr Portfolio."
+    },
+    {
+      "title": "Verstreute Sanierungsverfolgung",
+      "desc": "Angebote, Rechnungen, Unternehmensabrechnungen, realer Fortschritt: Ohne ein dediziertes Tool driftet das Sanierungsbudget und Ihre Marge schrumpft, ohne dass Sie es sehen."
+    },
+    {
+      "title": "Heikle Margenbesteuerung",
+      "desc": "Margen-Umsatzsteuer, Grunderwerbsteuer, Gewinne: Das Regime des gewerblichen Immobilienhändlers erfordert eine saubere Nachvollziehbarkeit zwischen Kaufpreis und Wiederverkaufspreis."
+    },
+    {
+      "title": "Wiederverkauf ohne CRM",
+      "desc": "Interessenten, Besichtigungen, Angebote, Mandate: Ohne Käufer-Tracking verkaufen Sie an den Erstbesten, statt Ihre Marge zu maximieren."
+    }
+  ],
+  "modules_title": "Die 5 Module, konzipiert für Ankauf-Verkauf",
+  "modules_desc": "BeForBuild deckt den gesamten Zyklus Ihrer Operation ab: Die Module arbeiten auf einer gemeinsamen Immobilienbasis zusammen.",
+  "highlights_title": "Was BeForBuild für Sie ändert",
+  "highlights": [
+    {
+      "title": "Ankauf-Verkauf-Operationsbilanz",
+      "desc": "Kaufpreis, Arbeiten, Erwerbsnebenkosten, Finanzierungskosten, Netto-Marge: eine strukturierte Bilanz pro Immobilie, mit Rentabilitätssimulationen vor dem Kauf."
+    },
+    {
+      "title": "Margen-Umsatzsteuer und Steuern",
+      "desc": "Verfolgen Sie Kauf- und Wiederverkaufspreise, um die steuerpflichtige Marge zu berechnen und Ihre Umsatzsteuererklärungen ohne erneute Eingabe vorzubereiten."
+    },
+    {
+      "title": "Sanierungsverfolgung und Sanierungsbudget",
+      "desc": "Planen Sie die Sanierung, verfolgen Sie den Fortschritt, beauftragen und fakturieren Sie jedes Gewerk, um Ihre Marge im Griff zu behalten."
+    },
+    {
+      "title": "Wiederverkaufs-CRM",
+      "desc": "Bündeln Sie Interessenten, Besichtigungen, Angebote und Käufer, um zum besten Preis und zum richtigen Zeitpunkt zu verkaufen."
+    }
+  ],
+  "faq_title": "Häufig gestellte Fragen · Software für Immobilienhändler",
+  "faqs": [
+    [
+      "Wie berechnet BeForBuild die Marge einer Operation?",
+      "Das Bilan-Modul strukturiert jede Operation: Anschaffungspreis, Erwerbs- und Notarkosten, Sanierungsbudget, Finanzierungskosten, Vermarktungskosten. Die Netto-Marge und die Kennzahlen werden automatisch berechnet, mit Simulationen zur Prüfung der Auswirkungen von Kaufpreis, Arbeiten oder Wiederverkaufspreis."
+    ],
+    [
+      "Verwaltet die Software die Margen-Umsatzsteuer?",
+      "Ja. Sie geben Kauf- und Wiederverkaufspreis jeder Immobilie ein; BeForBuild berechnet die Marge und hilft Ihnen, die Margen-Umsatzsteuererklärung mit dem Verlauf jeder Operation vorzubereiten."
+    ],
+    [
+      "Kann ich mehrere Immobilien gleichzeitig verfolgen?",
+      "Ja. Jede Immobilie ist ein unabhängiges Projekt mit eigener Bilanz, Sanierungsbudget, Planung und Dokumenten. Ein konsolidiertes Dashboard gibt Ihnen den Überblick über Ihr gesamtes Portfolio: Marge pro Immobilie, Gesamtliquidität, laufende Sanierungen."
+    ],
+    [
+      "Eignet sich die Baustellenverfolgung für Sanierungen?",
+      "Ja. Das Planning-Modul verfolgt Ihre Gewerke und Fristen (Sanitär, Elektrik, Maler...), das Contrats-Modul verwaltet Angebote und Rechnungen der Unternehmen, und das Documents-Modul bündelt alle Nachweise. BeForBuild ist sowohl für Sanierung als auch für Neubau konzipiert."
+    ],
+    [
+      "Ersetzt es mein Excel?",
+      "Ja, ohne alles neu zu schreiben. Sie importieren Ihre bestehenden Bilanzen und Daten, dann strukturiert BeForBuild den Rest: Bilanz pro Immobilie, Sanierungsbudget, Baustellenverfolgung, Wiederverkaufs-CRM. Ein Werkzeug statt eines Dutzends Dateien."
+    ]
+  ],
+  "cta_title": "Bereit, Ihre Ankauf-Verkauf-Tätigkeit zu strukturieren",
+  "cta_desc": "Fordern Sie eine persönliche Demo an und entdecken Sie BeForBuild anhand Ihrer eigenen Operationen: Bilanz, Arbeiten, Steuern und Wiederverkauf."
+}

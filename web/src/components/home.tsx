@@ -17,7 +17,7 @@ export type HomeData = {
     args: { icon: string; title: string; desc: string }[];
     highlights: { label: string; value: string }[];
   };
-  modules_section: { title: string; desc: string };
+  modules_section: { title: string; desc: string; link?: { text: string; href: string } };
   ia: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   api: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   process: { title: string; steps: { num: string; title: string; desc: string; points: string[] }[] };
@@ -203,6 +203,16 @@ export function Home({
                 </a>
               ))}
             </div>
+            {d.modules_section.link ? (
+              <p style={{ textAlign: "center", marginTop: 32 }}>
+                <a
+                  href={p(d.modules_section.link.href)}
+                  style={{ color: "var(--brand-dark)", fontWeight: 600, textDecoration: "none" }}
+                >
+                  {d.modules_section.link.text}
+                </a>
+              </p>
+            ) : null}
           </div>
         </section>
       </FadeIn>

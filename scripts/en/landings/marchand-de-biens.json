@@ -1,0 +1,72 @@
+{
+  "title": "Property flipping software: deal appraisal, renovation and resale | BeForBuild",
+  "meta": "Software for property flippers. Deal appraisal for buy-renovate-resell, renovation budget, renovation project tracking, margin VAT, resale CRM. Request a demo.",
+  "h1": "Property flipping software: manage every deal from purchase to resale",
+  "lead": "Deal appraisal, renovation budget, project tracking, tax: everything a property flipper needs to master, in one platform.",
+  "desc": "BeForBuild structures your buy-renovate-resell activity the way a developer structures its projects. Every property is a project: acquisition appraisal, renovation budget, site tracking, margin tax and resale, all connected and shared with your partners.",
+  "pains_title": "The property flipper's challenges",
+  "pains": [
+    {
+      "title": "Fragile deal appraisals",
+      "desc": "Every property deserves a precise appraisal: purchase price, works, fees, margin. On Excel, each deal is a new fragile file, with no global view of your portfolio."
+    },
+    {
+      "title": "Scattered renovation tracking",
+      "desc": "Quotes, invoices, contractor statements, real progress: without a dedicated tool, the renovation budget drifts and your margin shrinks without you seeing it."
+    },
+    {
+      "title": "Tricky margin tax",
+      "desc": "Margin VAT, transfer duties, capital gains: the property flipper regime requires clean traceability between the purchase price and the resale price."
+    },
+    {
+      "title": "Resale without a CRM",
+      "desc": "Prospects, visits, offers, mandates: without buyer tracking, you resell to the first taker instead of maximising your margin."
+    }
+  ],
+  "modules_title": "The 5 modules, built for buy-renovate-resell",
+  "modules_desc": "BeForBuild covers the full cycle of your deal: the modules work together on a shared property base.",
+  "highlights_title": "What BeForBuild changes for you",
+  "highlights": [
+    {
+      "title": "Buy-renovate-resell deal appraisal",
+      "desc": "Purchase price, works, transfer fees, financing costs, net margin: a structured appraisal per property, with profitability simulations before you buy."
+    },
+    {
+      "title": "Margin VAT and tax",
+      "desc": "Track purchase and resale prices to calculate the taxable margin and prepare your VAT returns without re-entering data."
+    },
+    {
+      "title": "Renovation tracking and works budget",
+      "desc": "Plan the renovation, track progress, commit and invoice each works package to keep control of your margin."
+    },
+    {
+      "title": "Resale CRM",
+      "desc": "Centralise prospects, visits, offers and buyers to resell at the best price, at the right time."
+    }
+  ],
+  "faq_title": "Frequently asked questions · Property flipping software",
+  "faqs": [
+    [
+      "How does BeForBuild calculate the margin on a deal?",
+      "The Bilan module structures each deal: acquisition price, transfer and notary fees, renovation budget, financing costs, sales costs. Net margin and key ratios are calculated automatically, with simulations to test the impact of the purchase price, works or resale price."
+    ],
+    [
+      "Does the software handle margin VAT?",
+      "Yes. You enter the purchase and resale price of each property; BeForBuild calculates the margin and helps you prepare your margin VAT return, with the history of each deal."
+    ],
+    [
+      "Can I track several properties at once?",
+      "Yes. Each property is an independent project, with its own appraisal, works budget, schedule and documents. A consolidated dashboard gives you the view of your whole portfolio: margin per property, overall cash flow, ongoing renovations."
+    ],
+    [
+      "Is renovation tracking suitable?",
+      "Yes. The Planning module tracks your packages and deadlines (plumbing, electrics, painting...), the Contrats module manages contractor quotes and invoices, and the Documents module centralises all supporting documents. BeForBuild is built for renovation as much as for new build."
+    ],
+    [
+      "Does it replace my Excel?",
+      "Yes, without rewriting everything. You import your existing appraisals and data, then BeForBuild structures the rest: appraisal per property, works budget, site tracking, resale CRM. One tool instead of a dozen files."
+    ]
+  ],
+  "cta_title": "Ready to structure your buy-renovate-resell activity",
+  "cta_desc": "Request a personalised demo and discover BeForBuild on your own deals: appraisal, works, tax and resale."
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Software voor onroerendgoedhandelaren: begroting, renovatie en doorverkoop | BeForBuild",
+  "meta": "Software voor onroerendgoedhandelaren (aan- en verkoop). Operatiebegroting, renovatiebudget, renovatieopvolging, marge-btw, doorverkoop-CRM. Demo aanvragen.",
+  "h1": "De software voor onroerendgoedhandelaren: stuur elke operatie van aankoop tot doorverkoop",
+  "lead": "Operatiebegroting, renovatiebudget, renovatieopvolging, fiscaliteit: alles wat een onroerendgoedhandelaar moet beheersen, in één platform.",
+  "desc": "BeForBuild structureert uw aan- en verkoopactiviteit zoals een projectontwikkelaar zijn projecten structureert. Elk pand is een project: aankoopbegroting, renovatiebudget, bouwplaatsopvolging, margefiscaliteit en doorverkoop, alles verbonden en gedeeld met uw partners.",
+  "pains_title": "De uitdagingen van de onroerendgoedhandelaar",
+  "pains": [
+    {
+      "title": "Fragiele operatiebegrotingen",
+      "desc": "Elk pand verdient een nauwkeurige begroting: aankoopprijs, werken, kosten, marge. In Excel is elke operatie een nieuw fragiel bestand, zonder globaal zicht op uw portefeuille."
+    },
+    {
+      "title": "Verspreide renovatieopvolging",
+      "desc": "Offertes, facturen, ondernemingsstaten, reële voortgang: zonder dedicated tool drijft het renovatiebudget af en krimpt uw marge zonder dat u het ziet."
+    },
+    {
+      "title": "Een delicate margefiscaliteit",
+      "desc": "Marge-btw, overdrachtsrechten, meerwaarde: het regime van de onroerendgoedhandelaar vereist een zuivere traceerbaarheid tussen aankoopprijs en doorverkoopprijs."
+    },
+    {
+      "title": "Doorverkoop zonder CRM",
+      "desc": "Prospects, bezoeken, offers, mandaten: zonder kopersvolging verkoopt u aan de eerste de beste in plaats van uw marge te maximaliseren."
+    }
+  ],
+  "modules_title": "De 5 modules, ontworpen voor aan- en verkoop",
+  "modules_desc": "BeForBuild dekt de volledige cyclus van uw operatie: de modules werken samen op een gedeelde pandbasis.",
+  "highlights_title": "Wat BeForBuild voor u verandert",
+  "highlights": [
+    {
+      "title": "Aan- en verkoopoperatiebegroting",
+      "desc": "Aankoopprijs, werken, overdrachtsrechten, financieringskosten, nettomarge: een gestructureerde begroting per pand, met rendabiliteitssimulaties vóór de aankoop."
+    },
+    {
+      "title": "Marge-btw en fiscaliteit",
+      "desc": "Volg aan- en doorverkoopprijzen om de belastbare marge te berekenen en uw btw-aangiftes voor te bereiden zonder herinvoer."
+    },
+    {
+      "title": "Renovatieopvolging en werkbudget",
+      "desc": "Plan de renovatie, volg de voortgang, leg elk werk vast en factureer het om uw marge onder controle te houden."
+    },
+    {
+      "title": "Doorverkoop-CRM",
+      "desc": "Centraliseer prospects, bezoeken, offers en kopers om tegen de beste prijs en op het juiste moment te verkopen."
+    }
+  ],
+  "faq_title": "Veelgestelde vragen · Software voor onroerendgoedhandelaren",
+  "faqs": [
+    [
+      "Hoe berekent BeForBuild de marge van een operatie?",
+      "De Bilan-module structureert elke operatie: aankoopprijs, overdrachts- en notariskosten, renovatiebudget, financieringskosten, commercialiseringskosten. De nettomarge en kernratio's worden automatisch berekend, met simulaties om de impact van de aankoopprijs, de werken of de doorverkoopprijs te testen."
+    ],
+    [
+      "Beheert de software de marge-btw?",
+      "Ja. U geeft de aan- en doorverkoopprijs van elk pand in; BeForBuild berekent de marge en helpt u de marge-btw-aangifte voor te bereiden, met de historiek van elke operatie."
+    ],
+    [
+      "Kan ik meerdere panden tegelijk volgen?",
+      "Ja. Elk pand is een onafhankelijk project, met eigen begroting, werkbudget, planning en documenten. Een geconsolideerd dashboard geeft u het zicht op uw volledige portefeuille: marge per pand, globale cashflow, lopende renovaties."
+    ],
+    [
+      "Is de bouwplaatsopvolging geschikt voor renovatie?",
+      "Ja. De Planning-module volgt uw werken en termijnen (sanitair, elektriciteit, schilderwerk...), de Contrats-module beheert de offertes en facturen van de bedrijven, en de Documents-module centraliseert alle bewijsstukken. BeForBuild is ontworpen voor zowel renovatie als nieuwbouw."
+    ],
+    [
+      "Vervangt het mijn Excel?",
+      "Ja, zonder alles te herschrijven. U importeert uw bestaande begrotingen en gegevens, waarna BeForBuild de rest structureert: begroting per pand, werkbudget, bouwplaatsopvolging, doorverkoop-CRM. Eén tool in plaats van een tiental bestanden."
+    ]
+  ],
+  "cta_title": "Klaar om uw aan- en verkoopactiviteit te structureren",
+  "cta_desc": "Vraag een persoonlijke demo aan en ontdek BeForBuild op uw eigen operaties: begroting, werken, fiscaliteit en doorverkoop."
+}

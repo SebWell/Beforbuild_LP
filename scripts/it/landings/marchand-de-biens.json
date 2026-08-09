@@ -1,0 +1,72 @@
+{
+  "title": "Software per il marchand de biens: bilancio, lavori e rivendita | BeForBuild",
+  "meta": "Software per il marchand de biens (acquisto-rivendita). Bilancio d'operazione, budget lavori, monitoraggio ristrutturazione, IVA sul margine, CRM di rivendita. Richiedi una demo.",
+  "h1": "Il software per il marchand de biens: gestite ogni operazione dall'acquisto alla rivendita",
+  "lead": "Bilancio d'operazione, budget lavori, monitoraggio ristrutturazione, fiscalità: tutto ciò che un marchand de biens deve padroneggiare, in un'unica piattaforma.",
+  "desc": "BeForBuild struttura la vostra attività di acquisto-rivendita come un promotore struttura le sue operazioni. Ogni immobile è un progetto: bilancio di acquisizione, budget lavori, monitoraggio cantiere, fiscalità sul margine e rivendita, tutto connesso e condiviso con i vostri partner.",
+  "pains_title": "Le sfide del marchand de biens",
+  "pains": [
+    {
+      "title": "Bilanci d'operazione fragili",
+      "desc": "Ogni immobile merita un bilancio preciso: prezzo di acquisto, lavori, spese, margine. Su Excel, ogni operazione è un nuovo file fragile, senza una visione globale del portafoglio."
+    },
+    {
+      "title": "Un monitoraggio dei lavori disperso",
+      "desc": "Preventivi, fatture, stati avanzamento lavori, progresso reale: senza uno strumento dedicato, il budget lavori deriva e il margine si riduce senza che lo vediate."
+    },
+    {
+      "title": "Una fiscalità sul margine delicata",
+      "desc": "IVA sul margine, imposte di registro, plusvalenze: il regime del marchand de biens esige una tracciabilità pulita tra prezzo di acquisto e prezzo di rivendita."
+    },
+    {
+      "title": "Una rivendita senza CRM",
+      "desc": "Prospect, visite, offerte, mandati: senza monitoraggio degli acquirenti, rivendete al primo che capita invece di massimizzare il margine."
+    }
+  ],
+  "modules_title": "I 5 moduli, pensati per l'acquisto-rivendita",
+  "modules_desc": "BeForBuild copre l'intero ciclo della vostra operazione: i moduli funzionano insieme su una base di immobili condivisa.",
+  "highlights_title": "Cosa cambia BeForBuild per voi",
+  "highlights": [
+    {
+      "title": "Bilancio d'operazione acquisto-rivendita",
+      "desc": "Prezzo di acquisto, lavori, imposte di registro, oneri finanziari, margine netto: un bilancio strutturato per immobile, con simulazioni di redditività prima di acquistare."
+    },
+    {
+      "title": "IVA sul margine e fiscalità",
+      "desc": "Monitorate prezzi di acquisto e rivendita per calcolare il margine imponibile e preparare le dichiarazioni IVA senza reinserire dati."
+    },
+    {
+      "title": "Monitoraggio ristrutturazione e budget lavori",
+      "desc": "Pianificate la ristrutturazione, monitorate l'avanzamento, impegnate e fatturate ogni lotto lavori per mantenere il controllo del margine."
+    },
+    {
+      "title": "CRM di rivendita",
+      "desc": "Centralizzate prospect, visite, offerte e acquirenti per rivendere al miglior prezzo, al momento giusto."
+    }
+  ],
+  "faq_title": "Domande frequenti · Software per marchand de biens",
+  "faqs": [
+    [
+      "Come calcola BeForBuild il margine di un'operazione?",
+      "Il modulo Bilan struttura ogni operazione: prezzo di acquisizione, spese di registro e notarili, budget lavori, oneri finanziari, spese di commercializzazione. Il margine netto e gli indicatori chiave sono calcolati automaticamente, con simulazioni per testare l'impatto del prezzo di acquisto, dei lavori o del prezzo di rivendita."
+    ],
+    [
+      "Il software gestisce l'IVA sul margine?",
+      "Sì. Inserite il prezzo di acquisto e il prezzo di rivendita di ogni immobile; BeForBuild calcola il margine e vi aiuta a preparare la dichiarazione IVA sul margine, con lo storico di ogni operazione."
+    ],
+    [
+      "Posso seguire più immobili contemporaneamente?",
+      "Sì. Ogni immobile è un progetto indipendente, con bilancio, budget lavori, pianificazione e documenti propri. Una dashboard consolidata vi dà la visione dell'intero portafoglio: margine per immobile, tesoreria globale, ristrutturazioni in corso."
+    ],
+    [
+      "Il monitoraggio lavori è adatto alla ristrutturazione?",
+      "Sì. Il modulo Planning segue i vostri lotti e le scadenze (idraulica, elettricità, pittura...), il modulo Contrats gestisce preventivi e fatture delle imprese, e il modulo Documents centralizza tutti i giustificativi. BeForBuild è pensato sia per la ristrutturazione sia per la costruzione."
+    ],
+    [
+      "Sostituisce il mio Excel?",
+      "Sì, senza riscrivere tutto. Importate i vostri bilanci e dati esistenti, poi BeForBuild struttura il resto: bilancio per immobile, budget lavori, monitoraggio cantiere, CRM di rivendita. Un unico strumento invece di una decina di file."
+    ]
+  ],
+  "cta_title": "Pronti a strutturare la vostra attività di acquisto-rivendita",
+  "cta_desc": "Richiedete una dimostrazione personalizzata e scoprite BeForBuild sulle vostre operazioni: bilancio, lavori, fiscalità e rivendita."
+}

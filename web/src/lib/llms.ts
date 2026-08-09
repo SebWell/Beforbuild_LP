@@ -1,4 +1,4 @@
-import { loadModuleCards, loadHome } from "@/lib/db";
+import { loadLandingRefs, loadModuleCards, loadHome } from "@/lib/db";
 import { SITE_URL, LINKS } from "@/lib/site";
 import { type Lang } from "@/lib/i18n";
 
@@ -61,7 +61,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "Serveur MCP",
     lien_api: "API",
     lien_cal: "Prendre rendez-vous",
-    price_suffix: "TTC / mois par projet",
+        pages: "## Pages métier",
+price_suffix: "TTC / mois par projet",
   },
   en: {
     h1: "# BeForBuild — The property developer software assisted by AI agents",
@@ -106,7 +107,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "MCP server",
     lien_api: "API",
     lien_cal: "Book a meeting",
-    price_suffix: "incl. VAT / month per project",
+        pages: "## Industry pages",
+price_suffix: "incl. VAT / month per project",
   },
   es: {
     h1: "# BeForBuild — El software para promotores inmobiliarios asistido por agentes IA",
@@ -151,7 +153,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "Servidor MCP",
     lien_api: "API",
     lien_cal: "Reservar cita",
-    price_suffix: "IVA incl. / mes por proyecto",
+        pages: "## Páginas profesionales",
+price_suffix: "IVA incl. / mes por proyecto",
   },
   it: {
     h1: "# BeForBuild — Il software per promotori immobiliari assistito da agenti IA",
@@ -196,7 +199,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "Server MCP",
     lien_api: "API",
     lien_cal: "Prenota un incontro",
-    price_suffix: "IVA incl. / mese per progetto",
+        pages: "## Pagine professionali",
+price_suffix: "IVA incl. / mese per progetto",
   },
   de: {
     h1: "# BeForBuild — Die Software für Bauträger, unterstützt durch KI-Agenten",
@@ -241,7 +245,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "MCP-Server",
     lien_api: "API",
     lien_cal: "Termin buchen",
-    price_suffix: "inkl. MwSt. / Monat pro Projekt",
+        pages: "## Branchenspezifische Seiten",
+price_suffix: "inkl. MwSt. / Monat pro Projekt",
   },
   nl: {
     h1: "# BeForBuild — De software voor projectontwikkelaars, ondersteund door AI-agenten",
@@ -286,7 +291,8 @@ const L: Record<Lang, Record<string, string>> = {
     lien_mcp: "MCP-server",
     lien_api: "API",
     lien_cal: "Afspraak boeken",
-    price_suffix: "incl. btw / maand per project",
+        pages: "## Vakspecifieke pagina's",
+price_suffix: "incl. btw / maand per project",
   },
 };
 
@@ -295,7 +301,11 @@ function fill(t: string, vars: Record<string, string>): string {
 }
 
 export async function buildLlmsIndex(lang: Lang): Promise<string> {
-  const [home, modules] = await Promise.all([loadHome(lang), loadModuleCards(lang)]);
+  const [home, modules, landings] = await Promise.all([
+    loadHome(lang),
+    loadModuleCards(lang),
+    loadLandingRefs(lang),
+  ]);
   if (!home) return `# BeForBuild\n`;
   const d = L[lang] ?? L.fr;
   const names = modules.map((m) => m.name).join(", ");
@@ -310,6 +320,10 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
 
   const modulesText = modules
     .map((m) => `### ${m.name} — ${m.subtitle}\n${m.features.map((f) => `- ${f}`).join("\n")}\n`)
+    .join("\n");
+
+  const landingsText = landings
+    .map((l) => `- ${l.h1}: ${SITE_URL}${l.path}`)
     .join("\n");
 
   // Tarification depuis le contenu D1 localisé (discovery + tiers).
@@ -352,6 +366,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     d.modules,
     "",
     modulesText,
+    ...(landings.length ? [d.pages, "", landingsText, ""] : []),
     d.ia,
     "",
     `- ${d.ia_1}`,

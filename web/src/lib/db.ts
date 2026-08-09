@@ -215,11 +215,18 @@ export async function loadModuleCards(lang: Lang = "fr"): Promise<ModuleCard[]> 
 /** Liste des pages publiées (sitemap). */
 export async function loadPublishedPages(lang: Lang = "fr") {
   const modules = await loadModules(lang);
+  const landings = await loadLandings(lang);
   const dict = {
     home: "Accueil",
   };
   return [
     { path: localizedUrl(SITE_URL, "/", lang), title: dict.home, priority: 1, lastmod: undefined },
+    ...landings.map((l) => ({
+      path: localizedUrl(SITE_URL, l.path, lang),
+      title: l.title,
+      priority: 0.8,
+      lastmod: undefined as string | undefined,
+    })),
     ...modules.map((m) => ({
       path: localizedUrl(SITE_URL, m.path, lang),
       title: m.title,
@@ -227,4 +234,107 @@ export async function loadPublishedPages(lang: Lang = "fr") {
       lastmod: undefined as string | undefined,
     })),
   ];
+}
+
+// ── Landings (pages métier SEO) ───────────────────────────────────────────────
+type LandingRow = {
+  id: number;
+  slug: string;
+  path: string;
+  title: string;
+  meta_desc: string;
+  h1: string;
+  lead: string;
+  desc: string;
+  pains_title: string;
+  pains: string;
+  modules_title: string;
+  modules_desc: string;
+  highlights_title: string;
+  highlights: string;
+  faq_title: string;
+  faqs: string;
+  cta_title: string;
+  cta_desc: string;
+};
+
+export type LandingFeature = { icon: string; title: string; desc: string };
+
+export type LandingData = {
+  slug: string;
+  path: string;
+  canonical: string;
+  title: string;
+  metaDesc: string;
+  h1: string;
+  lead: string;
+  desc: string;
+  painsTitle: string;
+  pains: LandingFeature[];
+  modulesTitle: string;
+  modulesDesc: string;
+  highlightsTitle: string;
+  highlights: LandingFeature[];
+  faqTitle: string;
+  faqs: [string, string][];
+  cta: { title: string; desc: string };
+};
+
+async function loadLandings(lang: Lang = "fr"): Promise<LandingRow[]> {
+  const rows = await all<LandingRow>(
+    "SELECT * FROM landings WHERE lang = ? AND status='published' ORDER BY sort_order, id",
+    lang,
+  );
+  if (rows.length === 0 && lang !== "fr") return loadLandings("fr");
+  return rows;
+}
+
+/** Charge une landing par slug avec repli FR. */
+export async function loadLandingBySlug(slug: string, lang: Lang = "fr"): Promise<LandingData | null> {
+  let row = await first<LandingRow>(
+    "SELECT * FROM landings WHERE slug = ? AND lang = ? AND status='published'",
+    slug,
+    lang,
+  );
+  if (!row && lang !== "fr") {
+    row = await first<LandingRow>(
+      "SELECT * FROM landings WHERE slug = ? AND lang = 'fr' AND status='published'",
+      slug,
+    );
+  }
+  if (!row) return null;
+  return {
+    slug: row.slug,
+    path: row.path,
+    canonical: localizedUrl(SITE_URL, row.path, lang),
+    title: row.title,
+    metaDesc: row.meta_desc,
+    h1: row.h1,
+    lead: row.lead,
+    desc: row.desc,
+    painsTitle: row.pains_title,
+    pains: parseJson<LandingFeature[]>(row.pains, []),
+    modulesTitle: row.modules_title,
+    modulesDesc: row.modules_desc,
+    highlightsTitle: row.highlights_title,
+    highlights: parseJson<LandingFeature[]>(row.highlights, []),
+    faqTitle: row.faq_title,
+    faqs: parseJson<[string, string][]>(row.faqs, []),
+    cta: { title: row.cta_title, desc: row.cta_desc },
+  };
+}
+
+/** Slug des landings publiées (résolution du routeur racine). */
+export async function landingSlugs(lang: Lang = "fr"): Promise<string[]> {
+  return (await loadLandings(lang)).map((l) => l.slug);
+}
+
+/** Références landings pour le corpus GEO / llms.txt. */
+export async function loadLandingRefs(lang: Lang = "fr") {
+  const rows = await all<{ path: string; title: string; h1: string }>(
+    "SELECT path, title, h1 FROM landings WHERE lang = ? AND status='published' ORDER BY sort_order, id",
+    lang,
+  );
+  if (rows.length === 0 && lang !== "fr") return loadLandingRefs("fr");
+  return rows;
 }

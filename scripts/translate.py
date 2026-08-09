@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from d1_client import execute, execute_file, sql_str  # noqa: E402
-from content_data import MODULES, HOME, SETTINGS  # noqa: E402
+from content_data import MODULES, HOME, SETTINGS, LANDINGS  # noqa: E402
 
 REMOTE = os.environ.get("D1_LOCAL") != "1"
 LANGS = ["en", "es", "it", "de", "nl"]
@@ -122,7 +122,11 @@ def module_translatable(m):
     return flatten(m)
 
 
-UNITS = ["modules", "home", "settings"]
+def landing_translatable(l):
+    return flatten(l)
+
+
+UNITS = ["modules", "home", "settings", "landings"]
 
 
 def unit_paths(lang):
@@ -149,6 +153,13 @@ def dump_src(lang):
         json.dumps({k: {"fr": v} for k, v in settings_translatable().items()}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    (dest / "landings").mkdir(exist_ok=True)
+    for l in LANDINGS:
+        p = dest / "landings" / f"{l['slug']}.json"
+        p.write_text(
+            json.dumps({k: {"fr": v} for k, v in landing_translatable(l).items()}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
     print(f"Dump source écrit dans scripts/_dump/{lang}/")
 
 
@@ -159,6 +170,7 @@ def validate(lang):
         **{f"modules.{m['slug']}.{k}": v for m in MODULES for k, v in module_translatable(m).items()},
         **{f"home.{k}": v for k, v in home_translatable().items()},
         **{f"settings.{k}": v for k, v in settings_translatable().items()},
+        **{f"landings.{l['slug']}.{k}": v for l in LANDINGS for k, v in landing_translatable(l).items()},
     }
     trans = {}
     for m in MODULES:
@@ -173,6 +185,12 @@ def validate(lang):
             raise SystemExit(f"Manque scripts/{lang}/{unit}.json")
         for k, v in flatten(json.loads(f.read_text(encoding="utf-8"))).items():
             trans[f"{unit}.{k}"] = v
+    for l in LANDINGS:
+        f = LANG_DIR / lang / "landings" / f"{l['slug']}.json"
+        if not f.exists():
+            raise SystemExit(f"Manque scripts/{lang}/landings/{l['slug']}.json")
+        for k, v in flatten(json.loads(f.read_text(encoding="utf-8"))).items():
+            trans[f"landings.{l['slug']}.{k}"] = v
 
     missing = [k for k in expected if not trans.get(k, "").strip()]
     unknown = [k for k in trans if k not in expected]
@@ -222,6 +240,24 @@ def build_sql(lang):
             f"VALUES ({sql_str(key)}, {j(payload)}, {sql_str(lang)});"
         )
 
+    lines.append(f"DELETE FROM landings WHERE lang = {sql_str(lang)};")
+    for order, l in enumerate(LANDINGS):
+        rebuilt = rebuild(l, {k.removeprefix(f"landings.{l['slug']}."): v for k, v in trans.items() if k.startswith(f"landings.{l['slug']}.")})
+        pains = [[p["icon"], p["title"], p["desc"]] for p in rebuilt["pains"]]
+        highlights = [[h["icon"], h["title"], h["desc"]] for h in rebuilt["highlights"]]
+        lines.append(
+            "INSERT INTO landings (slug, path, status, sort_order, lang, title, meta_desc, h1, lead, "
+            "\"desc\", pains_title, pains, modules_title, modules_desc, highlights_title, highlights, "
+            "faq_title, faqs, cta_title, cta_desc) VALUES ("
+            f"{sql_str(rebuilt['slug'])}, {sql_str('/' + rebuilt['slug'])}, 'published', {order}, {sql_str(lang)}, "
+            f"{sql_str(rebuilt['title'])}, {sql_str(rebuilt['meta'])}, {sql_str(rebuilt['h1'])}, {sql_str(rebuilt['lead'])}, "
+            f"{sql_str(rebuilt['desc'])}, {sql_str(rebuilt['pains_title'])}, {j(pains)}, "
+            f"{sql_str(rebuilt['modules_title'])}, {sql_str(rebuilt['modules_desc'])}, "
+            f"{sql_str(rebuilt['highlights_title'])}, {j(highlights)}, "
+            f"{sql_str(rebuilt['faq_title'])}, {j(rebuilt['faqs'])}, "
+            f"{sql_str(rebuilt['cta_title'])}, {sql_str(rebuilt['cta_desc'])});"
+        )
+
     return lines
 
 
@@ -246,11 +282,12 @@ def main():
         execute_file(sql_path, remote=REMOTE)
         c = execute(
             f"SELECT (SELECT COUNT(*) FROM products WHERE lang='{args.lang}') p, "
+            f"(SELECT COUNT(*) FROM landings WHERE lang='{args.lang}') l, "
             f"(SELECT COUNT(*) FROM home_sections WHERE lang='{args.lang}') h, "
             f"(SELECT COUNT(*) FROM settings WHERE lang='{args.lang}') s",
             remote=REMOTE,
         )[0]
-        print(f"OK [{args.lang}]: {c['p']} produits, {c['h']} home, {c['s']} settings")
+        print(f"OK [{args.lang}]: {c['p']} produits, {c['l']} landings, {c['h']} home, {c['s']} settings")
 
 
 if __name__ == "__main__":

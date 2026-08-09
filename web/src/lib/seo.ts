@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { loadHome, loadModuleBySlug } from "@/lib/db";
+import { loadHome, loadLandingBySlug, loadModuleBySlug } from "@/lib/db";
 import { SITE_URL } from "@/lib/site";
 import {
   LANGS,
@@ -40,6 +40,32 @@ export async function getHomeMetadata(lang: Lang = "fr"): Promise<Metadata> {
       card: "summary_large_image",
       title: d.og_title ?? d.title,
       description: d.og_desc ?? d.meta_desc,
+      images: [`${SITE_URL}/photos/og-image.png`],
+    },
+    robots: { index: true, follow: true },
+  };
+}
+
+export async function getLandingMetadata(slug: string, lang: Lang = "fr"): Promise<Metadata> {
+  const d = await loadLandingBySlug(slug, lang);
+  if (!d) notFound();
+  return {
+    title: d.title,
+    description: d.metaDesc,
+    alternates: { canonical: d.canonical, languages: languageAlternates(SITE_URL, d.path) },
+    openGraph: {
+      title: d.title,
+      description: d.metaDesc,
+      url: d.canonical,
+      type: "website",
+      siteName: "BeForBuild",
+      ...ogLocale(lang),
+      images: [{ url: `${SITE_URL}/photos/og-image.png`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: d.title,
+      description: d.metaDesc,
       images: [`${SITE_URL}/photos/og-image.png`],
     },
     robots: { index: true, follow: true },

@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from d1_client import execute, execute_file, sql_str  # noqa: E402
-from content_data import MODULES, HOME, PRICES, SETTINGS  # noqa: E402
+from content_data import MODULES, HOME, PRICES, SETTINGS, LANDINGS  # noqa: E402
 
 REMOTE = os.environ.get("D1_LOCAL") != "1"
 LANG = "fr"
@@ -68,12 +68,31 @@ def settings_rows():
     return out
 
 
+def landing_row(l, order):
+    pains = [[p["icon"], p["title"], p["desc"]] for p in l["pains"]]
+    highlights = [[h["icon"], h["title"], h["desc"]] for h in l["highlights"]]
+    return (
+        "INSERT INTO landings (slug, path, status, sort_order, lang, title, meta_desc, h1, lead, "
+        "\"desc\", pains_title, pains, modules_title, modules_desc, highlights_title, highlights, "
+        "faq_title, faqs, cta_title, cta_desc) VALUES ("
+        f"{sql_str(l['slug'])}, {sql_str('/' + l['slug'])}, 'published', {order}, {sql_str(LANG)}, "
+        f"{sql_str(l['title'])}, {sql_str(l['meta'])}, {sql_str(l['h1'])}, {sql_str(l['lead'])}, "
+        f"{sql_str(l['desc'])}, {sql_str(l['pains_title'])}, {j(pains)}, "
+        f"{sql_str(l['modules_title'])}, {sql_str(l['modules_desc'])}, "
+        f"{sql_str(l['highlights_title'])}, {j(highlights)}, "
+        f"{sql_str(l['faq_title'])}, {j(l['faqs'])}, "
+        f"{sql_str(l['cta_title'])}, {sql_str(l['cta_desc'])});"
+    )
+
+
 def main():
-    lines = ["DELETE FROM products WHERE lang = 'fr';"]
+    lines = ["DELETE FROM products WHERE lang = 'fr';", "DELETE FROM landings WHERE lang = 'fr';"]
     lines.extend(price_rows())
     lines.extend(settings_rows())
     for i, m in enumerate(MODULES):
         lines.append(module_row(m, i))
+    for i, l in enumerate(LANDINGS):
+        lines.append(landing_row(l, i))
 
     sql_path = ROOT / "scripts" / "_seed_content.sql"
     sql_path.write_text("\n".join(lines), encoding="utf-8")
@@ -93,12 +112,13 @@ def main():
 
     c = execute(
         "SELECT (SELECT COUNT(*) FROM products WHERE lang='fr') p, "
+        "(SELECT COUNT(*) FROM landings WHERE lang='fr') l, "
         "(SELECT COUNT(*) FROM home_sections WHERE lang='fr') h, "
         "(SELECT COUNT(*) FROM prices WHERE lang='fr') r, "
         "(SELECT COUNT(*) FROM settings WHERE lang='fr') s",
         remote=REMOTE,
     )[0]
-    print(f"OK: {c['p']} produits, {c['h']} home, {c['r']} prix, {c['s']} settings")
+    print(f"OK: {c['p']} produits, {c['l']} landings, {c['h']} home, {c['r']} prix, {c['s']} settings")
 
 
 if __name__ == "__main__":
