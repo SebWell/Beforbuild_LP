@@ -32,7 +32,7 @@ def j(obj) -> str:
 
 
 def module_row(m, order):
-    features = [[f["icon"], f["title"], f["desc"]] for f in m["features"]]
+    features = m["features"]
     return (
         "INSERT INTO products (slug, path, status, sort_order, lang, name, subtitle, title, meta_desc, "
         "h1, \"desc\", features_section_title, features_section_desc, features, why_title, why_paragraphs, "
@@ -69,8 +69,8 @@ def settings_rows():
 
 
 def landing_row(l, order):
-    pains = [[p["icon"], p["title"], p["desc"]] for p in l["pains"]]
-    highlights = [[h["icon"], h["title"], h["desc"]] for h in l["highlights"]]
+    pains = l["pains"]
+    highlights = l["highlights"]
     return (
         "INSERT INTO landings (slug, path, status, sort_order, lang, title, meta_desc, h1, lead, "
         "\"desc\", pains_title, pains, modules_title, modules_desc, highlights_title, highlights, "

@@ -208,7 +208,7 @@ def build_sql(lang):
     lines.append(f"DELETE FROM products WHERE lang = {sql_str(lang)};")
     for order, m in enumerate(MODULES):
         rebuilt = rebuild(m, {k.removeprefix(f"modules.{m['slug']}."): v for k, v in trans.items() if k.startswith(f"modules.{m['slug']}.")})
-        features = [[f["icon"], f["title"], f["desc"]] for f in rebuilt["features"]]
+        features = rebuilt["features"]
         lines.append(
             "INSERT INTO products (slug, path, status, sort_order, lang, name, subtitle, title, meta_desc, "
             "h1, \"desc\", features_section_title, features_section_desc, features, why_title, why_paragraphs, "
@@ -243,8 +243,8 @@ def build_sql(lang):
     lines.append(f"DELETE FROM landings WHERE lang = {sql_str(lang)};")
     for order, l in enumerate(LANDINGS):
         rebuilt = rebuild(l, {k.removeprefix(f"landings.{l['slug']}."): v for k, v in trans.items() if k.startswith(f"landings.{l['slug']}.")})
-        pains = [[p["icon"], p["title"], p["desc"]] for p in rebuilt["pains"]]
-        highlights = [[h["icon"], h["title"], h["desc"]] for h in rebuilt["highlights"]]
+        pains = rebuilt["pains"]
+        highlights = rebuilt["highlights"]
         lines.append(
             "INSERT INTO landings (slug, path, status, sort_order, lang, title, meta_desc, h1, lead, "
             "\"desc\", pains_title, pains, modules_title, modules_desc, highlights_title, highlights, "
