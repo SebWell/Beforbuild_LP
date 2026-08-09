@@ -1431,3 +1431,57 @@ h3 {
   border: 1px solid var(--border);
   box-shadow: 0 8px 40px rgba(0, 0, 0, 0.06);
 }
+
+/* Click-to-load : affiche + bouton play, MP4 chargé uniquement au clic. */
+.teaser-video-container {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+.teaser-video-play {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+  display: block;
+}
+
+.teaser-video-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+  opacity: 0.9;
+}
+
+.teaser-video-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  background: rgba(23, 132, 89, 0.94);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s, background 0.15s;
+  padding-left: 4px;
+}
+
+.teaser-video-play:hover .teaser-video-play-btn {
+  transform: translate(-50%, -50%) scale(1.07);
+  background: var(--brand-dark);
+}
+
+.teaser-video-inner {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}

@@ -3,6 +3,7 @@ import { FadeIn } from "@/components/fade-in";
 import { Accordion } from "@/components/accordion";
 import { PricingSection } from "@/components/pricing-section";
 import { Icon } from "@/components/icons";
+import { TeaserVideo } from "@/components/teaser-video";
 import type { ModuleCard } from "@/lib/db";
 import { localizedPath, type Lang, type Dict } from "@/lib/i18n";
 import { LINKS } from "@/lib/site";
@@ -104,10 +105,13 @@ export function Home({
       {/* TEASER VIDEO */}
       <section className="section fade-in visible" style={{ padding: "48px 0 64px" }}>
         <div className="container" style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <video autoPlay muted loop playsInline className="teaser-video">
-            <source src={d.video.src} type="video/mp4" />
-            <track kind="captions" src={d.video.captions_src} srcLang={d.video.captions_lang} label={d.video.captions_label} />
-          </video>
+          <TeaserVideo
+            src={d.video.src}
+            poster="/photos/og-image.png"
+            captionsSrc={d.video.captions_src}
+            captionsLang={d.video.captions_lang}
+            captionsLabel={d.video.captions_label}
+          />
         </div>
       </section>
 
