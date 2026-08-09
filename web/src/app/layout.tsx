@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Logiciel promoteur immobilier avec agents IA intégrés : Bilan, Contrats, Planning, Documents, Commercial. Signature électronique. Demandez une démo.",
   icons: {
-    icon: "/favicon-v2.png",
+    icon: "/favicon-v3.png",
     apple: "/apple-touch-icon.png",
   },
   verification: {

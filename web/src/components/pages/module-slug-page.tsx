@@ -29,7 +29,7 @@ export async function ModuleSlugPage({
     operatingSystem: "Web",
     description: d.metaDesc,
     url: d.canonical,
-    image: `${LINKS.site}/photos/og-image.png`,
+    image: `${LINKS.site}/photos/og-image-2026.png`,
     author: { "@type": "Organization", name: "BeForBuild", url: LINKS.site },
     offers: {
       "@type": "Offer",
