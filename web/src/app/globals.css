@@ -730,10 +730,6 @@ h3 {
 }
 
 /* -- MAITRISE DU RISQUE PAR PHASES -- */
-.section-risk {
-  background: var(--muted-bg);
-}
-
 .section-eyebrow {
   display: inline-block;
   font-size: 13px;

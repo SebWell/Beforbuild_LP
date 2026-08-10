@@ -196,7 +196,7 @@ export function Home({
 
       {/* MAITRISE DU RISQUE PAR PHASES */}
       <FadeIn>
-        <section id="risk" className="section section-risk">
+        <section id="risk" className="section">
           <div className="container">
             <div className="section-header">
               <div className="section-eyebrow">{d.engagement.eyebrow}</div>
@@ -367,7 +367,7 @@ export function Home({
 
       {/* COMMENT CA MARCHE */}
       <FadeIn>
-        <section id="process" className="section section-alt">
+        <section id="process" className="section">
           <div className="container">
             <div className="section-header">
               <h2>{d.process.title}</h2>
