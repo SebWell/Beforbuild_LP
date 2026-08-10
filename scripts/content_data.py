@@ -387,7 +387,7 @@ HOME = {
         ],
     },
     "engagement": {
-        "eyebrow": "Maîtrise du risque par phases",
+        "eyebrow": "Le véritable outil de gestion du risque",
         "title": "Votre capital protégé à chaque étape",
         "desc": "Chaque contrat est structuré en phases (études, permis, travaux, livraison) avec des missions claires par phase. Aucune phase ne démarre sans ordre de service : un contrat signé ne suffit pas à engager le chantier. Le passage d'une phase à l'autre est validé par un comité d'engagement, et le système bloque tout engagement qui dépasserait l'enveloppe allouée.",
         "phases_title": "Une opération découpée en phases maîtrisées",
