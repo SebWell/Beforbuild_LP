@@ -387,14 +387,27 @@ HOME = {
         ],
     },
     "engagement": {
-        "title": "Le bon budget, au bon moment",
-        "desc": "BeForBuild cadre l'allocation du budget par phases : chaque étape n'est engagée qu'une fois les risques de la précédente levés. Plus de frais engagés avant d'avoir sécurisé les premières phases.",
-        "cards": [
-            {"icon": "monitor", "title": "Phases de conception", "desc": "Études, permis, acquisition : chaque jalon est planifié et suivi avant tout engagement financier. Vous savez où vous en êtes, à chaque étape."},
-            {"icon": "shield", "title": "Comités d'engagement", "desc": "La libération de chaque tranche de budget est validée par un comité : les risques des phases précédentes doivent être levés avant d'aller plus loin."},
-            {"icon": "calendar-list", "title": "Engagement des travaux", "desc": "Les lots sont engagés via les contrats, contrôlés par les situations et le planning, en temps réel. Aucun dépassement ne passe inaperçu."},
-            {"icon": "alert", "title": "Zéro frais non maîtrisé", "desc": "Aucun supplément n'est engagé tant que les risques des premières phases n'ont pas été éliminés. Le budget de départ est protégé."},
+        "eyebrow": "Maîtrise du risque par phases",
+        "title": "Votre capital protégé à chaque étape",
+        "desc": "Chaque contrat est structuré en phases (études, permis, travaux, livraison) avec des missions claires par phase. Aucune phase ne démarre sans ordre de service : un contrat signé ne suffit pas à engager le chantier. Le passage d'une phase à l'autre est validé par un comité d'engagement, et le système bloque tout engagement qui dépasserait l'enveloppe allouée.",
+        "phases_title": "Une opération découpée en phases maîtrisées",
+        "phases": [
+            {"num": "01", "title": "Études", "desc": "Études, permis, acquisition : chaque jalon est planifié et suivi avant tout engagement financier. Vous savez où vous en êtes, à chaque étape."},
+            {"num": "02", "title": "Permis", "desc": "Le permis obtenu lève les risques réglementaires avant la moindre commande. Rien ne se déclenche tant que cette étape n'est pas sécurisée."},
+            {"num": "03", "title": "Travaux", "desc": "Chaque lot démarre sur ordre de service, uniquement lorsque le projet est dans la phase autorisée. Le contrôle se fait côté serveur, pas par simple avertissement."},
+            {"num": "04", "title": "Livraison", "desc": "Les dernières tranches ne sont libérées qu'une fois les risques de toutes les phases précédentes levés. Le capital est préservé jusqu'à la fin."},
         ],
+        "gates_title": "Quatre verrous protègent votre capital",
+        "gates": [
+            {"icon": "file-text", "title": "Ordre de service obligatoire", "desc": "Aucune phase ne démarre sans OS : un contrat signé ne suffit pas à engager le chantier."},
+            {"icon": "shield", "title": "Contrôlé côté serveur", "desc": "Les OS ne peuvent être émis que lorsque le projet est dans la phase autorisée. Une règle bloquante, pas un simple avertissement."},
+            {"icon": "users", "title": "Comité d'engagement", "desc": "Chaque comité valide le passage d'une phase à l'autre et l'engagement de la tranche budgétaire correspondante."},
+            {"icon": "alert", "title": "Blocage des dépassements", "desc": "Le système bloque tout dépassement : impossible de signer un engagement au-delà de l'enveloppe allouée à la phase."},
+        ],
+        "result": {
+            "title": "Le capital préservé là où il compte le plus",
+            "desc": "Aucune dépense supplémentaire n'est engagée tant que les risques de la phase précédente ne sont pas levés. Votre capital est protégé à chaque étape.",
+        },
     },
     "modules_section": {
         "title": "5 modules métier pour la promotion immobilière",

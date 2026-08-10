@@ -18,7 +18,16 @@ export type HomeData = {
     args: { icon: string; title: string; desc: string }[];
     highlights: { label: string; value: string }[];
   };
-  engagement: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
+  engagement: {
+    eyebrow: string;
+    title: string;
+    desc: string;
+    phases_title: string;
+    phases: { num: string; title: string; desc: string }[];
+    gates_title: string;
+    gates: { icon: string; title: string; desc: string }[];
+    result: { title: string; desc: string };
+  };
   modules_section: { title: string; desc: string; links?: { text: string; href: string }[] };
   ia: { title: string; desc: string; cards: { icon: string; title: string; desc: string }[] };
   api: { title: string; desc: string; docs_note?: string; cards: { icon: string; title: string; desc: string }[] };
@@ -187,24 +196,47 @@ export function Home({
 
       {/* MAITRISE DU RISQUE PAR PHASES */}
       <FadeIn>
-        <section className="section">
+        <section id="risk" className="section section-risk">
           <div className="container">
             <div className="section-header">
+              <div className="section-eyebrow">{d.engagement.eyebrow}</div>
               <h2>{d.engagement.title}</h2>
               <p>{d.engagement.desc}</p>
             </div>
+
+            <div className="risk-phases">
+              {d.engagement.phases.map((phase, i) => (
+                <div className="risk-phase" key={i}>
+                  <div className="risk-phase-num">{phase.num}</div>
+                  <div className="risk-phase-title">{phase.title}</div>
+                  <div className="risk-phase-desc">{phase.desc}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="section-header risk-gates-header">
+              <h3>{d.engagement.gates_title}</h3>
+            </div>
             <div className="api-grid">
-              {d.engagement.cards.map((card, i) => (
+              {d.engagement.gates.map((gate, i) => (
                 <div className="process-card api-card" key={i}>
                   <div className="api-icon">
-                    <Icon name={card.icon} size={22} />
+                    <Icon name={gate.icon} size={22} />
                   </div>
                   <div>
-                    <div className="process-title">{card.title}</div>
-                    <div className="process-desc">{card.desc}</div>
+                    <div className="process-title">{gate.title}</div>
+                    <div className="process-desc">{gate.desc}</div>
                   </div>
                 </div>
               ))}
+            </div>
+
+            <div className="risk-result">
+              <Icon name="shield" size={24} />
+              <div>
+                <div className="risk-result-title">{d.engagement.result.title}</div>
+                <div className="risk-result-desc">{d.engagement.result.desc}</div>
+              </div>
             </div>
           </div>
         </section>
