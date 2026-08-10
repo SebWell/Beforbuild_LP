@@ -45,10 +45,6 @@
   "faq_title": "Häufig gestellte Fragen — Planning-Modul",
   "faqs": [
     [
-      "Kann ich einen bestehenden Zeitplan aus MS Project oder Excel importieren?",
-      "Ja. BeForBuild ermöglicht den Import Ihrer bestehenden Zeitpläne, damit Sie nicht von null beginnen. Ihre Phasen, Aufgaben und Meilensteine erscheinen direkt im interaktiven Gantt und können mit Abhängigkeiten und Warnungen angereichert werden."
-    ],
-    [
       "Wie funktionieren Baselines?",
       "Eine Baseline ist ein Schnappschuss Ihres Zeitplans zu einem bestimmten Zeitpunkt. Sie können beliebig viele speichern (Initial, nach Genehmigung, nach Start...). BeForBuild legt Baseline und realen Zeitplan übereinander, um die Abweichungen in Tagen bei jeder Aufgabe und jedem Meilenstein zu zeigen."
     ],

@@ -45,10 +45,6 @@
   "faq_title": "Veelgestelde vragen — Planning-module",
   "faqs": [
     [
-      "Kan ik een bestaande planning importeren uit MS Project of Excel?",
-      "Ja. BeForBuild laat u uw bestaande planningen importeren zodat u niet van nul moet starten. Uw fasen, taken en mijlpalen verschijnen direct in de interactieve Gantt, klaar om verrijkt te worden met afhankelijkheden en waarschuwingen."
-    ],
-    [
       "Hoe werken baselines?",
       "Een baseline is een foto van uw planning op een bepaald moment. U kunt er zoveel opslaan als nodig (initieel, na vergunning, na start...). BeForBuild legt de baseline en de reële planning over elkaar om de afwijkingen in dagen op elke taak en mijlpaal te tonen."
     ],

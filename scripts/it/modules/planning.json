@@ -45,10 +45,6 @@
   "faq_title": "Domande frequenti — Modulo Planning",
   "faqs": [
     [
-      "Posso importare una pianificazione esistente da MS Project o Excel?",
-      "Sì. BeForBuild permette di importare le pianificazioni esistenti per non ripartire da zero. Ritrovate fasi, attività e traguardi direttamente nel Gantt interattivo, pronti per essere arricchiti con dipendenze e alert."
-    ],
-    [
       "Come funzionano le baselines?",
       "Una baseline è una foto della pianificazione in un dato momento. Potete salvarne quante ne servono (iniziale, post-permesso, post-avvio...). BeForBuild sovrappone baseline e pianificazione reale per visualizzare gli scostamenti in giorni su ogni attività e traguardo."
     ],

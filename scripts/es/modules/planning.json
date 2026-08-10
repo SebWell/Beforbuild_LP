@@ -45,10 +45,6 @@
   "faq_title": "Preguntas frecuentes — Módulo Planning",
   "faqs": [
     [
-      "¿Se puede importar una planificación existente desde MS Project o Excel?",
-      "Sí. BeForBuild permite importar sus planificaciones existentes para no partir de cero. Recupera sus fases, tareas e hitos directamente en el Gantt interactivo, listos para enriquecerse con dependencias y alertas."
-    ],
-    [
       "¿Cómo funcionan las líneas de base?",
       "Una línea de base es una foto de su planificación en un momento dado. Puede registrar tantas como necesite (línea inicial, post-licencia, post-inicio...). BeForBuild superpone la línea de base y la planificación real para visualizar las desviaciones en días de cada tarea y hito."
     ],
