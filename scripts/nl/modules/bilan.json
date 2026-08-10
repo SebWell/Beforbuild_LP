@@ -26,8 +26,8 @@
       "desc": "Word automatisch gewaarschuwd zodra een uitgavenpost het budget overschrijdt. De waarschuwingen activeren op instelbare drempels (5%, 10%, 15% overschrijding) en verschijnen realtime op uw dashboard. Geen handmatige controle van elke begrotingslijn meer."
     },
     {
-      "title": "Versiegeschiedenis",
-      "desc": "Sla op elk moment een snapshot van uw begroting op en vergelijk de versies tijdens het project. Herken wijzigingen, herzie veronderstellingen en bewaar de volledige historiek van elke update."
+      "title": "Referentietarieven",
+      "desc": "Volg internationale referentietarieven (EURIBOR, SOFR...) rechtstreeks in het platform. Deze tarieven beïnvloeden de financieringskosten van uw operaties en de kredietvoorwaarden van uw kopers. BeForBuild integreert realtime gegevens zodat u het effect van renteschommelingen op uw begrotingen kunt voorzien."
     },
     {
       "title": "Bouw- en marketingbudgetten",
@@ -42,7 +42,7 @@
       "Resultaat: u bespaart elke week uren bij de financiële consolidatie, deelt een unieke, betrouwbare begrotingsversie met uw partners en banken, en detecteert budgetafwijkingen voordat ze kritiek worden. De geïntegreerde AI kan uw afwijkingen zelfs analyseren en corrigerende maatregelen voorstellen."
     ]
   },
-  "faq_title": "Veelgestelde vragen — Bilan-module",
+  "faq_title": "Veelgestelde vragen · Bilan-module",
   "faqs": [
     [
       "Wat is de structuur van de ontwikkelaarsbegroting in BeForBuild?",
@@ -72,7 +72,7 @@
       "Genormeerde begroting (opbrengsten, uitgaven, marge)",
       "Cashflow en oproepbare fondsen",
       "Simulaties en scenario's",
-      "Budgetwaarschuwingen en versiegeschiedenis"
+      "Budgetwaarschuwingen, referentietarieven en simulaties"
     ]
   }
 }

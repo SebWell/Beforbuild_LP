@@ -19,7 +19,7 @@
     },
     {
       "title": "OCR and automatic reading",
-      "desc": "Every uploaded document is automatically analysed by OCR. Plans, scanned letters, invoices, site meeting reports: the AI extracts the text, identifies the document type and makes it searchable. No more manually renaming files or sorting them by hand — BeForBuild does it for you."
+      "desc": "Every uploaded document is automatically analysed by OCR. Plans, scanned letters, invoices, site meeting reports: the AI extracts the text, identifies the document type and makes it searchable. No more manually renaming files or sorting them by hand · BeForBuild does it for you."
     },
     {
       "title": "ZIP upload with auto-classification",
@@ -42,7 +42,7 @@
       "Result: you find any document in seconds, your team and stakeholders work on the same versions, and the AI turns your passive documents into an active knowledge base that answers your questions. A considerable time saving on every project."
     ]
   },
-  "faq_title": "Frequently asked questions — Documents module",
+  "faq_title": "Frequently asked questions · Documents module",
   "faqs": [
     [
       "Which document formats are supported?",

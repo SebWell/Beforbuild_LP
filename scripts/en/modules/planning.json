@@ -39,10 +39,10 @@
     "paragraphs": [
       "Most property developers still manage their schedule on shared Excel files or MS Project licences that only the technical director masters. Result: the schedule is never up to date, stakeholders work on outdated versions, and delays are discovered too late.",
       "The BeForBuild Planning module is designed specifically for property developers: an interactive Gantt accessible from any browser, milestones and dependencies with automatic critical-path calculation, baselines to measure drift, proactive alerts and instant sharing with all stakeholders.",
-      "Result: you truly control your deadlines, every stakeholder knows what to deliver and when, and you have a complete history for your reports. The schedule is connected to the other modules — a site delay automatically impacts your cash-flow forecasts in the Bilan module."
+      "Result: you truly control your deadlines, every stakeholder knows what to deliver and when, and you have a complete history for your reports. The schedule is connected to the other modules · a site delay automatically impacts your cash-flow forecasts in the Bilan module."
     ]
   },
-  "faq_title": "Frequently asked questions — Planning module",
+  "faq_title": "Frequently asked questions · Planning module",
   "faqs": [
     [
       "How do baselines work?",

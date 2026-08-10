@@ -26,8 +26,8 @@
       "desc": "Sea avisado automáticamente cuando una partida de gastos supera el presupuesto previsto. Las alertas se activan con umbrales personalizables (5%, 10%, 15% de desviación) y aparecen en tiempo real en su panel. No más comprobaciones manuales de cada línea de su cuenta."
     },
     {
-      "title": "Historial de versiones",
-      "desc": "Guarde una instantánea de su cuenta de resultados en cualquier momento y compare las versiones a lo largo del proyecto. Detecte cambios, revise las hipótesis y conserve el historial completo de cada actualización."
+      "title": "Tipos de referencia",
+      "desc": "Siga los tipos de referencia internacionales (EURIBOR, SOFR...) directamente en la plataforma. Estos tipos oficiales afectan al coste de financiación de sus operaciones y a las condiciones de crédito de sus compradores. BeForBuild integra los datos en tiempo real para que anticipe el efecto de las variaciones de tipos en sus cuentas de resultados."
     },
     {
       "title": "Presupuestos de obras y marketing",
@@ -42,7 +42,7 @@
       "Resultado: ahorra horas cada semana en la consolidación financiera, comparte una versión única y fiable de la cuenta con sus socios y banqueros, y detecta las derivas presupuestarias antes de que sean críticas. La IA integrada puede incluso analizar sus desviaciones y sugerir acciones correctivas."
     ]
   },
-  "faq_title": "Preguntas frecuentes — Módulo Bilan",
+  "faq_title": "Preguntas frecuentes · Módulo Bilan",
   "faqs": [
     [
       "¿Cuál es la estructura de la cuenta de resultados en BeForBuild?",
@@ -72,7 +72,7 @@
       "Cuenta normalizada (ingresos, gastos, margen)",
       "Tesorería y llamadas de fondos",
       "Simulaciones y escenarios",
-      "Alertas de desviación e historial de versiones"
+      "Alertas de desviación, tipos de referencia y simulaciones"
     ]
   }
 }

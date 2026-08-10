@@ -26,8 +26,8 @@
       "desc": "Werden Sie automatisch benachrichtigt, sobald eine Ausgabenposition das Budget überschreitet. Die Warnungen greifen bei einstellbaren Schwellen (5%, 10%, 15% Überschreitung) und erscheinen in Echtzeit auf Ihrem Dashboard. Kein manuelles Prüfen jeder Bilanzzeile mehr."
     },
     {
-      "title": "Versionsverlauf",
-      "desc": "Speichern Sie jederzeit einen Snapshot Ihrer Bilanz und vergleichen Sie die Versionen im Projektverlauf. Erkennen Sie Änderungen, prüfen Sie Annahmen und behalten Sie die vollständige Historie jeder Aktualisierung."
+      "title": "Referenzzinsen",
+      "desc": "Verfolgen Sie internationale Referenzzinsen (EURIBOR, SOFR...) direkt in der Plattform. Diese Leitzinsen beeinflussen die Finanzierungskosten Ihrer Projekte und die Kreditkonditionen Ihrer Käufer. BeForBuild integriert Echtzeitdaten, damit Sie die Auswirkungen von Zinsänderungen auf Ihre Bilanzen voraussehen können."
     },
     {
       "title": "Bau- und Marketingbudgets",
@@ -42,7 +42,7 @@
       "Ergebnis: Sie sparen jede Woche Stunden bei der Finanzkonsolidierung, teilen eine einzige zuverlässige Bilanzversion mit Partnern und Banken und erkennen Budgetabweichungen, bevor sie kritisch werden. Die integrierte KI kann Ihre Abweichungen sogar analysieren und Korrekturmaßnahmen vorschlagen."
     ]
   },
-  "faq_title": "Häufig gestellte Fragen — Bilan-Modul",
+  "faq_title": "Häufig gestellte Fragen · Bilan-Modul",
   "faqs": [
     [
       "Welche Struktur hat die Bauträger-Bilanz in BeForBuild?",
@@ -72,7 +72,7 @@
       "Normierte Bilanz (Einnahmen, Ausgaben, Marge)",
       "Liquidität und Mittelabrufe",
       "Simulationen und Szenarien",
-      "Budget-Warnungen und Versionsverlauf"
+      "Budget-Warnungen, Referenzzinsen und Simulationen"
     ]
   }
 }

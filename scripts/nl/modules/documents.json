@@ -19,7 +19,7 @@
     },
     {
       "title": "OCR en automatisch lezen",
-      "desc": "Elk geüpload document wordt automatisch door OCR geanalyseerd. Plannen, gescande brieven, facturen, bouwplaatsverslagen: de AI extraheert de tekst, herkent het documenttype en maakt het doorzoekbaar. Geen handmatig hernoemen of sorteren meer — BeForBuild doet het voor u."
+      "desc": "Elk geüpload document wordt automatisch door OCR geanalyseerd. Plannen, gescande brieven, facturen, bouwplaatsverslagen: de AI extraheert de tekst, herkent het documenttype en maakt het doorzoekbaar. Geen handmatig hernoemen of sorteren meer · BeForBuild doet het voor u."
     },
     {
       "title": "ZIP-upload met automatische classificatie",
@@ -42,7 +42,7 @@
       "Resultaat: u vindt elk document in seconden, uw medewerkers en betrokkenen werken met dezelfde versies, en de AI verandert passieve documenten in een actieve kennisbank die uw vragen beantwoordt. Een aanzienlijke tijdswinst bij elke operatie."
     ]
   },
-  "faq_title": "Veelgestelde vragen — Documents-module",
+  "faq_title": "Veelgestelde vragen · Documents-module",
   "faqs": [
     [
       "Welke documentformaten worden ondersteund?",

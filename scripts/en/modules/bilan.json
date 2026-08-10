@@ -26,8 +26,8 @@
       "desc": "Be warned automatically as soon as an expense line exceeds the budget. Alerts trigger on customisable thresholds (5%, 10%, 15% over budget) and appear in real time on your dashboard. No more manually checking every line of your profit plan."
     },
     {
-      "title": "Snapshots & version history",
-      "desc": "Save a snapshot of your profit plan at any time and compare versions over the life of the project. Spot changes, review assumptions and keep a full history of every update."
+      "title": "Reference rates",
+      "desc": "Track international reference rates (EURIBOR, SOFR...) directly in the platform. These benchmark rates drive your financing costs and your buyers' mortgage terms. BeForBuild integrates live data so you can anticipate the effect of rate movements on your profit plans."
     },
     {
       "title": "Works and marketing budgets",
@@ -42,7 +42,7 @@
       "Result: you save hours every week on financial consolidation, you share a single reliable version of the profit plan with your partners and bankers, and you detect budget drift before it becomes critical. The built-in AI can even analyse your variances and suggest corrective actions."
     ]
   },
-  "faq_title": "Frequently asked questions — Bilan module",
+  "faq_title": "Frequently asked questions · Bilan module",
   "faqs": [
     [
       "What is the structure of the developer profit plan in BeForBuild?",
@@ -72,7 +72,7 @@
       "Standardised profit plan (revenue, expenses, margin)",
       "Cash flow and funding calls",
       "Simulations and scenarios",
-      "Budget alerts, snapshots & version history"
+      "Budget alerts, reference rates & simulations"
     ]
   }
 }

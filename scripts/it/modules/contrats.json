@@ -37,12 +37,12 @@
   "why": {
     "title": "Perché digitalizzare la vostra gestione contrattuale?",
     "paragraphs": [
-      "Nella promozione immobiliare, ogni operazione genera decine di contratti, varianti, ordini di servizio e fatture. La gestione manuale — email, raccomandate, file sparsi — espone il promotore a rischi importanti: scadenze dimenticate, varianti non formalizzate, penali non applicate, contenziosi per mancanza di tracciabilità.",
+      "Nella promozione immobiliare, ogni operazione genera decine di contratti, varianti, ordini di servizio e fatture. La gestione manuale · email, raccomandate, file sparsi · espone il promotore a rischi importanti: scadenze dimenticate, varianti non formalizzate, penali non applicate, contenziosi per mancanza di tracciabilità.",
       "Il modulo Contrats di BeForBuild centralizza l'intera catena contrattuale in un unico strumento: creazione di contratti da modelli, suddivisione in fasi, emissione di OS e OF, firma elettronica, monitoraggio delle scadenze con alert e gestione dei soggetti con deleghe.",
       "Risultato: proteggete le vostre operazioni, risparmiate tempo su redazione e monitoraggio, e ogni collaboratore ha una visione in tempo reale dello stato contrattuale di ogni progetto. Il modulo è collegato a Bilan perché ogni impegno contrattuale si rifletta automaticamente nelle proiezioni finanziarie."
     ]
   },
-  "faq_title": "Domande frequenti — Modulo Contrats",
+  "faq_title": "Domande frequenti · Modulo Contrats",
   "faqs": [
     [
       "Come funziona la firma elettronica?",
@@ -71,7 +71,7 @@
     "features": [
       "Monitoraggio di contratti, fasi e varianti",
       "Ordini di servizio (OS) e di fatturazione (OF)",
-      "Modelli e clausole riutilizzabili",
+      "Modelli di contratto strutturati",
       "Firme elettroniche"
     ]
   }

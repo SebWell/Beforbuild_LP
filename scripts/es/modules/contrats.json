@@ -42,7 +42,7 @@
       "Resultado: asegura sus operaciones, ahorra tiempo en redacción y seguimiento, y cada colaborador dispone de una visión en tiempo real del estado contractual de cada proyecto. El módulo está conectado a Bilan para que cada compromiso contractual se refleje automáticamente en sus proyecciones financieras."
     ]
   },
-  "faq_title": "Preguntas frecuentes — Módulo Contrats",
+  "faq_title": "Preguntas frecuentes · Módulo Contrats",
   "faqs": [
     [
       "¿Cómo funciona la firma electrónica?",
@@ -71,7 +71,7 @@
     "features": [
       "Seguimiento de contratos, fases y modificados",
       "Órdenes de servicio (OS) y de facturación (OF)",
-      "Plantillas y cláusulas reutilizables",
+      "Plantillas de contratos estructuradas",
       "Firmas electrónicas"
     ]
   }

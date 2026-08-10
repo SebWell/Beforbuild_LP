@@ -86,7 +86,7 @@ MODULES = [
                 "Résultat : vous gagnez des heures chaque semaine sur la consolidation financière, vous partagez une version unique et fiable du bilan avec vos associés et vos banquiers, et vous détectez les dérives budgétaires avant qu'elles ne deviennent critiques. L'IA intégrée peut même analyser vos écarts et suggérer des actions correctives.",
             ],
         },
-        "faq_title": "Questions fréquentes — Module Bilan",
+        "faq_title": "Questions fréquentes · Module Bilan",
         "faqs": [
             ["Quelle est la structure du bilan promoteur dans BeForBuild ?", "Le bilan suit la structure normée du métier de promoteur : recettes (ventes VEFA par lot, parkings, locaux commerciaux), dépenses ventilées par poste (foncier, travaux, honoraires techniques, frais financiers, commercialisation, assurances, taxes), et marge nette avec calcul automatique des ratios clés (marge sur chiffre d'affaires, marge sur coût de revient)."],
             ["Comment fonctionne le suivi de trésorerie ?", "La trésorerie est alimentée automatiquement par les données du bilan : appels de fonds VEFA programmés, déblocages bancaires prévus, situations de travaux validées, factures enregistrées. Vous visualisez mois par mois le solde de trésorerie prévisionnel et pouvez anticiper les besoins de financement ou les excédents. Les écarts entre prévu et réalisé sont mis en évidence."],
@@ -109,7 +109,7 @@ MODULES = [
             "features": [
                 "Suivi des contrats, phases et avenants",
                 "Ordres de service (OS) et ordres de facturation (OF)",
-                "Templates et clauses réutilisables",
+                "Templates de contrats structurés",
                 "Signatures dématérialisées",
             ],
             "benefit": "Zéro échéance oubliée. Traçabilité complète.",
@@ -133,12 +133,12 @@ MODULES = [
         "why": {
             "title": "Pourquoi digitaliser votre gestion contractuelle ?",
             "paragraphs": [
-                "En promotion immobilière, chaque opération génère des dizaines de contrats, avenants, ordres de service et factures. La gestion manuelle — emails, courriers, fichiers éparpillés — expose le promoteur à des risques majeurs : échéances oubliées, avenants non formalisés, pénalités non appliquées, litiges faute de traçabilité.",
+                "En promotion immobilière, chaque opération génère des dizaines de contrats, avenants, ordres de service et factures. La gestion manuelle · emails, courriers, fichiers éparpillés · expose le promoteur à des risques majeurs : échéances oubliées, avenants non formalisés, pénalités non appliquées, litiges faute de traçabilité.",
                 "Le module Contrats de BeForBuild centralise l'ensemble de la chaîne contractuelle dans un outil unique : création de contrats à partir de templates, découpage en phases, émission d'OS et d'OF, signature électronique, suivi des échéances avec alertes et gestion des parties prenantes avec délégations.",
                 "Résultat : vous sécurisez vos opérations, vous gagnez du temps sur la rédaction et le suivi, et chaque collaborateur dispose d'une vision en temps réel de l'état contractuel de chaque projet. Le module est connecté au Bilan pour que chaque engagement contractuel soit automatiquement reflété dans vos projections financières.",
             ],
         },
-        "faq_title": "Questions fréquentes — Module Contrats",
+        "faq_title": "Questions fréquentes · Module Contrats",
         "faqs": [
             ["Comment fonctionne la signature électronique ?", "BeForBuild intègre une solution de signature électronique directement dans la plateforme. Lorsque vous créez un contrat, un avenant ou un ordre de service, vous pouvez l'envoyer à la signature en un clic. Chaque signataire reçoit un lien sécurisé par email, signe en ligne, et le document signé est automatiquement archivé dans le projet."],
             ["Puis-je créer mes propres templates de contrats ?", "Oui. Vous pouvez créer autant de templates que nécessaire : marchés de travaux, contrats de maîtrise d'œuvre, CCTP, DPGF, etc. Chaque template est structuré en chapitres, articles, variables et annexes. Vous gagnez un temps considérable en ne partant jamais d'une page blanche."],
@@ -187,10 +187,10 @@ MODULES = [
             "paragraphs": [
                 "La plupart des promoteurs immobiliers gèrent encore leur planning sur des fichiers Excel partagés ou des licences MS Project que seul le directeur technique maîtrise. Résultat : le planning n'est jamais à jour, les intervenants travaillent sur des versions obsolètes, et les retards sont découverts trop tard.",
                 "Le module Planning de BeForBuild est conçu spécifiquement pour les promoteurs immobiliers : Gantt interactif accessible depuis n'importe quel navigateur, jalons et dépendances avec calcul automatique du chemin critique, baselines pour mesurer les dérives, alertes proactives et partage instantané avec tous les intervenants.",
-                "Résultat : vous maîtrisez réellement vos délais, chaque intervenant sait ce qu'il doit livrer et quand, et vous disposez d'un historique complet pour vos reportings. Le planning est connecté aux autres modules — un retard chantier impacte automatiquement vos prévisions de trésorerie dans le module Bilan.",
+                "Résultat : vous maîtrisez réellement vos délais, chaque intervenant sait ce qu'il doit livrer et quand, et vous disposez d'un historique complet pour vos reportings. Le planning est connecté aux autres modules · un retard chantier impacte automatiquement vos prévisions de trésorerie dans le module Bilan.",
             ],
         },
-        "faq_title": "Questions fréquentes — Module Planning",
+        "faq_title": "Questions fréquentes · Module Planning",
         "faqs": [
             ["Comment fonctionnent les baselines ?", "Une baseline est une photo de votre planning à un instant donné. Vous pouvez en enregistrer autant que nécessaire (baseline initiale, post-permis, post-démarrage...). BeForBuild superpose la baseline et le planning réel pour visualiser les écarts en jours sur chaque tâche et chaque jalon."],
             ["Les intervenants externes peuvent-ils consulter le planning ?", "Oui. Vous pouvez inviter vos intervenants (architecte, entreprises, maître d'œuvre) à consulter les phases contractuelles qui les concernent, avec les jalons et les échéances, en lecture seule, sans accès aux données financières."],
@@ -228,7 +228,7 @@ MODULES = [
         "features": [
             {"icon": "grid", "title": "4 modes de vue", "desc": "Naviguez dans vos documents en mode grille, liste, arborescence ou accordéon selon votre préférence. Chaque vue est pensée pour un usage précis : aperçu visuel rapide en grille, tri détaillé en liste, exploration hiérarchique en arbre, ou consultation par catégorie en accordéon. Passez d'un mode à l'autre en un clic."},
             {"icon": "message", "title": "Chat IA contextuel (RAG)", "desc": "Posez des questions en langage naturel sur vos documents et obtenez des réponses précises avec les sources citées. L'IA s'appuie sur la technologie RAG (Retrieval-Augmented Generation) pour fouiller l'intégralité de votre base documentaire et extraire l'information pertinente en quelques secondes, même dans des PDF de centaines de pages."},
-            {"icon": "file-text", "title": "OCR et lecture automatique", "desc": "Chaque document uploadé est automatiquement analysé par OCR. Plans, courriers scannés, factures, PV de chantier : l'IA extrait le texte, identifie le type de document et le rend cherchable. Plus besoin de renommer manuellement vos fichiers ni de les classer à la main — BeForBuild le fait pour vous."},
+            {"icon": "file-text", "title": "OCR et lecture automatique", "desc": "Chaque document uploadé est automatiquement analysé par OCR. Plans, courriers scannés, factures, PV de chantier : l'IA extrait le texte, identifie le type de document et le rend cherchable. Plus besoin de renommer manuellement vos fichiers ni de les classer à la main · BeForBuild le fait pour vous."},
             {"icon": "upload", "title": "Upload ZIP avec classement auto", "desc": "Importez un dossier complet en un seul ZIP. BeForBuild décompresse l'archive, analyse chaque fichier par OCR, détecte le type de document (permis, étude de sol, CCTP, plan...) et le classe automatiquement dans l'arborescence du projet. Des centaines de documents organisés en quelques minutes au lieu de plusieurs heures."},
             {"icon": "search", "title": "Recherche et filtres", "desc": "Filtrez vos documents par nom de fichier et par type en un clic. Pour interroger le contenu en langage naturel, posez votre question au chat IA : il répond avec les sources."},
             {"icon": "file-plus", "title": "Types de documents personnalisables", "desc": "Créez vos propres catégories de documents pour coller à votre organisation : DCE, DOE, études techniques, documents administratifs, pièces marché... Chaque type peut avoir ses métadonnées spécifiques. L'arborescence s'adapte à vos processus, pas l'inverse."},
@@ -241,7 +241,7 @@ MODULES = [
                 "Résultat : vous retrouvez n'importe quel document en quelques secondes, vos collaborateurs et intervenants travaillent sur les mêmes versions, et l'IA transforme vos documents passifs en une base de connaissances active qui répond à vos questions. Un gain de temps considérable sur chaque opération.",
             ],
         },
-        "faq_title": "Questions fréquentes — Module Documents",
+        "faq_title": "Questions fréquentes · Module Documents",
         "faqs": [
             ["Quels formats de documents sont pris en charge ?", "BeForBuild prend en charge les formats courants du BTP : PDF, images (JPG, PNG) et documents Office (Word, Excel). L'OCR s'applique automatiquement aux PDF et aux images pour extraire le texte et rendre le contenu cherchable."],
             ["Comment fonctionne le chat IA sur les documents ?", "Le chat IA utilise la technologie RAG (Retrieval-Augmented Generation). Quand vous posez une question, l'IA cherche les passages pertinents dans tous vos documents indexés, puis génère une réponse précise en citant ses sources. Vous pouvez vérifier chaque réponse en cliquant sur les documents sources référencés."],
@@ -287,7 +287,7 @@ MODULES = [
                 "Résultat : vous accélérez vos ventes, vous réduisez les erreurs, et vous disposez d'une vision consolidée de votre commercialisation en temps réel. Le module est connecté au Bilan financier pour un impact immédiat sur vos projections de trésorerie et de marge.",
             ],
         },
-        "faq_title": "Questions fréquentes — Module Commercial",
+        "faq_title": "Questions fréquentes · Module Commercial",
         "faqs": [
             ["Comment fonctionne la grille de prix dynamique ?", "La grille de prix se construit lot par lot avec les surfaces, typologies, étages, orientations et options. Le prix au m², la TVA et les remises sont calculés automatiquement. Vous pouvez ajuster les prix individuellement ou par lot, et chaque modification est historisée. Le statut de chaque lot (disponible, réservé, vendu) est mis à jour en temps réel."],
             ["Les ventes sont-elles connectées au bilan financier ?", "Oui. Chaque réservation et chaque contrat signé remontent automatiquement dans le module Bilan. Votre chiffre d'affaires, votre trésorerie prévisionnelle et votre marge sont mis à jour en temps réel en fonction de l'avancement commercial. Vous n'avez plus besoin de ressaisir les données entre les outils."],

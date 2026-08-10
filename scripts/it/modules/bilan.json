@@ -26,8 +26,8 @@
       "desc": "Siate avvisati automaticamente quando una voce di spesa supera il budget previsto. Gli alert si attivano su soglie personalizzabili (5%, 10%, 15% di sforamento) e appaiono in tempo reale sulla dashboard. Niente più controlli manuali di ogni riga del bilancio."
     },
     {
-      "title": "Cronologia delle versioni",
-      "desc": "Salvate un'istantanea del bilancio in qualsiasi momento e confrontate le versioni nel corso del progetto. Rilevate i cambiamenti, rivedete le ipotesi e conservate lo storico completo di ogni aggiornamento."
+      "title": "Tassi di riferimento",
+      "desc": "Monitorate i tassi di riferimento internazionali (EURIBOR, SOFR...) direttamente nella piattaforma. Questi tassi ufficiali incidono sul costo di finanziamento delle vostre operazioni e sulle condizioni di credito dei vostri acquirenti. BeForBuild integra i dati in tempo reale per anticipare l'effetto delle variazioni dei tassi sui vostri bilanci."
     },
     {
       "title": "Budget lavori e marketing",
@@ -42,7 +42,7 @@
       "Risultato: risparmiate ore ogni settimana sul consolidamento finanziario, condividete una versione unica e affidabile del bilancio con soci e banche, e rilevate le derive di budget prima che diventino critiche. L'IA integrata può persino analizzare i vostri scostamenti e suggerire azioni correttive."
     ]
   },
-  "faq_title": "Domande frequenti — Modulo Bilan",
+  "faq_title": "Domande frequenti · Modulo Bilan",
   "faqs": [
     [
       "Qual è la struttura del bilancio di progetto in BeForBuild?",
@@ -72,7 +72,7 @@
       "Bilancio normalizzato (ricavi, spese, margine)",
       "Tesoreria e richieste di fondi",
       "Simulazioni e scenari",
-      "Alert di sforamento e cronologia delle versioni"
+      "Alert di sforamento, tassi di riferimento e simulazioni"
     ]
   }
 }

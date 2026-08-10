@@ -37,12 +37,12 @@
   "why": {
     "title": "Warum Ihr Vertragsmanagement digitalisieren?",
     "paragraphs": [
-      "In der Projektentwicklung erzeugt jede Operation Dutzende Verträge, Nachträge, Leistungsanordnungen und Rechnungen. Die manuelle Verwaltung — E-Mails, Briefe, verstreute Dateien — setzt den Bauträger großen Risiken aus: vergessene Fristen, nicht formalisierte Nachträge, nicht angewendete Strafen, Streitigkeiten mangels Nachvollziehbarkeit.",
+      "In der Projektentwicklung erzeugt jede Operation Dutzende Verträge, Nachträge, Leistungsanordnungen und Rechnungen. Die manuelle Verwaltung · E-Mails, Briefe, verstreute Dateien · setzt den Bauträger großen Risiken aus: vergessene Fristen, nicht formalisierte Nachträge, nicht angewendete Strafen, Streitigkeiten mangels Nachvollziehbarkeit.",
       "Das Contrats-Modul von BeForBuild bündelt die gesamte Vertragskette in einem einzigen Tool: Vertragserstellung aus Vorlagen, Aufteilung in Phasen, Ausstellung von OS und OF, elektronische Signatur, Fristverfolgung mit Warnungen und Beteiligtenverwaltung mit Delegationen.",
       "Ergebnis: Sie sichern Ihre Projekte ab, sparen Zeit bei Erstellung und Nachverfolgung und jeder Mitarbeiter hat eine Echtzeit-Sicht auf den vertraglichen Status jedes Projekts. Das Modul ist mit Bilan verbunden, sodass jede vertragliche Verpflichtung automatisch in Ihren Finanzprognosen erscheint."
     ]
   },
-  "faq_title": "Häufig gestellte Fragen — Contrats-Modul",
+  "faq_title": "Häufig gestellte Fragen · Contrats-Modul",
   "faqs": [
     [
       "Wie funktioniert die elektronische Signatur?",
@@ -71,7 +71,7 @@
     "features": [
       "Vertrags-, Phasen- und Nachtragsverfolgung",
       "Leistungsanordnungen (OS) und Rechnungsanordnungen (OF)",
-      "Wiederverwendbare Vorlagen und Klauseln",
+      "Strukturierte Vertragsvorlagen",
       "Elektronische Signaturen"
     ]
   }

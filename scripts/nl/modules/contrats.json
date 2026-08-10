@@ -37,12 +37,12 @@
   "why": {
     "title": "Waarom uw contractbeheer digitaliseren?",
     "paragraphs": [
-      "In vastgoedontwikkeling genereert elke operatie tientallen contracten, meerwerken, opdrachtorders en facturen. Het handmatige beheer — e-mails, brieven, verspreide bestanden — stelt de ontwikkelaar bloot aan grote risico's: vergeten deadlines, niet geformaliseerde meerwerken, niet toegepaste boetes, geschillen door gebrek aan traceerbaarheid.",
+      "In vastgoedontwikkeling genereert elke operatie tientallen contracten, meerwerken, opdrachtorders en facturen. Het handmatige beheer · e-mails, brieven, verspreide bestanden · stelt de ontwikkelaar bloot aan grote risico's: vergeten deadlines, niet geformaliseerde meerwerken, niet toegepaste boetes, geschillen door gebrek aan traceerbaarheid.",
       "De Contrats-module van BeForBuild centraliseert de volledige contractuele keten in één instrument: contractcreatie uit sjablonen, opsplitsing in fasen, uitgifte van OS en OF, elektronische handtekening, deadlinevolging met waarschuwingen en beheer van betrokkenen met delegaties.",
       "Resultaat: u beveiligt uw projecten, bespaart tijd bij opmaak en opvolging, en elke medewerker heeft een realtime beeld van de contractuele staat van elk project. De module is verbonden met Bilan zodat elke contractuele verbintenis automatisch in uw financiële prognoses verschijnt."
     ]
   },
-  "faq_title": "Veelgestelde vragen — Contrats-module",
+  "faq_title": "Veelgestelde vragen · Contrats-module",
   "faqs": [
     [
       "Hoe werkt de elektronische handtekening?",
@@ -71,7 +71,7 @@
     "features": [
       "Contract-, fase- en meerwerkvolging",
       "Opdrachtorders (OS) en facturatieopdrachten (OF)",
-      "Herbruikbare sjablonen en clausules",
+      "Gestructureerde contractsjablonen",
       "Elektronische handtekeningen"
     ]
   }

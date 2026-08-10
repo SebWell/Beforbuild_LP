@@ -37,12 +37,12 @@
   "why": {
     "title": "Why digitalise your contract management?",
     "paragraphs": [
-      "In property development, every project generates dozens of contracts, amendments, service orders and invoices. Manual management — emails, letters, scattered files — exposes the developer to major risks: missed deadlines, unformalised amendments, unapplied penalties, disputes due to a lack of traceability.",
+      "In property development, every project generates dozens of contracts, amendments, service orders and invoices. Manual management · emails, letters, scattered files · exposes the developer to major risks: missed deadlines, unformalised amendments, unapplied penalties, disputes due to a lack of traceability.",
       "The BeForBuild Contrats module centralises the entire contractual chain in a single tool: contract creation from templates, splitting into phases, issuing OS and OF, electronic signature, deadline tracking with alerts and stakeholder management with delegations.",
       "Result: you secure your projects, you save time on drafting and tracking, and every team member has a real-time view of the contractual state of each project. The module is connected to the Bilan module so every contractual commitment is automatically reflected in your financial projections."
     ]
   },
-  "faq_title": "Frequently asked questions — Contrats module",
+  "faq_title": "Frequently asked questions · Contrats module",
   "faqs": [
     [
       "How does the electronic signature work?",
@@ -71,7 +71,7 @@
     "features": [
       "Contract, phase and amendment tracking",
       "Service orders (OS) and invoicing orders (OF)",
-      "Reusable templates and clauses",
+      "Structured contract templates",
       "Electronic signatures"
     ]
   }
