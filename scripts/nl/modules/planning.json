@@ -30,8 +30,8 @@
       "desc": "Maak standaard planningssjablonen (collectieve woningbouw, verkaveling, renovatie...) en pas ze met één klik toe op nieuwe projecten. Bespaar uren aan invoer en standaardiseer uw projecten. Elk sjabloon is aanpasbaar: voeg fasen toe of verwijder ze naargelang de specificiteit van het project."
     },
     {
-      "title": "Synchronisatie tussen betrokkenen",
-      "desc": "Deel uw planning in realtime met alle projectbetrokkenen: architect, studiebureaus, bedrijven, ontwerpleider. Iedereen ziet de taken die hem betreffen, de komende deadlines en de globale voortgang. Geen PDF's meer per e-mail bij elke update: iedereen werkt op dezelfde versie."
+      "title": "Betrokkenenweergave",
+      "desc": "Betrokkenen (architect, bedrijven, ontwerpleider) krijgen een alleen-lezen weergave van de contractuele fasen die hen betreffen, met komende mijlpalen en deadlines."
     }
   ],
   "why": {
@@ -50,7 +50,7 @@
     ],
     [
       "Kunnen externe betrokkenen de planning raadplegen?",
-      "Ja. U kunt uw betrokkenen (architect, studiebureaus, bedrijven, ontwerpleider) uitnodigen om de projectplanning te bekijken. Elke betrokkene ziet de taken die hem betreffen, de komende mijlpalen en de globale voortgang, zonder toegang tot financiële of contractuele gegevens."
+      "Ja. U kunt uw betrokkenen (architect, bedrijven, ontwerpleider) uitnodigen om de contractuele fasen die hen betreffen in te zien, met mijlpalen en deadlines, alleen-lezen, zonder toegang tot financiële gegevens."
     ],
     [
       "Is de Planning-module verbonden met de andere modules?",

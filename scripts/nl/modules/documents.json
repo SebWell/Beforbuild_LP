@@ -26,8 +26,8 @@
       "desc": "Importeer een volledige map als één ZIP. BeForBuild pakt het archief uit, analyseert elk bestand met OCR, herkent het documenttype (vergunning, bodemonderzoek, lastenboek, plan...) en archiveert het automatisch in de projectstructuur. Honderden documenten georganiseerd in minuten in plaats van uren."
     },
     {
-      "title": "Zoeken in natuurlijke taal",
-      "desc": "Typ wat u zoekt zoals u het tegen een collega zou zeggen: \"het geotechnisch rapport van de grond in Montpellier\", \"de laatste factuur van de elektricien\", \"het plan van de 2e verdieping\". De AI begrijpt de context, doorzoekt al uw documenten en toont onmiddellijk de relevante resultaten."
+      "title": "Zoeken en filters",
+      "desc": "Filter documenten met één klik op bestandsnaam en type. Om de inhoud in natuurlijke taal te bevragen, stel uw vraag aan de AI-chat: die antwoordt met bronnen."
     },
     {
       "title": "Aanpasbare documenttypes",
@@ -46,7 +46,7 @@
   "faqs": [
     [
       "Welke documentformaten worden ondersteund?",
-      "BeForBuild ondersteunt alle gangbare bouwformaten: PDF, afbeeldingen (JPG, PNG), Office-documenten (Word, Excel), DWG- en IFC-bestanden voor plannen. OCR wordt automatisch toegepast op PDF's en afbeeldingen om de tekst te extraheren en de inhoud doorzoekbaar te maken."
+      "BeForBuild ondersteunt de gangbare bouwformaten: PDF, afbeeldingen (JPG, PNG) en Office-documenten (Word, Excel). OCR wordt automatisch toegepast op PDF's en afbeeldingen om de tekst te extraheren en de inhoud doorzoekbaar te maken."
     ],
     [
       "Hoe werkt de AI-chat over documenten?",

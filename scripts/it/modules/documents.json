@@ -26,8 +26,8 @@
       "desc": "Importate una cartella completa in un unico ZIP. BeForBuild decomprime l'archivio, analizza ogni file con l'OCR, rileva il tipo di documento (permesso, relazione geotecnica, capitolato, planimetria...) e lo classifica automaticamente nell'albero del progetto. Centinaia di documenti organizzati in pochi minuti invece di ore."
     },
     {
-      "title": "Ricerca in linguaggio naturale",
-      "desc": "Scrivete ciò che cercate come lo direste a un collega: \"la relazione geotecnica del terreno di Montpellier\", \"l'ultima fattura dell'elettricista\", \"la planimetria del piano R+2\". L'IA comprende il contesto, cerca in tutti i documenti e restituisce i risultati pertinenti all'istante."
+      "title": "Ricerca e filtri",
+      "desc": "Filtrate i documenti per nome file e tipo con un clic. Per interrogare il contenuto in linguaggio naturale, chiedete alla chat IA: risponde con le fonti."
     },
     {
       "title": "Tipi di documento personalizzabili",
@@ -46,7 +46,7 @@
   "faqs": [
     [
       "Quali formati di documento sono supportati?",
-      "BeForBuild supporta tutti i formati comuni dell'edilizia: PDF, immagini (JPG, PNG), documenti Office (Word, Excel), file DWG e IFC per le planimetrie. L'OCR viene applicato automaticamente a PDF e immagini per estrarre il testo e rendere ricercabile il contenuto."
+      "BeForBuild supporta i formati comuni dell'edilizia: PDF, immagini (JPG, PNG) e documenti Office (Word, Excel). L'OCR viene applicato automaticamente a PDF e immagini per estrarre il testo e rendere ricercabile il contenuto."
     ],
     [
       "Come funziona la chat IA sui documenti?",

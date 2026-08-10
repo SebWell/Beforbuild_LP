@@ -26,8 +26,8 @@
       "desc": "Import an entire folder as a single ZIP. BeForBuild unpacks the archive, analyses each file by OCR, detects the document type (permit, soil study, contract document, plan...) and files it automatically into the project structure. Hundreds of documents organised in minutes instead of hours."
     },
     {
-      "title": "Natural-language search",
-      "desc": "Type what you are looking for the way you would say it to a colleague: \"the geotechnical report for the Montpellier site\", \"the electrician's latest invoice\", \"the R+2 plan\". The AI understands the context, searches all your documents and returns the relevant results instantly."
+      "title": "Search and filters",
+      "desc": "Filter your documents by file name and type in one click. To query the content in natural language, ask the AI chat: it answers with sources."
     },
     {
       "title": "Customisable document types",
@@ -46,7 +46,7 @@
   "faqs": [
     [
       "Which document formats are supported?",
-      "BeForBuild supports all common construction formats: PDF, images (JPG, PNG), Office documents (Word, Excel), DWG and IFC files for plans. OCR is applied automatically to PDFs and images to extract the text and make the content searchable."
+      "BeForBuild supports the common construction formats: PDF, images (JPG, PNG) and Office documents (Word, Excel). OCR is applied automatically to PDFs and images to extract the text and make the content searchable."
     ],
     [
       "How does the AI chat on documents work?",

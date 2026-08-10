@@ -3,7 +3,7 @@
   "meta": "CRM and off-plan sales for property developers. Dynamic price grid, reservation and deed tracking, automated sales documents. Request a demo.",
   "h1": "CRM and off-plan sales for developers",
   "subtitle": "Commercial module · Sales & buyer CRM",
-  "desc": "Replace your Excel price grids and scattered CRMs with a single tool built for off-plan sales. Track every unit, every buyer and every reservation from the first visit to the sale, with a consolidated real-time view of your sales.",
+  "desc": "Replace your Excel price grids and scattered CRMs with a single tool built for off-plan sales. Track every unit, every buyer and every reservation, from the first visit to the signed reservation contract, with a consolidated real-time view of your sales.",
   "features_section": {
     "title": "Commercial module features",
     "desc": "Everything a property developer needs to run its off-plan sales and manage its buyers."
@@ -14,31 +14,27 @@
       "desc": "Build and adjust your price grid unit by unit, with automatic calculation of price per m², VAT, discounts and options. See at a glance which units are available, reserved or sold. Every change is recorded to keep a trace of your programme's price evolution."
     },
     {
-      "title": "Reservation and deed tracking",
-      "desc": "Track each unit from pre-reservation to sale. Reservation contracts, scheduled milestone payments and automatic alerts at every step, so nothing is missed."
+      "title": "Reservation tracking",
+      "desc": "Track each unit from pre-reservation to the signed reservation contract. Key dates, deposit guarantee, loan conditions, link to the contract and automatic alerts at every step, so nothing is missed."
     },
     {
       "title": "Buyer CRM",
       "desc": "Centralise all your buyers' information: contact details, exchange history, visits, documents sent and preferences. Qualify your prospects, follow up at the right time and stop letting potential buyers slip through the cracks. A visual pipeline gives you the state of every relationship in real time."
     },
     {
-      "title": "Automated sales documents",
-      "desc": "Automatically generate your reservation contracts, descriptive notices, sales plans and funding calls from the unit and buyer data. No more copy-pasting between Word files: documents are pre-filled, compliant and ready to sign in a few clicks."
-    },
-    {
-      "title": "Buyer financial simulations",
-      "desc": "Offer your buyers personalised financing simulations: assisted loans, standard loans, monthly payments, guarantees. Show them in seconds whether their project is feasible and accelerate the purchase decision. A powerful persuasion tool for your sales team on the ground."
+      "title": "Electronically signed reservation contract",
+      "desc": "Automatically generate the pre-filled off-plan reservation contract (unit, buyer, price, deposit guarantee, suspensive conditions, withdrawal period) and send it for electronic signature directly from the platform."
     },
     {
       "title": "Sales dashboard",
-      "desc": "Run your sales with key indicators in real time: sales rate, reserved vs sold turnover, average sale time, available stock by unit type. Identify the units that are selling poorly, adjust your prices and anticipate your cash-flow."
+      "desc": "Run your sales with key indicators in real time: sales rate, reserved vs sold turnover, average sale time, available stock by unit type. Identify the units that sell poorly and adjust your prices."
     }
   ],
   "why": {
     "title": "Why a dedicated off-plan sales tool?",
     "paragraphs": [
       "Sales are the cash-flow engine of a property development project. Yet most developers still manage their price grid in Excel, their buyers in a generic CRM (or even sticky notes), and their sales documents by hand. The result: pricing errors, forgotten buyers, reservations that drag on and no reliable visibility on sales progress.",
-      "The BeForBuild Commercial module centralises the entire off-plan sales chain in a single tool: dynamic price grid, buyer CRM, reservation and deed tracking, automatic document generation, financial simulations and a real-time dashboard. Each unit is tracked from launch to a signed sale.",
+      "The BeForBuild Commercial module centralises the entire sales chain in a single tool: dynamic price grid, buyer CRM, reservation tracking, signed reservation contract and a real-time dashboard. Each unit is tracked from launch to the signed reservation contract.",
       "Result: you accelerate your sales, reduce errors, and get a consolidated real-time view of your sales. The module is connected to the Bilan module for an immediate impact on your cash-flow and margin projections."
     ]
   },
@@ -50,7 +46,7 @@
     ],
     [
       "Are sales connected to the financial plan?",
-      "Yes. Every reservation and signed deed automatically feeds into the Bilan module. Your turnover, forecast cash flow and margin are updated in real time according to sales progress. No more re-entering data between tools."
+      "Yes. Every reservation and signed contract flows automatically into the Bilan module. Your turnover, forecast cash flow and margin are updated in real time according to sales progress. No more re-entering data between tools."
     ],
     [
       "Can reservation contracts be generated automatically?",
@@ -70,9 +66,9 @@
     "benefit": "Run your sales. No more Excel price grids.",
     "features": [
       "Dynamic price grid",
-      "Reservation and deed tracking",
-      "Automated sales documents",
-      "Buyer financial simulations"
+      "Reservation tracking",
+      "Electronically signed reservation contract",
+      "Buyer CRM"
     ]
   }
 }

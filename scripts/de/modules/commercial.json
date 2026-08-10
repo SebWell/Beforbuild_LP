@@ -3,7 +3,7 @@
   "meta": "CRM und Verkauf vor Fertigstellung für Bauträger. Dynamische Preistabelle, Reservierungsverfolgung, automatisierte Vertriebsdokumente. Demo anfragen.",
   "h1": "CRM und Verkauf vor Fertigstellung für Bauträger",
   "subtitle": "Commercial-Modul · Verkauf und Käufer-CRM",
-  "desc": "Ersetzen Sie Ihre Excel-Preistabellen und verstreuten CRMs durch ein einziges Tool für den Verkauf vor Fertigstellung. Verfolgen Sie jede Einheit, jeden Käufer und jede Reservierung vom ersten Besuch bis zum Verkauf, mit einer konsolidierten Echtzeit-Sicht auf Ihren Vertrieb.",
+  "desc": "Ersetzen Sie Ihre Excel-Preistabellen und verstreuten CRMs durch ein einziges Tool für den Verkauf vor Fertigstellung. Verfolgen Sie jede Einheit, jeden Käufer und jede Reservierung, vom ersten Besuch bis zur Unterzeichnung des Reservierungsvertrags, mit einer konsolidierten Echtzeit-Sicht auf Ihren Vertrieb.",
   "features_section": {
     "title": "Funktionen des Commercial-Moduls",
     "desc": "Alles, was ein Bauträger braucht, um den Verkauf vor Fertigstellung zu steuern und seine Käufer zu verwalten."
@@ -15,30 +15,26 @@
     },
     {
       "title": "Reservierungsverfolgung",
-      "desc": "Verfolgen Sie jede Einheit von der Vorreservierung bis zum Verkauf. Reservierungsverträge, geplante Zahlungen und automatische Warnungen in jeder Phase, damit nichts verloren geht."
+      "desc": "Verfolgen Sie jede Einheit von der Vorreservierung bis zur Unterzeichnung des Reservierungsvertrags. Schlüsseldaten, Anzahlungsgarantie, Darlehensbedingungen, Link zum Vertrag und automatische Warnungen in jeder Phase, damit nichts verloren geht."
     },
     {
       "title": "Käufer-CRM",
       "desc": "Bündeln Sie alle Informationen Ihrer Käufer: Kontaktdaten, Austauschhistorie, Besuche, gesendete Dokumente und Präferenzen. Qualifizieren Sie Interessenten, führen Sie zur richtigen Zeit nach und lassen Sie keinen potenziellen Käufer mehr durchrutschen. Eine visuelle Pipeline zeigt den Status jeder Beziehung in Echtzeit."
     },
     {
-      "title": "Automatisierte Vertriebsdokumente",
-      "desc": "Generieren Sie automatisch Ihre Reservierungsverträge, Beschreibungen, Verkaufspläne und Mittelabrufe aus den Daten der Einheit und des Käufers. Kein Kopieren und Einfügen zwischen Word-Dateien mehr: Die Dokumente sind vorausgefüllt, konform und in wenigen Klicks unterschriftsbereit."
-    },
-    {
-      "title": "Finanzsimulationen für Käufer",
-      "desc": "Bieten Sie Ihren Käufern personalisierte Finanzierungssimulationen: geförderte Darlehen, klassische Darlehen, Monatsraten, Garantien. Zeigen Sie in Sekunden, ob ihr Projekt machbar ist, und beschleunigen Sie die Kaufentscheidung. Ein starkes Überzeugungsinstrument für Ihre Vertriebsmitarbeiter vor Ort."
+      "title": "Elektronisch signierter Reservierungsvertrag",
+      "desc": "Generieren Sie automatisch den vorausgefüllten Reservierungsvertrag für den Verkauf vor Fertigstellung (Einheit, Käufer, Preis, Anzahlungsgarantie, aufschiebende Bedingungen, Widerrufsfrist) und senden Sie ihn direkt über die Plattform zur elektronischen Signatur."
     },
     {
       "title": "Vertriebs-Dashboard",
-      "desc": "Steuern Sie Ihren Vertrieb mit Schlüsselindikatoren in Echtzeit: Vermarktungsquote, reservierter vs. verkaufter Umsatz, durchschnittliche Verkaufsdauer, verfügbarer Bestand nach Typologie. Identifizieren Sie schwer verkäufliche Einheiten, passen Sie Preise an und antizipieren Sie Ihre Zahlungsströme."
+      "desc": "Steuern Sie Ihren Vertrieb mit Schlüsselindikatoren in Echtzeit: Vermarktungsquote, reservierter vs. verkaufter Umsatz, durchschnittliche Verkaufsdauer, verfügbarer Bestand nach Typologie. Identifizieren Sie schwer verkäufliche Einheiten und passen Sie die Preise an."
     }
   ],
   "why": {
     "title": "Warum ein eigenes Tool für den Verkauf vor Fertigstellung?",
     "paragraphs": [
       "Der Vertrieb ist der Liquiditätsmotor einer Immobilienoperation. Doch die meisten Bauträger verwalten ihre Preistabelle noch in Excel, ihre Käufer in einem generischen CRM (oder gar auf Notizzetteln) und ihre Vertriebsdokumente von Hand. Ergebnis: Preisirrtümer, vergessene Käufer, zäh laufende Reservierungen und keine verlässliche Sicht auf den Vertriebsfortschritt.",
-      "Das Commercial-Modul von BeForBuild bündelt die gesamte Verkaufskette in einem einzigen Tool: dynamische Preistabelle, Käufer-CRM, Reservierungsverfolgung, automatische Dokumenterstellung, Finanzsimulationen und Echtzeit-Dashboard. Jede Einheit wird vom Verkaufsstart bis zum unterzeichneten Verkauf verfolgt.",
+      "Das Commercial-Modul von BeForBuild bündelt die gesamte Verkaufskette in einem einzigen Tool: dynamische Preistabelle, Käufer-CRM, Reservierungsverfolgung, unterzeichneter Reservierungsvertrag und Echtzeit-Dashboard. Jede Einheit wird vom Verkaufsstart bis zur Unterzeichnung des Reservierungsvertrags verfolgt.",
       "Ergebnis: Sie beschleunigen Ihre Verkäufe, reduzieren Fehler und haben eine konsolidierte Echtzeit-Sicht auf Ihren Vertrieb. Das Modul ist mit der Finanzbilanz verbunden für eine sofortige Auswirkung auf Liquiditäts- und Margenprognosen."
     ]
   },
@@ -50,7 +46,7 @@
     ],
     [
       "Sind die Verkäufe mit der Finanzbilanz verbunden?",
-      "Ja. Jede Reservierung und jeder unterzeichnete Verkauf fließt automatisch in das Bilan-Modul ein. Umsatz, Liquiditätsprognose und Marge werden je nach Vertriebsfortschritt in Echtzeit aktualisiert. Keine erneute Dateneingabe zwischen den Tools mehr."
+      "Ja. Jede Reservierung und jeder unterzeichnete Vertrag fließt automatisch in das Bilan-Modul. Umsatz, Liquiditätsprognose und Marge werden je nach Vertriebsfortschritt in Echtzeit aktualisiert. Keine erneute Dateneingabe zwischen den Tools mehr."
     ],
     [
       "Können Reservierungsverträge automatisch generiert werden?",
@@ -71,8 +67,8 @@
     "features": [
       "Dynamische Preistabelle",
       "Reservierungsverfolgung",
-      "Automatisierte Vertriebsdokumente",
-      "Finanzsimulationen für Käufer"
+      "Elektronisch signierter Reservierungsvertrag",
+      "Käufer-CRM"
     ]
   }
 }

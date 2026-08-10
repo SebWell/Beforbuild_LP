@@ -30,8 +30,8 @@
       "desc": "Erstellen Sie Standard-Planungsvorlagen (Geschosswohnungsbau, Parzellierung, Sanierung...) und wenden Sie sie mit einem Klick auf neue Projekte an. Sparen Sie Stunden bei der Eingabe und standardisieren Sie Ihre Projekte. Jede Vorlage ist anpassbar: fügen Sie je nach Projektspezifik Phasen hinzu oder entfernen Sie sie."
     },
     {
-      "title": "Synchronisierung zwischen Beteiligten",
-      "desc": "Teilen Sie Ihren Zeitplan in Echtzeit mit allen Projektbeteiligten: Architekt, Ingenieurbüros, Unternehmen, Planer. Jeder sieht die ihn betreffenden Aufgaben, kommende Fristen und den Gesamtfortschritt. Kein Versenden von PDFs per E-Mail mehr – alle arbeiten an derselben Version."
+      "title": "Beteiligten-Ansicht",
+      "desc": "Beteiligte (Architekt, Unternehmen, Projektleitung) erhalten eine schreibgeschützte Ansicht der sie betreffenden Vertragsphasen, mit kommenden Meilensteinen und Fristen."
     }
   ],
   "why": {
@@ -50,7 +50,7 @@
     ],
     [
       "Können externe Beteiligte den Zeitplan einsehen?",
-      "Ja. Sie können Ihre Beteiligten (Architekt, Ingenieurbüros, Unternehmen, Planer) zur Ansicht des Projektzeitplans einladen. Jeder sieht die ihn betreffenden Aufgaben, kommende Meilensteine und den Gesamtfortschritt, ohne Zugriff auf Finanz- oder Vertragsdaten."
+      "Ja. Sie können Ihre Beteiligten (Architekt, Unternehmen, Projektleitung) einladen, die sie betreffenden Vertragsphasen mit Meilensteinen und Fristen schreibgeschützt einzusehen, ohne Zugriff auf Finanzdaten."
     ],
     [
       "Ist das Planning-Modul mit den anderen Modulen verbunden?",

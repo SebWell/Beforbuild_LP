@@ -18,8 +18,8 @@
       "desc": "Emettete i vostri ordini di servizio in pochi clic: avvio di fase, sospensione, ripresa. Validare gli stati avanzamento lavori e generate gli ordini di fatturazione (OF) associati, con importi, ritenute di garanzia e penali. Ogni OS e OF è datato, firmato elettronicamente e collegato al contratto. Gli importi validati alimentano il bilancio e preparano le fatture emesse nel vostro software contabile."
     },
     {
-      "title": "Modelli e clausole riutilizzabili",
-      "desc": "Create una libreria di modelli contrattuali e clausole tipo adattate alla promozione immobiliare: clausole di penale, di risoluzione, garanzia decennale, subappalto. Assemblate i vostri contratti in pochi minuti selezionando le clausole pertinenti, senza ripartire da zero a ogni operazione."
+      "title": "Modelli di contratto WYSIWYG",
+      "desc": "Create modelli contrattuali strutturati: capitoli, articoli, variabili e allegati (CCTP, quadro economico, pianificazione, capitolato). Redigete e validate i contratti in pochi minuti, con un flusso di validazione interno, senza ripartire da zero."
     },
     {
       "title": "Firma elettronica integrata",
@@ -50,7 +50,7 @@
     ],
     [
       "Posso creare i miei modelli di contratto?",
-      "Sì. Potete creare tutti i modelli che servono: contratti d'appalto, di direzione lavori, capitolati standard, ecc. Ogni modello è composto da clausole riutilizzabili che potete assemblare liberamente. Risparmiate molto tempo in redazione non partendo mai da una pagina bianca."
+      "Sì. Potete creare tutti i modelli che servono: contratti d'appalto, di direzione lavori, CCTP, DPGF, ecc. Ogni modello è strutturato in capitoli, articoli, variabili e allegati. Risparmiate molto tempo non partendo mai da una pagina bianca."
     ],
     [
       "Gli impegni contrattuali sono collegati al bilancio finanziario?",

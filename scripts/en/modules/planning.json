@@ -30,8 +30,8 @@
       "desc": "Create standard schedule templates (collective housing, subdivision, renovation...) and apply them to new projects in one click. Save hours of data entry and standardise your projects. Each template is customisable: add or remove phases according to the project's specifics."
     },
     {
-      "title": "Stakeholder synchronisation",
-      "desc": "Share your schedule in real time with all project stakeholders: architect, engineering firms, contractors, design lead. Everyone sees the tasks that concern them, upcoming deadlines and overall progress. No more sending PDFs by email at every update — everyone works on the same version."
+      "title": "Stakeholder view",
+      "desc": "Stakeholders (architect, contractors, design lead) get a read-only view of the contract phases that concern them, with upcoming milestones and deadlines."
     }
   ],
   "why": {
@@ -50,7 +50,7 @@
     ],
     [
       "Can external stakeholders view the schedule?",
-      "Yes. You can invite your stakeholders (architect, engineering firms, contractors, design lead) to view the project schedule. Each stakeholder sees the tasks that concern them, upcoming milestones and overall progress, without access to financial or contractual data."
+      "Yes. You can invite your stakeholders (architect, contractors, design lead) to view the contract phases that concern them, with milestones and deadlines, read-only, without access to financial data."
     ],
     [
       "Is the Planning module connected to the other modules?",

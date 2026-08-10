@@ -30,8 +30,8 @@
       "desc": "Cree plantillas de planificación tipo (residencia colectiva, parcelación, rehabilitación...) y aplíquelas con un clic a sus nuevos proyectos. Ahorre horas de entrada de datos y estandarice sus operaciones. Cada plantilla es personalizable: añada o elimine fases según la especificidad del proyecto."
     },
     {
-      "title": "Sincronización entre intervinientes",
-      "desc": "Comparta su planificación en tiempo real con todos los intervinientes del proyecto: arquitecto, BET, empresas, director de obra. Cada uno ve las tareas que le conciernen, los vencimientos próximos y el avance global. No más envíos de PDF por email a cada actualización: todos trabajan sobre la misma versión."
+      "title": "Vista de intervinientes",
+      "desc": "Los intervinientes (arquitecto, empresas, dirección facultativa) disponen de una vista de solo lectura de las fases contractuales que les conciernen, con los hitos y vencimientos próximos."
     }
   ],
   "why": {
@@ -50,7 +50,7 @@
     ],
     [
       "¿Los intervinientes externos pueden consultar la planificación?",
-      "Sí. Puede invitar a sus intervinientes (arquitecto, BET, empresas, director de obra) a consultar la planificación del proyecto. Cada uno ve las tareas que le conciernen, los hitos próximos y el avance global, sin acceso a los datos financieros o contractuales."
+      "Sí. Puede invitar a sus intervinientes (arquitecto, empresas, dirección facultativa) a consultar las fases contractuales que les conciernen, con hitos y vencimientos, en solo lectura, sin acceso a los datos financieros."
     ],
     [
       "¿El módulo Planning está conectado a los demás módulos?",

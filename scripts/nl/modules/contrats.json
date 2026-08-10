@@ -18,8 +18,8 @@
       "desc": "Stel uw opdrachtorders op in enkele klikken: fasestart, opschorting, hervatting. Valideer de vorderingsstaten en genereer de bijbehorende facturatieopdrachten (OF) met bedragen, waarborginhoudingen en boetes. Elke OS en OF wordt getimestampd, elektronisch ondertekend en gekoppeld aan het contract. De gevalideerde bedragen voeden uw begroting en bereiden de facturen voor die in uw boekhoudsoftware worden uitgestuurd."
     },
     {
-      "title": "Herbruikbare sjablonen en clausules",
-      "desc": "Bouw een bibliotheek van contractsjablonen en standaardclausules voor vastgoedontwikkeling: boete-, ontbindings-, wettelijke waarborg- en onderaannemingsclausules. Stel uw contracten in enkele minuten samen door de relevante clausules te selecteren, zonder bij elk project van nul te starten."
+      "title": "WYSIWYG-contractsjablonen",
+      "desc": "Maak gestructureerde contractsjablonen: hoofdstukken, artikelen, variabelen en bijlagen (CCTP, prijzenstaat, planning, lastenboek). Stel en valideer uw contracten in enkele minuten op, met een intern validatieworkflow, zonder van nul te starten."
     },
     {
       "title": "Geïntegreerde elektronische handtekening",
@@ -50,7 +50,7 @@
     ],
     [
       "Kan ik mijn eigen contractsjablonen maken?",
-      "Ja. U kunt zoveel sjablonen maken als nodig: bouwcontracten, ontwerpcontracten, standaard contractdocumenten, enz. Elk sjabloon bestaat uit herbruikbare clausules die u vrij kunt samenstellen. U bespaart aanzienlijk veel tijd bij de opmaak doordat u nooit van een lege pagina start."
+      "Ja. U kunt zoveel sjablonen maken als nodig: bouwcontracten, ontwerpcontracten, CCTP, DPGF, enz. Elk sjabloon is gestructureerd in hoofdstukken, artikelen, variabelen en bijlagen. U bespaart veel tijd doordat u nooit van een lege pagina start."
     ],
     [
       "Zijn contractuele verbintenissen gekoppeld aan de financiële begroting?",

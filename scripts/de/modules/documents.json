@@ -26,8 +26,8 @@
       "desc": "Importieren Sie einen kompletten Ordner als einzelnes ZIP. BeForBuild entpackt das Archiv, analysiert jede Datei per OCR, erkennt den Dokumenttyp (Genehmigung, Bodengutachten, Leistungsbeschreibung, Plan...) und sortiert es automatisch in die Projektstruktur ein. Hunderte Dokumente in Minuten statt Stunden organisiert."
     },
     {
-      "title": "Suche in natürlicher Sprache",
-      "desc": "Tippen Sie, wonach Sie suchen, wie Sie es einem Kollegen sagen würden: \"das geotechnische Gutachten des Grundstücks in Montpellier\", \"die letzte Rechnung des Elektrikers\", \"den Plan des 2. OG\". Die KI versteht den Kontext, durchsucht alle Dokumente und liefert sofort die relevanten Ergebnisse."
+      "title": "Suche und Filter",
+      "desc": "Filtern Sie Dokumente mit einem Klick nach Dateiname und Typ. Um den Inhalt in natürlicher Sprache abzufragen, stellen Sie Ihre Frage dem KI-Chat: Er antwortet mit Quellen."
     },
     {
       "title": "Anpassbare Dokumenttypen",
@@ -46,7 +46,7 @@
   "faqs": [
     [
       "Welche Dokumentformate werden unterstützt?",
-      "BeForBuild unterstützt alle gängigen Bauformate: PDF, Bilder (JPG, PNG), Office-Dokumente (Word, Excel), DWG- und IFC-Dateien für Pläne. OCR wird automatisch auf PDFs und Bilder angewendet, um den Text zu extrahieren und den Inhalt durchsuchbar zu machen."
+      "BeForBuild unterstützt die gängigen Bauformate: PDF, Bilder (JPG, PNG) und Office-Dokumente (Word, Excel). OCR wird automatisch auf PDFs und Bilder angewendet, um den Text zu extrahieren und den Inhalt durchsuchbar zu machen."
     ],
     [
       "Wie funktioniert der KI-Chat über Dokumente?",

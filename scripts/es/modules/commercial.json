@@ -3,7 +3,7 @@
   "meta": "CRM y comercialización sobre plano para promotores inmobiliarios. Tabla de precios dinámica, seguimiento de reservas y actas, documentos comerciales automatizados. Solicite una demo.",
   "h1": "CRM y comercialización sobre plano para promotores",
   "subtitle": "Módulo Commercial · Ventas y CRM de compradores",
-  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta sobre plano. Siga cada lote, cada comprador y cada reserva desde la primera visita hasta la venta, con una visión consolidada de su comercialización en tiempo real.",
+  "desc": "Sustituya sus tablas de precios Excel y sus CRM dispersos por una herramienta única pensada para la venta sobre plano. Siga cada lote, cada comprador y cada reserva, desde la primera visita hasta la firma del contrato de reserva, con una visión consolidada de su comercialización en tiempo real.",
   "features_section": {
     "title": "Funcionalidades del módulo Commercial",
     "desc": "Todo lo que un promotor inmobiliario necesita para dirigir su comercialización sobre plano y gestionar sus compradores."
@@ -14,31 +14,27 @@
       "desc": "Construya y ajuste su tabla de precios lote a lote, con cálculo automático del precio por m², IVA, descuentos y opciones. Visualice de un vistazo los lotes disponibles, reservados y vendidos. Cada modificación queda registrada para conservar la trazabilidad de la evolución tarifaria de su programa."
     },
     {
-      "title": "Seguimiento de reservas y actas",
-      "desc": "Siga cada lote desde la pre-reserva hasta la venta. Contratos de reserva, pagos programados y alertas automáticas en cada etapa, para no olvidar nada."
+      "title": "Seguimiento de reservas",
+      "desc": "Siga cada lote desde la pre-reserva hasta la firma del contrato de reserva. Fechas clave, depósito de garantía, condiciones de préstamo, enlace al contrato y alertas automáticas en cada etapa, para no olvidar nada."
     },
     {
       "title": "CRM de compradores",
       "desc": "Centralice toda la información de sus compradores: datos de contacto, historial de intercambios, visitas, documentos enviados y preferencias. Cualifique sus prospectos, relance en el momento adecuado y no deje escapar ningún comprador potencial. Un pipeline visual le da el estado de cada relación en tiempo real."
     },
     {
-      "title": "Documentos comerciales automatizados",
-      "desc": "Genere automáticamente sus contratos de reserva, notas descriptivas, planos de venta y llamadas de fondos a partir de los datos del lote y del comprador. No más copiar y pegar entre archivos Word: los documentos se rellenan, son conformes y están listos para firmar en pocos clics."
-    },
-    {
-      "title": "Simulaciones financieras para compradores",
-      "desc": "Ofrezca a sus compradores simulaciones de financiación personalizadas: préstamo asistido, préstamo clásico, cuotas mensuales, garantías. Muestre en segundos la viabilidad de su proyecto y acelere la decisión de compra. Una herramienta de convicción potente para sus comerciales sobre el terreno."
+      "title": "Contrato de reserva firmado electrónicamente",
+      "desc": "Genere automáticamente el contrato de reserva sobre plano rellenado (lote, comprador, precio, depósito de garantía, condiciones suspensivas, desistimiento) y envíelo a la firma electrónica directamente desde la plataforma."
     },
     {
       "title": "Panel de control comercial",
-      "desc": "Dirija su comercialización con indicadores clave en tiempo real: tasa de comercialización, cifra de negocio reservada vs vendida, plazo medio de venta, stock disponible por tipología. Identifique los lotes que se venden mal, ajuste sus precios y anticipe sus flujos de tesorería."
+      "desc": "Dirija su comercialización con indicadores clave en tiempo real: tasa de comercialización, cifra de negocio reservada vs vendida, plazo medio de venta, stock disponible por tipología. Identifique los lotes que se venden mal y ajuste sus precios."
     }
   ],
   "why": {
     "title": "¿Por qué una herramienta dedicada a la comercialización sobre plano?",
     "paragraphs": [
       "La comercialización es el motor de tesorería de una operación de promoción inmobiliaria. Sin embargo, la mayoría de los promotores gestionan aún su tabla de precios en Excel, sus compradores en un CRM genérico (o incluso notas), y sus documentos comerciales a mano. Resultado: errores de precio, compradores olvidados, reservas que se estancan y ninguna visibilidad fiable del avance comercial.",
-      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta sobre plano en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas y actas, generación automática de documentos, simulaciones financieras y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta la venta.",
+      "El módulo Commercial de BeForBuild centraliza toda la cadena de venta en una sola herramienta: tabla de precios dinámica, CRM de compradores, seguimiento de reservas, contrato de reserva firmado y panel en tiempo real. Cada lote se sigue desde la puesta en venta hasta la firma del contrato de reserva.",
       "Resultado: acelera sus ventas, reduce los errores y dispone de una visión consolidada de su comercialización en tiempo real. El módulo está conectado a la cuenta financiera para un impacto inmediato en sus proyecciones de tesorería y margen."
     ]
   },
@@ -50,7 +46,7 @@
     ],
     [
       "¿Las ventas están conectadas a la cuenta financiera?",
-      "Sí. Cada reserva y cada venta firmada se reflejan automáticamente en el módulo Bilan. Su cifra de negocio, tesorería prevista y margen se actualizan en tiempo real según el avance comercial. No más reintroducción de datos entre herramientas."
+      "Sí. Cada reserva y cada contrato firmado se reflejan automáticamente en el módulo Bilan. Su cifra de negocio, tesorería prevista y margen se actualizan en tiempo real según el avance comercial. No más reintroducción de datos entre herramientas."
     ],
     [
       "¿Se pueden generar automáticamente los contratos de reserva?",
@@ -70,9 +66,9 @@
     "benefit": "Dirija sus ventas. Adiós a la tabla Excel.",
     "features": [
       "Tabla de precios dinámica",
-      "Seguimiento de reservas y actas",
-      "Documentos comerciales automatizados",
-      "Simulaciones financieras para compradores"
+      "Seguimiento de reservas",
+      "Contrato de reserva firmado electrónicamente",
+      "CRM de compradores"
     ]
   }
 }

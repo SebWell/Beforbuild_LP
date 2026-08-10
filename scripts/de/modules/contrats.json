@@ -18,8 +18,8 @@
       "desc": "Erstellen Sie Leistungsanordnungen in wenigen Klicks: Phasenstart, Aussetzung, Wiederaufnahme. Validieren Sie die Baufortschrittsmeldungen und generieren Sie die zugehörigen Rechnungsanordnungen (OF) mit Beträgen, Gewährleistungseinbehalten und Vertragsstrafen. Jede OS und OF wird zeitgestempelt, elektronisch signiert und dem Vertrag zugeordnet. Die validierten Beträge fließen in Ihre Bilanz und bereiten die in Ihrer Buchhaltungssoftware ausgestellten Rechnungen vor."
     },
     {
-      "title": "Wiederverwendbare Vorlagen und Klauseln",
-      "desc": "Erstellen Sie eine Bibliothek mit Vertragsvorlagen und Standardklauseln für die Projektentwicklung: Strafen, Kündigung, Gewährleistung, Subunternehmervergabe. Setzen Sie Ihre Verträge in Minuten zusammen, indem Sie die relevanten Klauseln auswählen, statt bei jedem Projekt neu zu beginnen."
+      "title": "WYSIWYG-Vertragsvorlagen",
+      "desc": "Erstellen Sie strukturierte Vertragsvorlagen: Kapitel, Artikel, Variablen und Anhänge (CCTP, Leistungsverzeichnis, Planung, Leistungsbeschreibung). Verfassen und validieren Sie Verträge in Minuten, mit einem internen Validierungsworkflow, ohne von null zu starten."
     },
     {
       "title": "Integrierte elektronische Signatur",
@@ -50,7 +50,7 @@
     ],
     [
       "Kann ich eigene Vertragsvorlagen erstellen?",
-      "Ja. Sie können so viele Vorlagen erstellen, wie Sie brauchen: Bauverträge, Planungsverträge, Standardvertragswerke usw. Jede Vorlage besteht aus wiederverwendbaren Klauseln, die Sie frei zusammenstellen können. Sie sparen erheblich Zeit bei der Erstellung, da Sie nie auf einer leeren Seite starten."
+      "Ja. Sie können so viele Vorlagen erstellen, wie Sie brauchen: Bauverträge, Planungsverträge, CCTP, DPGF usw. Jede Vorlage ist in Kapitel, Artikel, Variablen und Anhänge strukturiert. Sie sparen erheblich Zeit, da Sie nie auf einer leeren Seite starten."
     ],
     [
       "Sind vertragliche Verpflichtungen mit der Finanzbilanz verknüpft?",

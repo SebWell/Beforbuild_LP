@@ -26,8 +26,8 @@
       "desc": "Importe una carpeta completa en un solo ZIP. BeForBuild descomprime el archivo, analiza cada fichero por OCR, detecta el tipo de documento (licencia, estudio de suelo, pliego, plano...) y lo clasifica automáticamente en el árbol del proyecto. Cientos de documentos organizados en minutos en lugar de horas."
     },
     {
-      "title": "Búsqueda en lenguaje natural",
-      "desc": "Escriba lo que busca como se lo diría a un colega: \"el informe geotécnico de la parcela de Montpellier\", \"la última factura del electricista\", \"el plano de la R+2\". La IA entiende el contexto, busca en todos sus documentos y le devuelve los resultados pertinentes al instante."
+      "title": "Búsqueda y filtros",
+      "desc": "Filtre sus documentos por nombre de archivo y tipo con un clic. Para consultar el contenido en lenguaje natural, pregunte al chat IA: responde con las fuentes."
     },
     {
       "title": "Tipos de documentos personalizables",
@@ -46,7 +46,7 @@
   "faqs": [
     [
       "¿Qué formatos de documentos se admiten?",
-      "BeForBuild admite todos los formatos habituales de la construcción: PDF, imágenes (JPG, PNG), documentos Office (Word, Excel), archivos DWG e IFC para planos. El OCR se aplica automáticamente a los PDF e imágenes para extraer el texto y hacer buscable el contenido."
+      "BeForBuild admite los formatos habituales de la construcción: PDF, imágenes (JPG, PNG) y documentos Office (Word, Excel). El OCR se aplica automáticamente a los PDF e imágenes para extraer el texto y hacer buscable el contenido."
     ],
     [
       "¿Cómo funciona el chat IA sobre los documentos?",

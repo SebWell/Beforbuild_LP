@@ -18,8 +18,8 @@
       "desc": "Issue your service orders in a few clicks: phase start, suspension, resumption. Validate the works progress statements and generate the associated invoicing orders (OF), with amounts, retention guarantees and any penalties. Each OS and OF is time-stamped, electronically signed and linked to the contract. The validated amounts feed your financial plan and prepare the invoices issued in your accounting software."
     },
     {
-      "title": "Reusable templates and clauses",
-      "desc": "Build a library of contract templates and standard clauses adapted to property development: penalty clauses, termination, decennial liability, subcontracting. Assemble your contracts in minutes by selecting the relevant clauses, without starting from scratch on every project."
+      "title": "WYSIWYG contract templates",
+      "desc": "Create structured contract templates: chapters, articles, variables and appendices (CCTP, price breakdown, schedule, specifications). Draft and validate your contracts in minutes, with an internal validation workflow, without starting from scratch."
     },
     {
       "title": "Built-in electronic signature",
@@ -50,7 +50,7 @@
     ],
     [
       "Can I create my own contract templates?",
-      "Yes. You can create as many templates as you need: works contracts, design contracts, standard contract documents, etc. Each template is made up of reusable clauses you can assemble freely. You save considerable time on drafting by never starting from a blank page."
+      "Yes. You can create as many templates as you need: works contracts, design contracts, CCTP, DPGF, etc. Each template is structured into chapters, articles, variables and appendices. You save considerable time by never starting from a blank page."
     ],
     [
       "Are contractual commitments linked to the financial plan?",

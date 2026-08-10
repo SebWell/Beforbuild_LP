@@ -18,8 +18,8 @@
       "desc": "Emita sus órdenes de servicio en pocos clics: inicio de fase, suspensión, reanudación. Valide las certificaciones de obras y genere las órdenes de facturación (OF) asociadas, con importes, retenciones de garantía y penalizaciones. Cada OS y OF queda sellado, firmado electrónicamente y vinculado al contrato. Los importes validados alimentan su cuenta de resultados y preparan las facturas emitidas en su software contable."
     },
     {
-      "title": "Plantillas y cláusulas reutilizables",
-      "desc": "Cree una biblioteca de plantillas de contratos y cláusulas tipo adaptadas a la promoción inmobiliaria: penalizaciones, resolución, garantía decenal, subcontratación. Monte sus contratos en minutos seleccionando las cláusulas pertinentes, sin partir de cero en cada operación."
+      "title": "Plantillas de contratos WYSIWYG",
+      "desc": "Cree plantillas de contratos estructuradas: capítulos, artículos, variables y anexos (CCTP, desglose de precios, planificación, pliego). Redacte y valide sus contratos en minutos, con un flujo de validación interno, sin partir de cero."
     },
     {
       "title": "Firma electrónica integrada",
@@ -50,7 +50,7 @@
     ],
     [
       "¿Puedo crear mis propias plantillas de contratos?",
-      "Sí. Puede crear tantas plantillas como necesite: contratos de obra, de dirección de obra, pliegos de condiciones estándar, etc. Cada plantilla se compone de cláusulas reutilizables que puede ensamblar libremente. Ahorra un tiempo considerable en redacción al no partir nunca de una página en blanco."
+      "Sí. Puede crear tantas plantillas como necesite: contratos de obra, de dirección de obra, CCTP, DPGF, etc. Cada plantilla se estructura en capítulos, artículos, variables y anexos. Ahorra mucho tiempo al no partir nunca de una página en blanco."
     ],
     [
       "¿Los compromisos contractuales están vinculados a la cuenta financiera?",

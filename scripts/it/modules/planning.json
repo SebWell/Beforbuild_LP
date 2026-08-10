@@ -30,8 +30,8 @@
       "desc": "Create modelli di pianificazione tipo (residenza collettiva, lottizzazione, riqualificazione...) e applicali con un clic ai nuovi progetti. Risparmiate ore di inserimento e standardizzate le operazioni. Ogni modello è personalizzabile: aggiungete o togliete fasi secondo le specificità del progetto."
     },
     {
-      "title": "Sincronizzazione tra soggetti",
-      "desc": "Condividete la pianificazione in tempo reale con tutti i soggetti del progetto: architetto, studi tecnici, imprese, direttore lavori. Ognuno vede le attività che lo riguardano, le scadenze imminenti e l'avanzamento globale. Basta inviare PDF via email a ogni aggiornamento: tutti lavorano sulla stessa versione."
+      "title": "Vista soggetti",
+      "desc": "I soggetti (architetto, imprese, direttore lavori) dispongono di una vista in sola lettura delle fasi contrattuali che li riguardano, con traguardi e scadenze imminenti."
     }
   ],
   "why": {
@@ -50,7 +50,7 @@
     ],
     [
       "I soggetti esterni possono consultare la pianificazione?",
-      "Sì. Potete invitare i vostri soggetti (architetto, studi tecnici, imprese, direttore lavori) a consultare la pianificazione del progetto. Ognuno vede le attività che lo riguardano, i traguardi imminenti e l'avanzamento globale, senza accesso ai dati finanziari o contrattuali."
+      "Sì. Potete invitare i vostri soggetti (architetto, imprese, direttore lavori) a consultare le fasi contrattuali che li riguardano, con traguardi e scadenze, in sola lettura, senza accesso ai dati finanziari."
     ],
     [
       "Il modulo Planning è collegato agli altri moduli?",
