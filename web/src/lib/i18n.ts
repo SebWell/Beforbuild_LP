@@ -126,6 +126,8 @@ const DICT = {
     offer_pro_desc:
       "Promoteurs multi-opérations. 15 000 requêtes IA / mois, agent illimité, 200 signatures par projet, support prioritaire.",
     module_offer_desc: "Tarification par projet, sans engagement. Module inclus avec les autres modules.",
+    tarifs_offer_catalog: "Forfaits BeForBuild : Solo, Team, Pro",
+    tarifs_offer_desc: "Abonnement {tier} par projet en étude, sans engagement, prix TTC.",
   },
   en: {
     nav_modules: "Modules",
@@ -168,6 +170,8 @@ const DICT = {
     offer_pro_desc:
       "Multi-project developers. 15,000 AI requests / month, unlimited agent, 200 signatures per project, priority support.",
     module_offer_desc: "Pricing per project, no commitment. Module included with the other modules.",
+    tarifs_offer_catalog: "BeForBuild plans: Solo, Team, Pro",
+    tarifs_offer_desc: "{tier} subscription per project under study, no commitment, VAT included.",
   },
   es: {
     nav_modules: "Módulos",
@@ -210,6 +214,8 @@ const DICT = {
     offer_pro_desc:
       "Promotores multioperaciones. 15.000 solicitudes IA / mes, agente ilimitado, 200 firmas por proyecto, soporte prioritario.",
     module_offer_desc: "Precios por proyecto, sin compromiso. Módulo incluido con los demás módulos.",
+    tarifs_offer_catalog: "Planes BeForBuild: Solo, Team, Pro",
+    tarifs_offer_desc: "Suscripción {tier} por proyecto en estudio, sin compromiso, precio con IVA.",
   },
   it: {
     nav_modules: "Moduli",
@@ -252,6 +258,8 @@ const DICT = {
     offer_pro_desc:
       "Promotori multi-operazione. 15.000 richieste IA / mese, agente illimitato, 200 firme per progetto, supporto prioritario.",
     module_offer_desc: "Prezzi per progetto, senza impegno. Modulo incluso con gli altri moduli.",
+    tarifs_offer_catalog: "Piani BeForBuild: Solo, Team, Pro",
+    tarifs_offer_desc: "Abbonamento {tier} per progetto in studio, senza impegno, prezzo IVA inclusa.",
   },
   de: {
     nav_modules: "Module",
@@ -294,6 +302,8 @@ const DICT = {
     offer_pro_desc:
       "Multi-Projekt-Bauträger. 15.000 KI-Anfragen / Monat, unbegrenzter Agent, 200 Signaturen pro Projekt, priorisierter Support.",
     module_offer_desc: "Preise pro Projekt, ohne Verpflichtung. Modul ist in den anderen Modulen enthalten.",
+    tarifs_offer_catalog: "BeForBuild-Pläne: Solo, Team, Pro",
+    tarifs_offer_desc: "{tier}-Abonnement pro Projekt in Studie, ohne Verpflichtung, Preis inkl. MwSt.",
   },
   nl: {
     nav_modules: "Modules",
@@ -336,6 +346,8 @@ const DICT = {
     offer_pro_desc:
       "Multi-projectontwikkelaars. 15.000 AI-aanvragen / maand, onbeperkte agent, 200 handtekeningen per project, prioritaire ondersteuning.",
     module_offer_desc: "Prijzen per project, zonder verplichting. Module inbegrepen bij de andere modules.",
+    tarifs_offer_catalog: "BeForBuild-abonnementen: Solo, Team, Pro",
+    tarifs_offer_desc: "{tier}-abonnement per project in studie, zonder verplichting, prijs incl. btw.",
   },
 } as const;
 

@@ -33,5 +33,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       alternates: { languages },
     });
   }
+
+  // Page Tarifs (contenu home, présente dans toutes les langues).
+  const tarifsLanguages: Record<string, string> = {};
+  for (const lang of LANGS) {
+    tarifsLanguages[lang] = localizedUrl(`${SITE_URL}/tarifs`, lang);
+  }
+  entries.push({
+    url: `${SITE_URL}/tarifs`,
+    lastModified: CONTENT_UPDATED,
+    changeFrequency: "monthly",
+    priority: 0.7,
+    alternates: { languages: tarifsLanguages },
+  });
+
   return entries;
 }

@@ -181,5 +181,21 @@
   "engagement.gates.3.title": "Blockierung von Überschreitungen",
   "engagement.gates.3.desc": "Das System blockiert jede Überschreitung: Es ist unmöglich, eine Verpflichtung über das der Phase zugewiesene Budget hinaus zu unterschreiben.",
   "engagement.result.title": "Kapital geschützt, wo es am meisten zählt",
-  "engagement.result.desc": "Es werden keine zusätzlichen Ausgaben verpflichtet, bis die Risiken der vorherigen Phase beseitigt sind. Ihr Kapital ist bei jedem Schritt geschützt."
+  "engagement.result.desc": "Es werden keine zusätzlichen Ausgaben verpflichtet, bis die Risiken der vorherigen Phase beseitigt sind. Ihr Kapital ist bei jedem Schritt geschützt.",
+  "tarifs.title": "BeForBuild-Preise: Software für Bauträger zum fairen Preis",
+  "tarifs.meta_desc": "BeForBuild-Preise: Abonnement pro Projekt in Studie, ohne Verpflichtung. Kennenlernangebot 1 € für 7 Tage, dann Solo, Team und Pro ab 29 € inkl. MwSt. / Monat pro Projekt. Preis inkl. MwSt., jederzeit kündbar.",
+  "tarifs.intro": "Ein Abonnement <strong>pro Projekt in Studie</strong>, gedacht für Bauträger mit weniger als 50 Mitarbeitern. Ohne Verpflichtung, jederzeit kündbar. Über 5 aktive Projekte hinaus automatischer Rabatt bis zu -50 %.",
+  "tarifs.faq_title": "Häufig gestellte Fragen · Preise",
+  "tarifs.faqs.0.0": "Was kostet BeForBuild?",
+  "tarifs.faqs.0.1": "BeForBuild berechnet ein Abonnement <strong>pro Projekt in Studie</strong>. Kennenlernangebot: 1 € für 7 Tage Vollzugriff. Danach: Solo ab 29 € / Monat, Team 69 € / Monat, Pro 199 € / Monat, pro Projekt, inkl. MwSt. Ohne Verpflichtung, jederzeit kündbar.",
+  "tarifs.faqs.1.0": "Ist der Preis pro Nutzer?",
+  "tarifs.faqs.1.1": "Nein, das Abonnement ist <strong>pro aktivem Projekt in Studie</strong>, nicht pro Nutzer. Das ganze Team und externe Beteiligte (nur Lesen) nutzen die Plattform auf demselben Projekt ohne Aufpreis.",
+  "tarifs.faqs.2.0": "Gibt es einen Rabatt für die Jahreszahlung?",
+  "tarifs.faqs.2.1": "Ja, die jährliche Abrechnung gewährt <strong>-15 %</strong> auf den Monatspreis. Über 5 aktive Projekte hinaus wird ein automatischer Rabatt bis zu -50 % gewährt.",
+  "tarifs.faqs.3.0": "Ist die MwSt. enthalten?",
+  "tarifs.faqs.3.1": "Die angezeigten Preise sind <strong>inkl. MwSt.</strong> (französische MwSt. 20 %). Die Zahlung erfolgt sicher über Stripe.",
+  "tarifs.faqs.4.0": "Was passiert über die Kontingente hinaus?",
+  "tarifs.faqs.4.1": "Jeder Plan enthält monatliche Kontingente (KI-Anfragen, Signaturen). Darüber hinaus sind <strong>einmalige Pakete</strong> (Signaturen, KI-Anfragen) auf Anfrage verfügbar.",
+  "tarifs.faqs.5.0": "Kann ich jederzeit kündigen?",
+  "tarifs.faqs.5.1": "Ja, das Abonnement ist <strong>ohne Verpflichtung</strong>. Sie kündigen jederzeit, mit einem Klick, vor Ablauf des Zeitraums."
 }

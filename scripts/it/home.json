@@ -181,5 +181,21 @@
   "engagement.gates.3.title": "Blocco dei superamenti",
   "engagement.gates.3.desc": "Il sistema blocca ogni superamento: è impossibile firmare un impegno oltre il budget assegnato alla fase.",
   "engagement.result.title": "Il capitale protetto dove conta di più",
-  "engagement.result.desc": "Nessuna spesa aggiuntiva viene impegnata finché i rischi della fase precedente non sono eliminati. Il vostro capitale è protetto a ogni passo."
+  "engagement.result.desc": "Nessuna spesa aggiuntiva viene impegnata finché i rischi della fase precedente non sono eliminati. Il vostro capitale è protetto a ogni passo.",
+  "tarifs.title": "Prezzi BeForBuild: software per promotori immobiliari al prezzo giusto",
+  "tarifs.meta_desc": "Prezzi BeForBuild: abbonamento per progetto in studio, senza impegno. Offerta scoperta 1 € per 7 giorni, poi Solo, Team e Pro da 29 € IVA inclusa / mese per progetto. Prezzo IVA inclusa, disdetta in qualsiasi momento.",
+  "tarifs.intro": "Un abbonamento <strong>per progetto in studio</strong>, pensato per promotori con meno di 50 dipendenti. Senza impegno, disdetta in qualsiasi momento. Oltre 5 progetti attivi, sconto automatico fino a -50 %.",
+  "tarifs.faq_title": "Domande frequenti · Prezzi",
+  "tarifs.faqs.0.0": "Quanto costa BeForBuild?",
+  "tarifs.faqs.0.1": "BeForBuild applica un abbonamento <strong>per progetto in studio</strong>. Offerta scoperta: 1 € per 7 giorni di accesso completo. Poi: Solo da 29 € / mese, Team 69 € / mese, Pro 199 € / mese, per progetto, IVA inclusa. Senza impegno, disdetta in qualsiasi momento.",
+  "tarifs.faqs.1.0": "Il prezzo è per utente?",
+  "tarifs.faqs.1.1": "No, l'abbonamento è <strong>per progetto attivo in studio</strong>, non per utente. Tutto il team e gli interventi esterni (sola lettura) usano la piattaforma sullo stesso progetto senza costi aggiuntivi.",
+  "tarifs.faqs.2.0": "C'è uno sconto per l'annuale?",
+  "tarifs.faqs.2.1": "Sì, la fatturazione annuale applica un <strong>-15 %</strong> sul prezzo mensile. Oltre 5 progetti attivi, si applica uno sconto automatico fino a -50 %.",
+  "tarifs.faqs.3.0": "L'IVA è inclusa?",
+  "tarifs.faqs.3.1": "I prezzi mostrati sono <strong>IVA inclusa</strong> (IVA francese 20 %). Il pagamento è sicuro tramite Stripe.",
+  "tarifs.faqs.4.0": "Cosa succede oltre le quote?",
+  "tarifs.faqs.4.1": "Ogni piano include quote mensili (richieste IA, firme). Oltre, sono disponibili <strong>pacchetti una tantum</strong> (firme, richieste IA) su richiesta.",
+  "tarifs.faqs.5.0": "Posso disdire in qualsiasi momento?",
+  "tarifs.faqs.5.1": "Sì, l'abbonamento è <strong>senza impegno</strong>. Potete disdire in qualsiasi momento, con un clic, prima della fine del periodo."
 }

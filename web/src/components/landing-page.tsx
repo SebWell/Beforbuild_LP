@@ -21,6 +21,10 @@ export function LandingPage({
   const p = (path: string) => localizedPath(path, lang);
   const home = p("/");
 
+  // Préfixe les liens internes (href="/…") contenus dans du HTML D1 avec la langue.
+  const localizeHtml = (html: string) =>
+    html.replace(/href="\/(?!\/)/g, () => `href="${p("")}/`);
+
   return (
     <main>
       <header className="hero-module">
@@ -132,7 +136,7 @@ export function LandingPage({
               <div className="section-header center">
                 <h2>{d.faqTitle}</h2>
               </div>
-              <Accordion items={d.faqs.map(([q, a]) => ({ q, a }))} />
+              <Accordion items={d.faqs.map(([q, a]) => ({ q, a: localizeHtml(a) }))} />
             </div>
           </div>
         </section>

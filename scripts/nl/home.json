@@ -181,5 +181,21 @@
   "engagement.gates.3.title": "Blokkering van overschrijdingen",
   "engagement.gates.3.desc": "Het systeem blokkeert elke overschrijding: het is onmogelijk een verbintenis te ondertekenen boven het toegewezen budget van de fase.",
   "engagement.result.title": "Kapitaal beschermd waar het het meest telt",
-  "engagement.result.desc": "Er worden geen extra uitgaven vastgelegd tot de risico's van de vorige fase zijn weggenomen. Uw kapitaal is bij elke stap beschermd."
+  "engagement.result.desc": "Er worden geen extra uitgaven vastgelegd tot de risico's van de vorige fase zijn weggenomen. Uw kapitaal is bij elke stap beschermd.",
+  "tarifs.title": "BeForBuild-prijzen: software voor projectontwikkelaars aan een eerlijke prijs",
+  "tarifs.meta_desc": "BeForBuild-prijzen: abonnement per project in studie, zonder verplichting. Kennismakingsaanbod €1 voor 7 dagen, daarna Solo, Team en Pro vanaf €29 incl. btw / maand per project. Prijs incl. btw, op elk moment opzegbaar.",
+  "tarifs.intro": "Een abonnement <strong>per project in studie</strong>, ontworpen voor projectontwikkelaars met minder dan 50 medewerkers. Zonder verplichting, op elk moment opzegbaar. Boven de 5 actieve projecten automatische korting tot -50 %.",
+  "tarifs.faq_title": "Veelgestelde vragen · Prijzen",
+  "tarifs.faqs.0.0": "Wat kost BeForBuild?",
+  "tarifs.faqs.0.1": "BeForBuild rekent een abonnement <strong>per project in studie</strong>. Kennismakingsaanbod: €1 voor 7 dagen volledige toegang. Daarna: Solo vanaf €29 / maand, Team €69 / maand, Pro €199 / maand, per project, incl. btw. Zonder verplichting, op elk moment opzegbaar.",
+  "tarifs.faqs.1.0": "Is de prijs per gebruiker?",
+  "tarifs.faqs.1.1": "Nee, het abonnement is <strong>per actief project in studie</strong>, niet per gebruiker. Het hele team en externe partijen (alleen-lezen) gebruiken het platform op hetzelfde project zonder extra kosten.",
+  "tarifs.faqs.2.0": "Is er een korting voor de jaarrekening?",
+  "tarifs.faqs.2.1": "Ja, jaarlijkse facturatie geeft <strong>-15 %</strong> op de maandprijs. Boven de 5 actieve projecten wordt automatisch tot -50 % korting toegepast.",
+  "tarifs.faqs.3.0": "Is de btw inbegrepen?",
+  "tarifs.faqs.3.1": "De getoonde prijzen zijn <strong>incl. btw</strong> (Franse btw 20 %). De betaling is beveiligd via Stripe.",
+  "tarifs.faqs.4.0": "Wat gebeurt er boven de quota?",
+  "tarifs.faqs.4.1": "Elk plan bevat maandelijkse quota (AI-verzoeken, handtekeningen). Daarboven zijn <strong>eenmalige pakketten</strong> (handtekeningen, AI-verzoeken) op aanvraag beschikbaar.",
+  "tarifs.faqs.5.0": "Kan ik op elk moment opzeggen?",
+  "tarifs.faqs.5.1": "Ja, het abonnement is <strong>zonder verplichting</strong>. U zegt op elk moment op, met één klik, vóór het einde van de periode."
 }

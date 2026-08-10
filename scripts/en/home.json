@@ -181,5 +181,21 @@
   "engagement.gates.3.title": "Overspend blocking",
   "engagement.gates.3.desc": "The system blocks any overspend: it is impossible to sign a commitment beyond the budget allocated to the phase.",
   "engagement.result.title": "Capital preserved where it matters most",
-  "engagement.result.desc": "No extra spend is committed until the risks of the previous phase are cleared. Your capital is protected at every step."
+  "engagement.result.desc": "No extra spend is committed until the risks of the previous phase are cleared. Your capital is protected at every step.",
+  "tarifs.title": "BeForBuild Pricing: property developer software at a fair price",
+  "tarifs.meta_desc": "BeForBuild pricing: subscription per project under study, no commitment. Discovery offer €1 for 7 days, then Solo, Team and Pro from €29 incl. VAT / month per project. VAT included, cancel anytime.",
+  "tarifs.intro": "A subscription <strong>per project under study</strong>, designed for developers with fewer than 50 employees. No commitment, cancel anytime. Beyond 5 active projects, an automatic discount applies up to -50%.",
+  "tarifs.faq_title": "Frequently asked questions · Pricing",
+  "tarifs.faqs.0.0": "How much does BeForBuild cost?",
+  "tarifs.faqs.0.1": "BeForBuild charges a subscription <strong>per project under study</strong>. Discovery offer: €1 for 7 days of full access. Then: Solo from €29 / month, Team €69 / month, Pro €199 / month, per project, VAT included. No commitment, cancel anytime.",
+  "tarifs.faqs.1.0": "Is the price per user?",
+  "tarifs.faqs.1.1": "No, the subscription is <strong>per active project under study</strong>, not per user. The whole team and external stakeholders (read-only) use the platform on the same project at no extra cost.",
+  "tarifs.faqs.2.0": "Is there an annual discount?",
+  "tarifs.faqs.2.1": "Yes, annual billing applies <strong>-15%</strong> off the monthly price. Beyond 5 active projects, an automatic discount applies up to -50%.",
+  "tarifs.faqs.3.0": "Is VAT included?",
+  "tarifs.faqs.3.1": "Displayed prices are <strong>VAT included</strong> (French VAT 20%). Payment is secured via Stripe.",
+  "tarifs.faqs.4.0": "What happens beyond the quotas?",
+  "tarifs.faqs.4.1": "Each plan includes monthly quotas (AI requests, signatures). Beyond that, <strong>one-off packs</strong> (signatures, AI requests) are available on demand.",
+  "tarifs.faqs.5.0": "Can I cancel anytime?",
+  "tarifs.faqs.5.1": "Yes, the subscription is <strong>commitment-free</strong>. You cancel anytime, in one click, before the end of the period."
 }

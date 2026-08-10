@@ -309,7 +309,7 @@ SETTINGS = {
             ["/#modules", "Modules"],
             ["/#ia", "IA"],
             ["/#process", "Comment ça marche"],
-            ["/#pricing", "Tarifs"],
+            ["/tarifs", "Tarifs"],
             ["/#contact", "Contact"],
         ],
         "cta": "Se connecter",
@@ -546,6 +546,20 @@ HOME = {
             {"q": "Pourquoi passer d'Excel à un logiciel promoteur immobilier ?", "a": "Excel multiplie les fichiers, les versions et les risques d'erreur. Un logiciel dédié réunit bilan, contrats, planning, documents et ventes dans une base unique, avec alertes automatiques et IA. Vous gagnez du temps et sécurisez vos opérations."},
         ],
     },
+    "tarifs": {
+        "title": "Tarifs BeForBuild : logiciel promoteur immobilier au prix juste",
+        "meta_desc": "Tarifs BeForBuild : abonnement par projet en étude, sans engagement. Offre découverte 1 € pour 7 jours, puis Solo, Team et Pro à partir de 29 € TTC / mois par projet. Prix TTC, annulation à tout moment.",
+        "intro": "Un abonnement <strong>par projet en étude</strong>, pensé pour les promoteurs de moins de 50 salariés. Sans engagement, annulez à tout moment. Au-delà de 5 projets actifs, remise automatique jusqu'à -50 %.",
+        "faq_title": "Questions fréquentes · Tarifs",
+        "faqs": [
+            ["Quel est le prix de BeForBuild ?", "BeForBuild facture un abonnement <strong>par projet en étude</strong>. Offre découverte : 1 € pour 7 jours d'accès complet. Ensuite : Solo à partir de 29 € / mois, Team 69 € / mois, Pro 199 € / mois, par projet, en TTC. Sans engagement, annulation à tout moment."],
+            ["Le prix est-il par utilisateur ?", "Non, l'abonnement est <strong>par projet actif en étude</strong>, pas par utilisateur. Toute l'équipe et les intervenants externes (lecture seule) utilisent la plateforme sur le même projet sans surcoût."],
+            ["Y a-t-il une remise pour l'annuel ?", "Oui, la facturation annuelle applique <strong>-15 %</strong> sur le prix mensuel. Au-delà de 5 projets actifs, une remise automatique s'applique jusqu'à -50 %."],
+            ["La TVA est-elle incluse ?", "Les prix affichés sont <strong>TTC</strong> (TVA française 20 % incluse). Le paiement est sécurisé via Stripe."],
+            ["Que se passe-t-il au-delà des quotas ?", "Chaque forfait inclut des quotas mensuels (requêtes IA, signatures). Au-delà, des <strong>packs ponctuels</strong> (signatures, requêtes IA) sont disponibles à la demande."],
+            ["Puis-je résilier à tout moment ?", "Oui, l'abonnement est <strong>sans engagement</strong>. Vous annulez à tout moment, en un clic, avant la fin de la période."],
+        ],
+    },
     "contact": {
         "title": "Rejoignez les promoteurs qui digitalisent leurs opérations",
         "desc": "Réservez une démonstration personnalisée. 5 modules, IA intégrée, signature électronique.",
@@ -617,7 +631,7 @@ LANDINGS = [
         "faqs": [
             ["Qu'est-ce qu'un logiciel promoteur immobilier ?", "Un logiciel promoteur immobilier est un outil qui centralise le pilotage d'une opération de promotion : bilan financier, suivi des contrats et marchés, planning de chantier, gestion documentaire et commercialisation. BeForBuild réunit ces fonctions dans une plateforme unique, avec des agents IA intégrés."],
             ["Quelles sont les fonctionnalités d'un logiciel promoteur immobilier ?", "Les fonctionnalités essentielles : bilan d'opération et trésorerie, suivi contractuel (contrats, avenants, OS/OF, signatures), planning de chantier (Gantt, jalons, alertes), gestion documentaire avec IA, et commercialisation (grille de prix, CRM acquéreurs)."],
-            ["Quel est le prix d'un logiciel promoteur immobilier ?", "BeForBuild propose un abonnement par projet en étude : offre découverte 1 € pour 7 jours, puis des forfaits Solo, Team et Pro à partir de 29 € TTC / mois par projet. Sans engagement."],
+            ["Quel est le prix d'un logiciel promoteur immobilier ?", "BeForBuild propose un abonnement par projet en étude : offre découverte 1 € pour 7 jours, puis des forfaits Solo, Team et Pro à partir de 29 € TTC / mois par projet. Sans engagement. <a href=\"/tarifs\">Découvrez tous les tarifs</a>."],
             ["Un logiciel promoteur immobilier remplace-t-il Excel ?", "Oui, module par module. Votre bilan Excel devient le module Bilan, votre suivi de contrats devient le module Contrats, votre grille de prix devient le module Commercial. Vous importez vos données et migrez à votre rythme."],
             ["À qui s'adresse un logiciel promoteur immobilier ?", "Aux promoteurs immobiliers de moins de 50 salariés : indépendants, PME et sociétés de promotion qui pilotent leurs opérations sur Excel et des outils disjoints."],
         ],

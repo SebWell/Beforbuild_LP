@@ -97,3 +97,31 @@ export async function getModuleMetadata(slug: string, lang: Lang = "fr"): Promis
     robots: { index: true, follow: true },
   };
 }
+
+export async function getTarifsMetadata(lang: Lang = "fr"): Promise<Metadata> {
+  const d = await loadHome(lang);
+  const title = d?.tarifs?.title ?? d?.pricing?.header_title ?? "Tarifs";
+  const description = d?.tarifs?.meta_desc ?? d?.pricing?.header_desc?.replace(/<[^>]+>/g, "") ?? "";
+  const url = localizedUrl(SITE_URL, "/tarifs", lang);
+  return {
+    title,
+    description,
+    alternates: { canonical: url, languages: languageAlternates(SITE_URL, "/tarifs") },
+    openGraph: {
+      title,
+      description,
+      url,
+      type: "website",
+      siteName: "BeForBuild",
+      ...ogLocale(lang),
+      images: [{ url: `${SITE_URL}/photos/og-image-2026.png`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${SITE_URL}/photos/og-image-2026.png`],
+    },
+    robots: { index: true, follow: true },
+  };
+}

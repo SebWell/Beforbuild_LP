@@ -181,5 +181,21 @@
   "engagement.gates.3.title": "Bloqueo de sobrecostes",
   "engagement.gates.3.desc": "El sistema bloquea cualquier sobrecoste: es imposible firmar un compromiso que supere el presupuesto asignado a la fase.",
   "engagement.result.title": "El capital protegido donde más importa",
-  "engagement.result.desc": "No se compromete ningún gasto adicional hasta eliminar los riesgos de la fase anterior. Su capital está protegido en cada paso."
+  "engagement.result.desc": "No se compromete ningún gasto adicional hasta eliminar los riesgos de la fase anterior. Su capital está protegido en cada paso.",
+  "tarifs.title": "Tarifas BeForBuild: software para promotores inmobiliarios a un precio justo",
+  "tarifs.meta_desc": "Tarifas BeForBuild: suscripción por proyecto en estudio, sin compromiso. Oferta de descubrimiento 1 € por 7 días, luego Solo, Team y Pro desde 29 € IVA incluido / mes por proyecto. Precio con IVA, cancelación en cualquier momento.",
+  "tarifs.intro": "Una suscripción <strong>por proyecto en estudio</strong>, pensada para promotores de menos de 50 empleados. Sin compromiso, cancele en cualquier momento. Más allá de 5 proyectos activos, descuento automático de hasta -50 %.",
+  "tarifs.faq_title": "Preguntas frecuentes · Tarifas",
+  "tarifs.faqs.0.0": "¿Cuánto cuesta BeForBuild?",
+  "tarifs.faqs.0.1": "BeForBuild cobra una suscripción <strong>por proyecto en estudio</strong>. Oferta de descubrimiento: 1 € por 7 días de acceso completo. Después: Solo desde 29 € / mes, Team 69 € / mes, Pro 199 € / mes, por proyecto, IVA incluido. Sin compromiso, cancelación en cualquier momento.",
+  "tarifs.faqs.1.0": "¿El precio es por usuario?",
+  "tarifs.faqs.1.1": "No, la suscripción es <strong>por proyecto activo en estudio</strong>, no por usuario. Todo el equipo y los intervinientes externos (solo lectura) usan la plataforma en el mismo proyecto sin coste adicional.",
+  "tarifs.faqs.2.0": "¿Hay descuento por el plan anual?",
+  "tarifs.faqs.2.1": "Sí, la facturación anual aplica un <strong>-15 %</strong> sobre el precio mensual. Más allá de 5 proyectos activos, se aplica un descuento automático de hasta -50 %.",
+  "tarifs.faqs.3.0": "¿El IVA está incluido?",
+  "tarifs.faqs.3.1": "Los precios mostrados son <strong>con IVA incluido</strong> (IVA francés del 20 %). El pago se realiza de forma segura a través de Stripe.",
+  "tarifs.faqs.4.0": "¿Qué ocurre más allá de los límites?",
+  "tarifs.faqs.4.1": "Cada plan incluye límites mensuales (consultas IA, firmas). Más allá, hay <strong>paquetes puntuales</strong> (firmas, consultas IA) disponibles bajo demanda.",
+  "tarifs.faqs.5.0": "¿Puedo cancelar en cualquier momento?",
+  "tarifs.faqs.5.1": "Sí, la suscripción es <strong>sin compromiso</strong>. Puede cancelar en cualquier momento, con un clic, antes del final del período."
 }
