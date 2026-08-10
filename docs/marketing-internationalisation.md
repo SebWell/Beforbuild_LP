@@ -72,13 +72,31 @@ avec les arguments de vente et les emplacements marketing correspondants.
 | **Upload ZIP avec préservation de la structure** + OCR par fichier | `products.documents` (features[3]) |
 | **Types de documents personnalisables** + métadonnées | `products.documents` (features[5]) |
 
+### Module COMMERCIAL — ventes & CRM acquéreurs
+
+| Argument de vente | Emplacement marketing |
+|---|---|
+| **Grille de prix dynamique** : prix/m², TVA automatique, statuts des lots, verrouillage par engagement | `products.commercial` (features[0]) |
+| **Contrat de réservation VEFA généré** depuis la réservation : pré-rempli (lot, acquéreur, prix, dépôt de garantie, conditions suspensives, rétractation), signataires acquéreur + développeur, **envoyé en signature électronique** (Documenso/Yousign) | (nouveau — `sales_cpi`) |
+| **Suivi des réservations** : dates, dépôt de garantie, conditions de prêt, lien vers le contrat | `products.commercial` (features[1]) |
+| **CRM acquéreurs** : contacts, actions, historique | `products.commercial` (features[2]) |
+| **Mandats commerciaux** (agents, commissions) | `products.commercial` |
+| **Connexion Bilan** : ventes → recettes du bilan en temps réel | `products.commercial` |
+
+### Plateforme — API & connectivité
+
+| Argument de vente | Emplacement marketing |
+|---|---|
+| **Serveur MCP** : vos agents IA (ChatGPT, Claude, Copilot…) se connectent à `api.beforbuild.com/mcp` pour interroger et piloter vos projets avec votre JWT (tier gate + rate limit) | `home_sections.api.cards[1]` |
+| **API REST complète** : projets, bilans, contrats, documents, grille de prix via proxy PostgREST + endpoint `/v1/data` | `home_sections.api.cards[0]` |
+| **Documentation API + MCP** intégrée dans l'application | `home_sections.api.docs_note` |
+
 ---
 
 ## 2. Ce qui reste ABSENT (à ne PAS vendre, à retirer ou nuancer)
 
 | Fonctionnalité | Statut réel | Action marketing |
 |---|---|---|
-| Serveur **MCP** (« ChatGPT, Claude, Copilot pilotent BeForBuild ») | **Absent** (aucun `/mcp`) | Retirer → remplacer par « API REST complète + endpoint données » |
 | **Import MS Project / Excel** (Planning) | Absent | Retirer la FAQ / la promesse |
 | Formats **Word/Excel/DWG/IFC lus par OCR** | Stockés mais non lus (OCR = PDF + images) | Retirer DWG/IFC de la FAQ ; nuancer pour Office |
 | **Recherche en langage naturel « instantanée »** (page Documents) | Recherche = filtre sur nom de fichier ; sémantique via chat IA | Nuancer |
@@ -86,18 +104,25 @@ avec les arguments de vente et les emplacements marketing correspondants.
 | **Template CCAP** | Absent (CCTP/DPGF en annexes uniquement) | Retirer CCAP de la liste |
 | **Partage planning aux intervenants** | Planning lecture seule des phases contrat ; pas de Gantt partagé | Nuancer « synchronisation intervenants » |
 | **Conversations par document** (threads) | Chat scoped projet, pas par document | Retirer si annoncé |
-| **Bugs commerciaux** (acte authentique, documents commerciaux générés, simus acquéreurs, historisation prix, délai moyen) | **Module Commercial en cours** — voir §3 | En attente : ne pas retirer tant que le module n'est pas finalisé |
+| **Acte authentique / notaire / « acté »** (Commercial) | Hors périmètre — la vente s'arrête à la signature du contrat de réservation | **Retirer** « de la pré-réservation à l'acte authentique » / « acte notarié » |
+| **Simulateur financier acquéreur** (PTZ, mensualités, frais de notaire) | Hors périmètre | **Retirer** « simulations financières acquéreurs » (PTZ, frais de notaire) |
 
 ---
 
-## 3. Module COMMERCIAL — en cours de finalisation (2026-08-10)
+## 3. Module COMMERCIAL — état (2026-08-10)
 
-Le module Commercial est **en cours de traitement** (bugs de données + M1 historisation prix + M3 alertes
-réservations + M7 délai moyen de vente + UI mandats/fiche contact). Une fois finalisé :
-- Mettre à jour la grille des arguments de vente Commercial (grille de prix, réservations, CRM, mandats).
-- Mettre à jour la section §2 si des fonctionnalités autrefois absentes deviennent réelles.
+Le module Commercial a progressé. **Ce qui est livré et vérifié :**
+- **M1** — historisation des prix (`commercial.price_history` + trigger)
+- **M3** — alertes échéances réservations (rétractation J-3, signature J-7/J-1)
+- **M4** — **contrat de réservation VEFA généré** (template `sales_cpi` + RPC `create_sales_reservation_contract` + bouton dans Réservations, signé électroniquement)
+- **M7** — délai moyen de vente (dashboard)
+- Bugs de données corrigés (mismatch colonnes EN/FR, triggers FR→EN)
 
-**Ne pas retirer du marketing les fonctionnalités Commercial tant que le module n'est pas terminé.**
+**Ce qui reste en cours** : UI mandats par lot (M9), CRM enrichi (M6), remises dans la grille (M8).
+
+**Ce qui sort du périmètre** (décision produit — retirer du marketing) : **M2** acte authentique/notaire, **M5** simulateur financier acquéreur (PTZ, mensualités, frais de notaire).
+
+Une fois M6/M8/M9 finalisés : compléter la grille §1 Commercial et réviser §2 si besoin.
 
 ---
 
