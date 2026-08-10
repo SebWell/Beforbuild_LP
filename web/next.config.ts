@@ -31,6 +31,8 @@ function redirects() {
     out.push(
       { source: `${prefix}/modules/foncier.html`, destination: home, permanent: true },
       { source: `${prefix}/modules/foncier`, destination: home, permanent: true },
+      // URLs propres (sans .html) → 301 vers la version .html (évite les doublons)
+      { source: `${prefix}/modules/:slug([^/.]+)`, destination: `${prefix}/modules/:slug.html`, permanent: true },
     );
   }
   out.push({
