@@ -9,17 +9,17 @@ import { BlurredText } from "./BlurredText";
 // + DepensesSection snippet (category rows)
 
 const KPI_MINIS = [
-  { label: "Marge % PR", value: "22,5%", blur: true },
-  { label: "Engagement", value: "54%" },
-  { label: "Commercialisation", value: "68%" },
-  { label: "PV/m² SU", value: "•••• €" },
+  { label: "Margin % PR", value: "22.5%", blur: true },
+  { label: "Commitment", value: "54%" },
+  { label: "Sales rate", value: "68%" },
+  { label: "SP/m² price", value: "€••••" },
 ];
 
 const DEPENSES_CATEGORIES = [
-  { nom: "Terrain & foncier", prevu: "1 200 000 €", engage: "1 200 000 €" },
-  { nom: "Travaux", prevu: "2 100 000 €", engage: "680 000 €" },
-  { nom: "Honoraires techniques", prevu: "420 000 €", engage: "185 000 €" },
-  { nom: "Frais financiers", prevu: "240 000 €", engage: "75 000 €" },
+  { nom: "Land & acquisition", prevu: "€1,200,000", engage: "€1,200,000" },
+  { nom: "Works", prevu: "€2,100,000", engage: "€680,000" },
+  { nom: "Technical fees", prevu: "€420,000", engage: "€185,000" },
+  { nom: "Financial costs", prevu: "€240,000", engage: "€75,000" },
 ];
 
 export const MockupBilan2: React.FC = () => {
@@ -31,25 +31,25 @@ export const MockupBilan2: React.FC = () => {
       <div style={{ backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)", opacity: fadeIn(frame, 3, 12) }}>
         {/* Header */}
         <div style={{ padding: "12px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 8 }}>
-          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Marge et Rentabilité</span>
+          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Margin & Profitability</span>
         </div>
 
         {/* 3-column equation: CA − PR = Marge */}
         <div style={{ margin: "16px 20px", padding: 16, borderRadius: 8, backgroundColor: COLORS.bgSoft, display: "flex", alignItems: "center", justifyContent: "center", gap: 20 }}>
           <div style={{ textAlign: "center" }}>
-            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>CA Total HT</div>
-            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.text }}>4 850 000 €</BlurredText>
+            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>Total revenue excl. VAT</div>
+            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.text }}>€4,850,000</BlurredText>
           </div>
           <span style={{ fontSize: 24, color: COLORS.textMuted }}>−</span>
           <div style={{ textAlign: "center" }}>
-            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>Prix de Revient</div>
-            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.text }}>3 960 000 €</BlurredText>
+            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>Cost price</div>
+            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.text }}>€3,960,000</BlurredText>
           </div>
           <span style={{ fontSize: 24, color: COLORS.textMuted }}>=</span>
           <div style={{ textAlign: "center" }}>
-            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>Marge</div>
-            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.brand }}>890 000 €</BlurredText>
-            <BlurredText style={{ fontSize: 12, color: COLORS.brand, fontWeight: 600, marginTop: 2 }}>18,4% PV</BlurredText>
+            <div style={{ fontSize: 11, color: COLORS.textMuted, marginBottom: 4 }}>Margin</div>
+            <BlurredText style={{ fontSize: 20, fontWeight: 700, color: COLORS.brand }}>€890,000</BlurredText>
+            <BlurredText style={{ fontSize: 12, color: COLORS.brand, fontWeight: 600, marginTop: 2 }}>18.4% SP</BlurredText>
           </div>
         </div>
 
@@ -71,14 +71,14 @@ export const MockupBilan2: React.FC = () => {
       {/* DepensesSection snippet */}
       <div style={{ backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)", opacity: fadeIn(frame, 15, 15) }}>
         <div style={{ padding: "12px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 8 }}>
-          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Dépenses</span>
+          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Expenses</span>
         </div>
 
         {/* Table header */}
         <div style={{ display: "flex", padding: "8px 20px", backgroundColor: COLORS.bgSoft, borderBottom: `1px solid ${COLORS.borderLight}` }}>
-          <span style={{ flex: 2, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Poste</span>
-          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>HT Prévu</span>
-          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Engagé</span>
+          <span style={{ flex: 2, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Item</span>
+          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Planned excl. VAT</span>
+          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Committed</span>
         </div>
 
         {DEPENSES_CATEGORIES.map((cat, i) => {
@@ -100,9 +100,9 @@ export const MockupBilan2: React.FC = () => {
 
         {/* Footer total */}
         <div style={{ display: "flex", padding: "10px 20px", backgroundColor: COLORS.bgSoft }}>
-          <span style={{ flex: 2, fontSize: 14, fontWeight: 700, color: COLORS.text }}>Total Dépenses</span>
-          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>3 960 000 €</BlurredText>
-          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.textSecondary, textAlign: "right" }}>2 140 000 €</BlurredText>
+          <span style={{ flex: 2, fontSize: 14, fontWeight: 700, color: COLORS.text }}>Total Expenses</span>
+          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>€3,960,000</BlurredText>
+          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.textSecondary, textAlign: "right" }}>€2,140,000</BlurredText>
         </div>
       </div>
     </div>

@@ -5,16 +5,16 @@ import { fadeIn, scaleIn, stagger } from "../lib/animations";
 import { BlurredText } from "./BlurredText";
 
 const STATS = [
-  { label: "Lots disponibles", value: "8/24" },
-  { label: "Commercialisation", value: "68%" },
-  { label: "CA réservé", value: "3 240 000 €" },
+  { label: "Available units", value: "8/24" },
+  { label: "Sales rate", value: "68%" },
+  { label: "Reserved revenue", value: "€3,240,000" },
 ];
 
 const LOTS = [
-  { lot: "A01", type: "T2", surface: "42 m²", price: "185 000 €", pvm: "4 405 €", statut: "Réservé", green: true },
-  { lot: "A02", type: "T3", surface: "65 m²", price: "245 000 €", pvm: "3 769 €", statut: "Disponible", green: false },
-  { lot: "A03", type: "T4", surface: "82 m²", price: "320 000 €", pvm: "3 902 €", statut: "Acté", green: true },
-  { lot: "B01", type: "T2", surface: "44 m²", price: "192 000 €", pvm: "4 364 €", statut: "Réservé", green: true },
+  { lot: "A01", type: "T2", surface: "42 m²", price: "€185,000", pvm: "€4,405", statut: "Reserved", green: true },
+  { lot: "A02", type: "T3", surface: "65 m²", price: "€245,000", pvm: "€3,769", statut: "Available", green: false },
+  { lot: "A03", type: "T4", surface: "82 m²", price: "€320,000", pvm: "€3,902", statut: "Confirmed", green: true },
+  { lot: "B01", type: "T2", surface: "44 m²", price: "€192,000", pvm: "€4,364", statut: "Reserved", green: true },
 ];
 
 export const MockupCommercial: React.FC = () => {
@@ -37,7 +37,7 @@ export const MockupCommercial: React.FC = () => {
           return (
             <div key={i} style={{ flex: 1, opacity, transform: `scale(${scale})`, backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, padding: "16px 18px", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" }}>
               <div style={{ fontSize: 12, color: COLORS.textMuted, fontWeight: 500, marginBottom: 6 }}>{stat.label}</div>
-              <div style={{ fontSize: 22, fontWeight: 700, color: COLORS.text }}>{stat.label === "CA réservé" ? <BlurredText>{stat.value}</BlurredText> : stat.value}</div>
+              <div style={{ fontSize: 22, fontWeight: 700, color: COLORS.text }}>{stat.label === "Reserved revenue" ? <BlurredText>{stat.value}</BlurredText> : stat.value}</div>
             </div>
           );
         })}
@@ -47,9 +47,9 @@ export const MockupCommercial: React.FC = () => {
       <div style={{ backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" }}>
         {/* Header */}
         <div style={{ padding: "14px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <span style={{ fontSize: 18, fontWeight: 700, color: COLORS.text }}>Grille de prix</span>
+          <span style={{ fontSize: 18, fontWeight: 700, color: COLORS.text }}>Price grid</span>
           <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <span style={{ fontSize: 13, color: COLORS.textMuted }}>Commercialisation</span>
+            <span style={{ fontSize: 13, color: COLORS.textMuted }}>Sales rate</span>
             <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.brand }}>{Math.round(progressValue)}%</span>
           </div>
         </div>
@@ -63,7 +63,7 @@ export const MockupCommercial: React.FC = () => {
 
         {/* Table header */}
         <div style={{ display: "flex", padding: "8px 20px", backgroundColor: COLORS.bgSoft, borderTop: `1px solid ${COLORS.borderLight}`, borderBottom: `1px solid ${COLORS.borderLight}` }}>
-          {["Lot", "Type", "Surface", "Prix", "€/m²", "Statut"].map((h, i) => (
+          {["Unit", "Type", "Surface", "Price", "€/m²", "Status"].map((h, i) => (
             <span key={i} style={{ flex: i === 3 ? 1.3 : 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textTransform: "uppercase", letterSpacing: 0.3 }}>{h}</span>
           ))}
         </div>

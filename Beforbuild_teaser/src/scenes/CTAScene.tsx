@@ -49,9 +49,9 @@ export const CTAScene: React.FC = () => {
           lineHeight: 1.3,
         }}
       >
-        Tout ce dont un promoteur a besoin.
+        Everything a developer needs.
         <br />
-        <span style={{ color: COLORS.brand }}>En une seule plateforme.</span>
+        <span style={{ color: COLORS.brand }}>One single platform.</span>
       </div>
 
       {/* URL button */}
@@ -80,7 +80,7 @@ export const CTAScene: React.FC = () => {
           fontWeight: 400,
         }}
       >
-        6 modules · 1 plateforme · 0 Excel
+        5 modules · 1 platform · 0 Excel
       </div>
     </AbsoluteFill>
   );

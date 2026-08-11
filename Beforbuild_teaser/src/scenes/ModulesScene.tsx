@@ -1,22 +1,21 @@
 import React from "react";
 import {
   AbsoluteFill,
+  Audio,
   Img,
   Sequence,
+  staticFile,
   useCurrentFrame,
   useVideoConfig,
   interpolate,
 } from "remotion";
-import { staticFile } from "remotion";
-import { COLORS, MODULES, MODULE_SLIDE_DURATION } from "../lib/constants";
+import { COLORS, MODULES, SCENE_DURATIONS } from "../lib/constants";
 import { fadeIn, scaleIn, slideUp, slideRight } from "../lib/animations";
-import { MockupFoncier } from "../components/MockupFoncier";
 import { MockupBilan } from "../components/MockupBilan";
 import { MockupContrats } from "../components/MockupContrats";
 import { MockupPlanning } from "../components/MockupPlanning";
 import { MockupDocuments } from "../components/MockupDocuments";
 import { MockupCommercial } from "../components/MockupCommercial";
-import { MockupFoncier2 } from "../components/MockupFoncier2";
 import { MockupBilan2 } from "../components/MockupBilan2";
 import { MockupContrats2 } from "../components/MockupContrats2";
 import { MockupPlanning2 } from "../components/MockupPlanning2";
@@ -24,7 +23,6 @@ import { MockupDocuments2 } from "../components/MockupDocuments2";
 import { MockupCommercial2 } from "../components/MockupCommercial2";
 
 const MOCKUP1: Record<string, React.FC> = {
-  Foncier: MockupFoncier,
   Bilan: MockupBilan,
   Contrats: MockupContrats,
   Planning: MockupPlanning,
@@ -33,7 +31,6 @@ const MOCKUP1: Record<string, React.FC> = {
 };
 
 const MOCKUP2: Record<string, React.FC> = {
-  Foncier: MockupFoncier2,
   Bilan: MockupBilan2,
   Contrats: MockupContrats2,
   Planning: MockupPlanning2,
@@ -42,48 +39,40 @@ const MOCKUP2: Record<string, React.FC> = {
 };
 
 const BULLET_POINTS: Record<string, string[]> = {
-  Foncier: [
-    "Carte cadastrale interactive (IGN)",
-    "Enrichissement automatique (DVF, PLU, économie)",
-    "Suivi des conditions suspensives",
-    "Lettres d'intention & compromis",
-  ],
   Bilan: [
-    "Bilan promoteur normé par phase MOP",
-    "Calcul automatique CA / dépenses / marge",
-    "Trésorerie prévisionnelle mensuelle",
-    "Simulations & scénarios financiers",
+    "Standardized developer profit plan",
+    "Automatic revenue, expenses & margin",
+    "Monthly cash-flow forecast",
+    "Financial simulations & scenarios",
   ],
   Contrats: [
-    "Cycle complet du template à la signature",
-    "Phases de mission MOE (ESQ → AOR)",
-    "Signatures électroniques dans tous vos process",
-    "Synchronisation avec le Planning",
+    "Full lifecycle from template to signature",
+    "Contract amendments & service orders",
+    "Electronic signatures everywhere",
+    "Synchronized with the planning",
   ],
   Planning: [
-    "Gantt interactif avec dépendances",
-    "Jalons & détection automatique de retard",
-    "Matrice missions par intervenant",
-    "Templates de planning réutilisables",
+    "Interactive Gantt chart with dependencies",
+    "Milestones & automatic delay detection",
+    "Task matrix per stakeholder",
+    "Reusable planning templates",
   ],
   Documents: [
-    "Upload drag & drop (PDF, DWG, ZIP)",
-    "OCR automatique & indexation IA",
-    "Chat IA contextuel sur vos documents",
-    "4 modes de vue (grille, liste, arbre)",
+    "Drag & drop upload (PDF, DWG, ZIP)",
+    "Automatic OCR & AI indexing",
+    "Contextual AI chat on your documents",
+    "4 views (grid, list, tree)",
   ],
   Commercial: [
-    "Grille de prix lots & annexes",
-    "Pipeline CRM contacts",
-    "Suivi des réservations VEFA",
-    "Mandats & commissions commercialisateurs",
+    "Dynamic unit price grid",
+    "Buyer CRM pipeline",
+    "VEFA reservation tracking",
+    "Sales agent mandates & commissions",
   ],
 };
 
-// Duration per module = 2 × MODULE_SLIDE_DURATION
-const MODULE_DURATION = MODULE_SLIDE_DURATION * 2; // 250 frames
-// Midpoint where mockup transitions
-const MID = MODULE_SLIDE_DURATION; // 125
+const MID = (mod: (typeof MODULES)[number]["name"]) =>
+  Math.floor(SCENE_DURATIONS[mod.toLowerCase() as "bilan"] / 2);
 
 const ModuleScene: React.FC<{
   module: (typeof MODULES)[number];
@@ -95,6 +84,7 @@ const ModuleScene: React.FC<{
   const Mockup1 = MOCKUP1[module.name];
   const Mockup2 = MOCKUP2[module.name];
   const bullets = BULLET_POINTS[module.name];
+  const mid = MID(module.name);
 
   // --- Title animations (appear once, stay) ---
   const labelOpacity = fadeIn(frame, 5, 12);
@@ -107,18 +97,16 @@ const ModuleScene: React.FC<{
   const m1Enter = fadeIn(frame, 6, 20);
   const m1X = slideRight(frame, 6, 50);
   const m1Scale = scaleIn(frame, fps, 6);
-  const m1Exit = interpolate(frame, [MID - 15, MID], [1, 0], {
+  const m1Exit = interpolate(frame, [mid - 15, mid], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   const m1Opacity = m1Enter * m1Exit;
 
   // --- Mockup 2: fade in at midpoint ---
-  const m2Opacity = fadeIn(frame, MID, 20);
-  const m2X = slideRight(frame, MID, 40);
-  const m2Scale = scaleIn(frame, fps, MID);
-
-  // --- Bullet points: start appearing at midpoint ---
+  const m2Opacity = fadeIn(frame, mid, 20);
+  const m2X = slideRight(frame, mid, 40);
+  const m2Scale = scaleIn(frame, fps, mid);
 
   return (
     <AbsoluteFill
@@ -163,7 +151,7 @@ const ModuleScene: React.FC<{
             textTransform: "uppercase",
           }}
         >
-          Module {index + 1}/6
+          Module {index + 1}/5
         </div>
 
         {/* Module name */}
@@ -215,7 +203,7 @@ const ModuleScene: React.FC<{
           }}
         >
           {bullets.map((bullet, i) => {
-            const delay = MID + i * 12 + 5;
+            const delay = mid + i * 10 + 5;
             const opacity = fadeIn(frame, delay, 15);
             const y = slideUp(frame, delay, 15);
 
@@ -291,17 +279,19 @@ const ModuleScene: React.FC<{
 };
 
 export const ModulesScene: React.FC = () => {
+  let offset = 0;
   return (
     <AbsoluteFill>
-      {MODULES.map((module, i) => (
-        <Sequence
-          key={i}
-          from={i * MODULE_DURATION}
-          durationInFrames={MODULE_DURATION}
-        >
-          <ModuleScene module={module} index={i} />
-        </Sequence>
-      ))}
+      {MODULES.map((module, i) => {
+        const from = offset;
+        offset += SCENE_DURATIONS[module.name.toLowerCase() as "bilan"];
+        return (
+          <Sequence key={i} from={from} durationInFrames={SCENE_DURATIONS[module.name.toLowerCase() as "bilan"]}>
+            <ModuleScene module={module} index={i} />
+            <Audio src={staticFile(`voiceover/${module.name.toLowerCase()}.mp3`)} />
+          </Sequence>
+        );
+      })}
     </AbsoluteFill>
   );
 };

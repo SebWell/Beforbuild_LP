@@ -13,45 +13,73 @@ export const COLORS = {
   brandBg: "#F0FBF6",
 };
 
-export const MODULE_SLIDE_DURATION = 125;
+export const FPS = 30;
 
-export const SCENE_DURATIONS = {
-  logoReveal: 60, // 2s
-  hook: 90, // 3s
-  modules: MODULE_SLIDE_DURATION * 12, // 1500 frames = 50s
+// Voix off par scène (durées mesurées en frames @30fps, arrondies au sup).
+export const VOICE_DURATION_FRAMES = {
+  hook: 208, // 6.92s
+  bilan: 304, // 10.12s
+  contrats: 251, // 8.36s
+  planning: 218, // 7.24s
+  documents: 215, // 7.15s
+  commercial: 233, // 7.76s
+  ia: 189, // 6.27s
+  cta: 115, // 3.81s
 } as const;
 
-export const FPS = 30;
+// Marge de respiration après la voix (frames).
+const PAD = 60; // 2s
+const PAD_MODULE = 50; // marge sur les slides modules
+
+// Durée de chaque scène (logo muet + voix + marge).
+export const SCENE_DURATIONS = {
+  logo: 60, // 2s muet
+  hook: VOICE_DURATION_FRAMES.hook + PAD,
+  bilan: VOICE_DURATION_FRAMES.bilan + PAD_MODULE,
+  contrats: VOICE_DURATION_FRAMES.contrats + PAD_MODULE,
+  planning: VOICE_DURATION_FRAMES.planning + PAD_MODULE,
+  documents: VOICE_DURATION_FRAMES.documents + PAD_MODULE,
+  commercial: VOICE_DURATION_FRAMES.commercial + PAD_MODULE,
+  ia: VOICE_DURATION_FRAMES.ia + PAD,
+  cta: VOICE_DURATION_FRAMES.cta + PAD,
+} as const;
+
+export const MODULE_SCENES = ["bilan", "contrats", "planning", "documents", "commercial"] as const;
+
+// Durée totale de la scène modules = somme des 5 modules.
+export const MODULES_TOTAL = MODULE_SCENES.reduce(
+  (sum, m) => sum + SCENE_DURATIONS[m],
+  0,
+);
+
+// Durée d'un slide module = moitié de la scène.
+export const MODULE_SLIDE_DURATION = (mod: (typeof MODULE_SCENES)[number]) =>
+  Math.floor(SCENE_DURATIONS[mod] / 2);
 
 export const MODULES = [
   {
-    name: "Foncier",
-    subtitle: "Prospection & acquisition",
-    subtitle2: "Enrichissement automatique & suivi CS",
-  },
-  {
     name: "Bilan",
-    subtitle: "Suivi financier & simulations",
-    subtitle2: "Trésorerie prévisionnelle & calcul de marge",
+    subtitle: "Financial tracking & simulations",
+    subtitle2: "Standardized profit plan & real-time cash flow",
   },
   {
     name: "Contrats",
-    subtitle: "Gestion contractuelle & signatures",
-    subtitle2: "Phases MOE & signatures électroniques",
+    subtitle: "Contract management & signatures",
+    subtitle2: "Amendments, service orders & e-signatures",
   },
   {
     name: "Planning",
-    subtitle: "Planification Gantt & jalons",
-    subtitle2: "Jalons & matrice des missions",
+    subtitle: "Gantt planning & milestones",
+    subtitle2: "Critical path & proactive alerts",
   },
   {
     name: "Documents",
-    subtitle: "GED intelligente & IA",
-    subtitle2: "OCR automatique & indexation IA",
+    subtitle: "Smart document management & AI",
+    subtitle2: "Automatic OCR & AI indexing",
   },
   {
     name: "Commercial",
-    subtitle: "CRM & réservations VEFA",
-    subtitle2: "Pipeline contacts & suivi réservations",
+    subtitle: "CRM & VEFA reservations",
+    subtitle2: "Dynamic price grid & buyer pipeline",
   },
 ] as const;

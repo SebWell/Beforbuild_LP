@@ -8,11 +8,11 @@ import { BlurredText } from "./BlurredText";
 // Card > Table with code (mono), nom, montant HT, statut badge, chevron
 
 const PHASES = [
-  { code: "ESQ", nom: "Esquisse", montant: "18 500 €", statut: "OF émis", statutColor: COLORS.brand },
-  { code: "APS", nom: "Avant-projet sommaire", montant: "37 000 €", statut: "Rendus validés", statutColor: COLORS.brand },
-  { code: "APD", nom: "Avant-projet définitif", montant: "37 000 €", statut: "En cours", statutColor: COLORS.textSecondary },
-  { code: "PRO", nom: "Projet", montant: "27 750 €", statut: "À venir", statutColor: COLORS.textMuted },
-  { code: "DCE", nom: "Dossier de consultation", montant: "18 500 €", statut: "À venir", statutColor: COLORS.textMuted },
+  { code: "ESQ", nom: "Sketch", montant: "€18,500", statut: "SO issued", statutColor: COLORS.brand },
+  { code: "APS", nom: "Preliminary design", montant: "€37,000", statut: "Deliverables validated", statutColor: COLORS.brand },
+  { code: "APD", nom: "Detailed design", montant: "€37,000", statut: "In progress", statutColor: COLORS.textSecondary },
+  { code: "PRO", nom: "Project", montant: "€27,750", statut: "Upcoming", statutColor: COLORS.textMuted },
+  { code: "DCE", nom: "Tender package", montant: "€18,500", statut: "Upcoming", statutColor: COLORS.textMuted },
 ];
 
 export const MockupContrats2: React.FC = () => {
@@ -24,13 +24,13 @@ export const MockupContrats2: React.FC = () => {
       {/* CardHeader */}
       <div style={{ padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `1px solid ${COLORS.borderLight}` }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Phases de mission</span>
+          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Mission phases</span>
           <span style={{ fontSize: 11, padding: "2px 8px", borderRadius: 100, border: `1px solid ${COLORS.border}`, color: COLORS.textSecondary, display: "flex", alignItems: "center", gap: 4 }}>
             <svg width={11} height={11} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
               <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
             </svg>
-            3 liées au planning
+            3 linked to planning
           </span>
         </div>
       </div>
@@ -38,8 +38,8 @@ export const MockupContrats2: React.FC = () => {
       {/* Table header */}
       <div style={{ display: "flex", padding: "8px 20px", backgroundColor: COLORS.bgSoft, borderBottom: `1px solid ${COLORS.borderLight}` }}>
         <span style={{ flex: 2, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Phase</span>
-        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Montant HT</span>
-        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "center" }}>Statut</span>
+        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Amount excl. VAT</span>
+        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "center" }}>Status</span>
       </div>
 
       {/* Phase rows */}
@@ -77,7 +77,7 @@ export const MockupContrats2: React.FC = () => {
       {/* Footer */}
       <div style={{ display: "flex", padding: "10px 20px", backgroundColor: COLORS.bgSoft }}>
         <span style={{ flex: 2, fontSize: 14, fontWeight: 700, color: COLORS.text }}>Total (5 phases)</span>
-        <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>138 750 €</BlurredText>
+        <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>€138,750</BlurredText>
         <span style={{ flex: 1 }} />
       </div>
     </div>

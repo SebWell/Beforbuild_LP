@@ -4,18 +4,18 @@ import { COLORS } from "../lib/constants";
 import { fadeIn, scaleIn, stagger } from "../lib/animations";
 
 const FOLDERS = [
-  { name: "01 – Études de sol", count: "4 fichiers", isPhase: true },
-  { name: "02 – Permis de construire", count: "8 fichiers", isPhase: false },
+  { name: "01 · Soil studies", count: "4 files", isPhase: true },
+  { name: "02 · Planning permission", count: "8 files", isPhase: false },
 ];
 
 const DOCS = [
-  { name: "Étude G2 – Rapport complet.pdf", size: "4.2 Mo", date: "12 mars" },
-  { name: "Plan masse V3.dwg", size: "8.1 Mo", date: "10 mars" },
+  { name: "G2 soil study · Full report.pdf", size: "4.2 MB", date: "12 Mar" },
+  { name: "Site plan V3.dwg", size: "8.1 MB", date: "10 Mar" },
 ];
 
 const CHAT_MESSAGES = [
-  { role: "user" as const, text: "Résume l'étude de sol G2" },
-  { role: "ai" as const, text: "L'étude G2 révèle un sol argileux en surface (0-3m) avec une couche de calcaire à 4m. Recommandation : fondations profondes sur pieux..." },
+  { role: "user" as const, text: "Summarise the G2 soil study" },
+  { role: "ai" as const, text: "The G2 study shows clay soil near the surface (0-3m) with a limestone layer at 4m. Recommendation: deep foundations on piles..." },
 ];
 
 const FolderIcon: React.FC = () => (
@@ -49,10 +49,10 @@ export const MockupDocuments: React.FC = () => {
       <div style={{ backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" }}>
         {/* Header */}
         <div style={{ display: "flex", padding: "10px 20px", backgroundColor: COLORS.bgSoft, borderBottom: `1px solid ${COLORS.borderLight}` }}>
-          <span style={{ flex: 3, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Nom</span>
-          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "center" }}>IA</span>
+          <span style={{ flex: 3, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Name</span>
+          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "center" }}>AI</span>
           <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Date</span>
-          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Taille</span>
+          <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: "right" }}>Size</span>
         </div>
 
         {/* Folders */}
@@ -69,7 +69,7 @@ export const MockupDocuments: React.FC = () => {
                 <span style={{ fontSize: 15, fontWeight: 500, color: COLORS.text }}>{folder.name}</span>
                 {folder.isPhase && (
                   <span style={{ fontSize: 11, fontWeight: 500, color: COLORS.brand, backgroundColor: `${COLORS.brand}10`, padding: "2px 8px", borderRadius: 4 }}>
-                    Phase en cours
+                    Active phase
                   </span>
                 )}
               </div>
@@ -105,7 +105,7 @@ export const MockupDocuments: React.FC = () => {
       {/* Chat preview */}
       <div style={{ backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)", opacity: fadeIn(frame, 22, 15) }}>
         <div style={{ padding: "10px 18px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 8 }}>
-          <span style={{ fontSize: 15, fontWeight: 700, color: COLORS.text }}>Chat IA</span>
+          <span style={{ fontSize: 15, fontWeight: 700, color: COLORS.text }}>AI chat</span>
         </div>
         <div style={{ padding: "14px 18px", display: "flex", flexDirection: "column", gap: 10 }}>
           {CHAT_MESSAGES.map((msg, i) => {

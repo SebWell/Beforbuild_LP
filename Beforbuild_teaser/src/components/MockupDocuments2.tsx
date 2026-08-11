@@ -7,12 +7,12 @@ import { fadeIn, scaleIn, stagger } from "../lib/animations";
 // Each card: FileText icon in primary/10 bg + name + date + size + OCR status dot
 
 const DOCUMENTS = [
-  { name: "Permis de construire.pdf", date: "12 mars 2026", size: "4.2 Mo", ocr: "completed" },
-  { name: "Étude G2 Rapport.pdf", date: "10 mars 2026", size: "12.8 Mo", ocr: "completed" },
-  { name: "Plan masse V3.dwg", date: "8 mars 2026", size: "8.1 Mo", ocr: "completed" },
-  { name: "CCTP Lot 01.pdf", date: "5 mars 2026", size: "2.4 Mo", ocr: "processing" },
-  { name: "RE2020 Attestation.pdf", date: "1 mars 2026", size: "1.1 Mo", ocr: "completed" },
-  { name: "Photos chantier.zip", date: "28 fév 2026", size: "45 Mo", ocr: "pending" },
+  { name: "Planning permission.pdf", date: "12 Mar 2026", size: "4.2 MB", ocr: "completed" },
+  { name: "G2 soil study.pdf", date: "10 Mar 2026", size: "12.8 MB", ocr: "completed" },
+  { name: "Site plan V3.dwg", date: "8 Mar 2026", size: "8.1 MB", ocr: "completed" },
+  { name: "Technical spec Lot 01.pdf", date: "5 Mar 2026", size: "2.4 MB", ocr: "processing" },
+  { name: "RE2020 certificate.pdf", date: "1 Mar 2026", size: "1.1 MB", ocr: "completed" },
+  { name: "Site photos.zip", date: "28 Feb 2026", size: "45 MB", ocr: "pending" },
 ];
 
 const FileTextIcon: React.FC = () => (

@@ -357,10 +357,10 @@ HOME = {
         {"val": "Signature électronique", "label": "intégrée nativement dans tous vos processus contractuels"},
     ],
     "video": {
-        "src": "/media/teaser.mp4",
-        "captions_src": "/captions-fr.vtt",
-        "captions_lang": "fr",
-        "captions_label": "Français",
+        "src": "/teaser.mp4",
+        "captions_src": "/captions-en.vtt",
+        "captions_lang": "en",
+        "captions_label": "English",
     },
     "painpoints": {
         "title": "Les défis des promoteurs immobiliers",

@@ -7,11 +7,11 @@ import { fadeIn, scaleIn, stagger } from "../lib/animations";
 // Card > Table with nom, type badge (outline), date_prevue, date_reelle, statut badge
 
 const JALONS = [
-  { nom: "Dépôt permis de construire", type: "Réglementaire", date_prevue: "15/03/2026", date_reelle: "15/03/2026", atteint: true, enRetard: false },
-  { nom: "Obtention du permis", type: "Réglementaire", date_prevue: "12/06/2026", date_reelle: "18/06/2026", atteint: true, enRetard: false },
-  { nom: "Démarrage chantier", type: "Démarrage", date_prevue: "01/09/2026", date_reelle: "—", atteint: false, enRetard: false },
-  { nom: "Achèvement gros œuvre", type: "Livrable", date_prevue: "15/03/2027", date_reelle: "—", atteint: false, enRetard: false },
-  { nom: "Livraison lot A", type: "Livrable", date_prevue: "15/07/2027", date_reelle: "—", atteint: false, enRetard: false },
+  { nom: "Planning permission filed", type: "Regulatory", date_prevue: "15/03/2026", date_reelle: "15/03/2026", atteint: true, enRetard: false },
+  { nom: "Permission granted", type: "Regulatory", date_prevue: "12/06/2026", date_reelle: "18/06/2026", atteint: true, enRetard: false },
+  { nom: "Site start", type: "Start", date_prevue: "01/09/2026", date_reelle: "—", atteint: false, enRetard: false },
+  { nom: "Structure complete", type: "Deliverable", date_prevue: "15/03/2027", date_reelle: "—", atteint: false, enRetard: false },
+  { nom: "Lot A delivery", type: "Deliverable", date_prevue: "15/07/2027", date_reelle: "—", atteint: false, enRetard: false },
 ];
 
 export const MockupPlanning2: React.FC = () => {
@@ -22,7 +22,7 @@ export const MockupPlanning2: React.FC = () => {
     <div style={{ width: 780, backgroundColor: COLORS.bgCard, borderRadius: 10, border: `1px solid ${COLORS.border}`, overflow: "hidden", boxShadow: "0 1px 4px rgba(0,0,0,0.04)" }}>
       {/* CardHeader */}
       <div style={{ padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `1px solid ${COLORS.borderLight}` }}>
-        <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Jalons ({JALONS.length})</span>
+        <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Milestones ({JALONS.length})</span>
         <div style={{ display: "flex", gap: 8 }}>
           <span style={{ fontSize: 13, padding: "4px 12px", borderRadius: 6, border: `1px solid ${COLORS.border}`, color: COLORS.textSecondary }}>Type ▾</span>
           <span style={{ fontSize: 13, padding: "4px 12px", borderRadius: 6, border: `1px solid ${COLORS.border}`, color: COLORS.textSecondary }}>Statut ▾</span>
@@ -31,11 +31,11 @@ export const MockupPlanning2: React.FC = () => {
 
       {/* Table header */}
       <div style={{ display: "flex", padding: "8px 20px", backgroundColor: COLORS.bgSoft, borderBottom: `1px solid ${COLORS.borderLight}` }}>
-        <span style={{ flex: 2, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Nom</span>
+        <span style={{ flex: 2, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Name</span>
         <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Type</span>
-        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Date prévue</span>
-        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Date réelle</span>
-        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Statut</span>
+        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Planned date</span>
+        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Actual date</span>
+        <span style={{ flex: 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted }}>Status</span>
       </div>
 
       {/* Jalon rows */}
@@ -49,15 +49,15 @@ export const MockupPlanning2: React.FC = () => {
         let statutBg: string;
         let statutColor: string;
         if (jalon.atteint) {
-          statutLabel = "Atteint";
+          statutLabel = "Reached";
           statutBg = COLORS.bgSoft;
           statutColor = COLORS.textSecondary;
         } else if (jalon.enRetard) {
-          statutLabel = "En retard";
+          statutLabel = "Delayed";
           statutBg = "#FEE2E2";
           statutColor = "#DC2626";
         } else {
-          statutLabel = "À venir";
+          statutLabel = "Upcoming";
           statutBg = "transparent";
           statutColor = COLORS.textMuted;
         }

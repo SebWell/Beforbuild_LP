@@ -5,16 +5,16 @@ import { fadeIn, scaleIn, stagger } from "../lib/animations";
 import { BlurredText } from "./BlurredText";
 
 const KPI_CARDS = [
-  { label: "Chiffre d'affaires", value: "4 850 000 €", subtitle: "24 lots – 1 840 m²" },
-  { label: "Dépenses prévues", value: "3 960 000 €", subtitle: "Engagé: 2 140 000 €", blurSub: true },
-  { label: "Marge", value: "890 000 €", subtitle: "18,4%", highlight: true, blurSub: true },
-  { label: "Commercialisation", value: "68%", subtitle: "16 vendus sur 24 lots" },
+  { label: "Revenue", value: "€4,850,000", subtitle: "24 units · 1,840 m²" },
+  { label: "Budgeted expenses", value: "€3,960,000", subtitle: "Committed: €2,140,000", blurSub: true },
+  { label: "Margin", value: "€890,000", subtitle: "18.4%", highlight: true, blurSub: true },
+  { label: "Sales rate", value: "68%", subtitle: "16 sold of 24 units" },
 ];
 
 const RECETTES_ROWS = [
-  { label: "T2 – 2 pièces", qty: "8", vendus: "6", ht: "1 480 000 €" },
-  { label: "T3 – 3 pièces", qty: "10", vendus: "7", ht: "2 450 000 €" },
-  { label: "T4 – 4 pièces", qty: "6", vendus: "3", ht: "920 000 €" },
+  { label: "T2 · 2-room", qty: "8", sold: "6", ht: "€1,480,000" },
+  { label: "T3 · 3-room", qty: "10", sold: "7", ht: "€2,450,000" },
+  { label: "T4 · 4-room", qty: "6", sold: "3", ht: "€920,000" },
 ];
 
 export const MockupBilan: React.FC = () => {
@@ -69,12 +69,12 @@ export const MockupBilan: React.FC = () => {
         }}
       >
         <div style={{ padding: "12px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 8 }}>
-          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Ventes de lots</span>
+          <span style={{ fontSize: 16, fontWeight: 700, color: COLORS.text }}>Unit sales</span>
         </div>
 
         {/* Table header */}
         <div style={{ display: "flex", padding: "8px 20px", backgroundColor: COLORS.bgSoft }}>
-          {["Catégorie", "Qté", "Vendus", "Total HT"].map((h, i) => (
+          {["Type", "Qty", "Sold", "Total excl. VAT"].map((h, i) => (
             <span key={i} style={{ flex: i === 0 ? 2 : 1, fontSize: 12, fontWeight: 600, color: COLORS.textMuted, textAlign: i === 0 ? "left" : "right" }}>
               {h}
             </span>
@@ -88,16 +88,16 @@ export const MockupBilan: React.FC = () => {
             <div key={i} style={{ display: "flex", padding: "10px 20px 10px 36px", borderTop: `1px solid ${COLORS.borderLight}`, opacity }}>
               <span style={{ flex: 2, fontSize: 14, color: COLORS.textSecondary }}>{row.label}</span>
               <span style={{ flex: 1, fontSize: 14, color: COLORS.textSecondary, textAlign: "right" }}>{row.qty}</span>
-              <span style={{ flex: 1, fontSize: 14, color: COLORS.textSecondary, textAlign: "right" }}>{row.vendus}</span>
+              <span style={{ flex: 1, fontSize: 14, color: COLORS.textSecondary, textAlign: "right" }}>{row.sold}</span>
               <BlurredText style={{ flex: 1, fontSize: 14, color: COLORS.text, fontWeight: 600, textAlign: "right" }}>{row.ht}</BlurredText>
             </div>
           );
         })}
 
         <div style={{ display: "flex", padding: "10px 20px", borderTop: `1px solid ${COLORS.border}`, backgroundColor: COLORS.bgSoft }}>
-          <span style={{ flex: 2, fontSize: 14, fontWeight: 700, color: COLORS.text }}>Total Recettes</span>
+          <span style={{ flex: 2, fontSize: 14, fontWeight: 700, color: COLORS.text }}>Total Revenue</span>
           <span style={{ flex: 1 }} /><span style={{ flex: 1 }} />
-          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>4 850 000 €</BlurredText>
+          <BlurredText style={{ flex: 1, fontSize: 14, fontWeight: 700, color: COLORS.text, textAlign: "right" }}>€4,850,000</BlurredText>
         </div>
       </div>
     </div>

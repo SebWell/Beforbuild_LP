@@ -55,7 +55,7 @@ export const HookScene: React.FC = () => {
             transform: `translateY(${line1Y}px)`,
           }}
         >
-          Gérer une promotion immobilière,
+          Running a property development
         </div>
 
         <div
@@ -68,8 +68,8 @@ export const HookScene: React.FC = () => {
             transform: `translateY(${line2Y}px)`,
           }}
         >
-          c'est gérer{" "}
-          <span style={{ color: COLORS.brand }}>6 métiers à la fois</span>
+          means juggling{" "}
+          <span style={{ color: COLORS.brand }}>five professions at once</span>
         </div>
 
         <div
@@ -82,7 +82,7 @@ export const HookScene: React.FC = () => {
             marginTop: 12,
           }}
         >
-          Foncier · Bilan · Contrats · Planning · Documents · Commercial
+          Bilan · Contrats · Planning · Documents · Commercial
         </div>
       </div>
     </AbsoluteFill>

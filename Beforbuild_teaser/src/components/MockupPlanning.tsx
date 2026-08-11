@@ -4,16 +4,16 @@ import { COLORS } from "../lib/constants";
 import { fadeIn, stagger } from "../lib/animations";
 
 const PHASES = [
-  { name: "Études préalables", type: "ÉTU", duration: "45j", start: 0, width: 22, level: 0 },
-  { name: "Permis de construire", type: "ADM", duration: "90j", start: 12, width: 35, level: 0 },
-  { name: "  Dépôt dossier", type: "ADM", duration: "15j", start: 12, width: 8, level: 1 },
-  { name: "  Instruction", type: "ADM", duration: "60j", start: 20, width: 22, level: 1 },
-  { name: "Gros œuvre", type: "TRV", duration: "120j", start: 42, width: 38, level: 0 },
-  { name: "Second œuvre", type: "TRV", duration: "90j", start: 62, width: 28, level: 0 },
-  { name: "Livraison", type: "LIV", duration: "30j", start: 88, width: 12, level: 0 },
+  { name: "Preliminary studies", type: "STU", duration: "45d", start: 0, width: 22, level: 0 },
+  { name: "Planning permission", type: "ADM", duration: "90d", start: 12, width: 35, level: 0 },
+  { name: "  File submission", type: "ADM", duration: "15d", start: 12, width: 8, level: 1 },
+  { name: "  Review period", type: "ADM", duration: "60d", start: 20, width: 22, level: 1 },
+  { name: "Structure", type: "WRK", duration: "120d", start: 42, width: 38, level: 0 },
+  { name: "Finishes", type: "WRK", duration: "90d", start: 62, width: 28, level: 0 },
+  { name: "Delivery", type: "DEL", duration: "30d", start: 88, width: 12, level: 0 },
 ];
 
-const MONTHS = ["Jan", "Fév", "Mar", "Avr", "Mai", "Jun", "Jul", "Aoû", "Sep", "Oct", "Nov", "Déc"];
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 export const MockupPlanning: React.FC = () => {
   const frame = useCurrentFrame();
@@ -31,8 +31,8 @@ export const MockupPlanning: React.FC = () => {
     >
       {/* Header */}
       <div style={{ padding: "14px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 10 }}>
-        <span style={{ fontSize: 18, fontWeight: 700, color: COLORS.text }}>Planning Gantt</span>
-        <span style={{ fontSize: 14, color: COLORS.textMuted, marginLeft: "auto" }}>Résidence Parc – 2026</span>
+        <span style={{ fontSize: 18, fontWeight: 700, color: COLORS.text }}>Gantt planning</span>
+        <span style={{ fontSize: 14, color: COLORS.textMuted, marginLeft: "auto" }}>Résidence Parc · 2026</span>
       </div>
 
       {/* Month headers */}
