@@ -469,7 +469,7 @@ HOME = {
                 "detail": "paiement unique par projet",
                 "includes": [
                     "Les 5 modules + signature électronique",
-                    "12 000 requêtes IA par mois",
+                    "10 000 requêtes IA par mois",
                     "100 signatures par projet",
                     "Membres internes & externes illimités par projet",
                     "Utilisation illimitée dans le temps",
@@ -487,7 +487,7 @@ HOME = {
                 "detail": "paiement unique par projet",
                 "includes": [
                     "Tout Team, plus :",
-                    "25 000 requêtes IA par mois",
+                    "30 000 requêtes IA par mois",
                     "300 signatures par projet",
                     "Membres internes & externes illimités par projet",
                     "Utilisation illimitée dans le temps",
@@ -528,7 +528,7 @@ HOME = {
             ["Quel est le prix de BeForBuild ?", "BeForBuild facture un <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Team, 4 990 € HT pour le forfait Pro. Une seule fois, pour toute la durée du projet. Sans abonnement récurrent."],
             ["Le prix est-il par utilisateur ?", "Non, le paiement est <strong>par projet</strong>, pas par utilisateur. Toute l'équipe et les intervenants externes sont illimités et inclus dans le prix, sur le même projet."],
             ["Y a-t-il un abonnement mensuel ou annuel ?", "Non. BeForBuild fonctionne désormais en <strong>paiement unique</strong>. Vous payez une fois et l'utilisation de la plateforme sur ce projet est illimitée dans le temps."],
-            ["Quelle est la différence entre Team et Pro ?", "Les deux forfaits incluent les 5 modules, la signature électronique, des membres illimités par projet et le support prioritaire. Ils ne diffèrent que par l'<strong>intensité d'usage de l'IA</strong> : le nombre de requêtes IA <strong>par mois</strong> (12 000 en Team, 25 000 en Pro) et le nombre de signatures par projet (100 en Team, 300 en Pro)."],
+            ["Quelle est la différence entre Team et Pro ?", "Les deux forfaits incluent les 5 modules, la signature électronique, des membres illimités par projet et le support prioritaire. Ils ne diffèrent que par l'<strong>intensité d'usage de l'IA</strong> : le nombre de requêtes IA <strong>par mois</strong> (10 000 en Team, 30 000 en Pro) et le nombre de signatures par projet (100 en Team, 300 en Pro)."],
             ["Les prix sont-ils TTC ?", "Les prix affichés sont <strong>hors taxes</strong> (HT). La TVA française de 20 % s'ajoute au montant."],
             ["Comment activer mon projet ?", "L'inscription en ligne est en cours de refonte. <strong>Demandez une démo</strong> ou contactez-nous pour activer votre projet sur le forfait de votre choix."],
         ],
