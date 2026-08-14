@@ -501,7 +501,7 @@ HOME = {
                 "badge": "Le plus complet",
             },
         ],
-        "disclaimer": "Prix hors taxes par projet (TVA française 20 % en sus). Paiement unique : une fois, pour toute la durée du projet. L'inscription en ligne est en cours de refonte, contactez-nous pour activer votre projet.",
+        "disclaimer": "Vous souhaitez que vos données soient complètement contrôlées et souveraines ? Demandez-nous une solution <strong>autohébergée</strong> : nous mettons en place une solution personnalisée à vos besoins.",
         "custom": {
             "text": "<strong>Plus de 10 projets actifs ou besoin d'un accompagnement dédié ?</strong> Bénéficiez d'un onboarding personnalisé avec notre équipe, adapté à votre organisation.",
             "cta": "Parler à l'équipe",
