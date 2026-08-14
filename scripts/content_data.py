@@ -459,7 +459,7 @@ HOME = {
     },
     "pricing": {
         "header_title": "Tarification logiciel promoteur immobilier",
-        "header_desc": "Un <strong>paiement unique par projet</strong>. Vous payez une fois, vous utilisez la plateforme sans limite : membres internes et externes illimités par projet. Prix hors taxes, TVA en sus.",
+        "header_desc": "Un <strong>paiement unique par projet</strong>. Vous payez une fois, vous utilisez la plateforme sans limite : membres internes et externes illimités par projet. Prix hors taxes, TVA en sus. Dès le premier projet signé, créez vos <strong>études de faisabilité en illimité</strong> (module Bilan seul).",
         "tiers": [
             {
                 "key": "team",
@@ -469,13 +469,14 @@ HOME = {
                 "detail": "paiement unique par projet",
                 "includes": [
                     "Les 5 modules + signature électronique",
+                    "Études de faisabilité illimitées (module Bilan)",
                     "10 000 requêtes IA par mois",
                     "100 signatures par projet",
                     "Membres internes & externes illimités par projet",
                     "Utilisation illimitée dans le temps",
                     "Support prioritaire",
                 ],
-                "highlights": [3, 4],
+                "highlights": [1, 5, 6],
                 "cta": "Demander une démo",
                 "highlighted": False,
             },
@@ -487,13 +488,14 @@ HOME = {
                 "detail": "paiement unique par projet",
                 "includes": [
                     "Tout Team, plus :",
+                    "Études de faisabilité illimitées (module Bilan)",
                     "30 000 requêtes IA par mois",
                     "300 signatures par projet",
                     "Membres internes & externes illimités par projet",
                     "Utilisation illimitée dans le temps",
                     "Support prioritaire",
                 ],
-                "highlights": [3, 4],
+                "highlights": [2, 6, 7],
                 "cta": "Demander une démo",
                 "highlighted": True,
                 "badge": "Le plus complet",
@@ -526,6 +528,7 @@ HOME = {
         "faq_title": "Questions fréquentes · Tarifs",
         "faqs": [
             ["Quel est le prix de BeForBuild ?", "BeForBuild facture un <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Team, 4 990 € HT pour le forfait Pro. Une seule fois, pour toute la durée du projet. Sans abonnement récurrent."],
+            ["Puis-je faire des études de faisabilité avant d'acheter un projet ?", "Oui. Dès le <strong>premier projet signé</strong>, créez vos <strong>études de faisabilité en illimité</strong> avec le module Bilan seul, sans coût supplémentaire. Un promoteur peut ainsi tester des opportunités librement : dès qu'une faisabilité est validée, elle bascule en projet."],
             ["Le prix est-il par utilisateur ?", "Non, le paiement est <strong>par projet</strong>, pas par utilisateur. Toute l'équipe et les intervenants externes sont illimités et inclus dans le prix, sur le même projet."],
             ["Y a-t-il un abonnement mensuel ou annuel ?", "Non. BeForBuild fonctionne désormais en <strong>paiement unique</strong>. Vous payez une fois et l'utilisation de la plateforme sur ce projet est illimitée dans le temps."],
             ["Quelle est la différence entre Team et Pro ?", "Les deux forfaits incluent les 5 modules, la signature électronique, des membres illimités par projet et le support prioritaire. Ils ne diffèrent que par l'<strong>intensité d'usage de l'IA</strong> : le nombre de requêtes IA <strong>par mois</strong> (10 000 en Team, 30 000 en Pro) et le nombre de signatures par projet (100 en Team, 300 en Pro)."],
