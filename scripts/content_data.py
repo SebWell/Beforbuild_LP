@@ -316,12 +316,14 @@ SETTINGS = {
         "cta_outline": "Se connecter",
     },
     "footer": {
-        "text": "BeForBuild | Société en cours d'immatriculation en France",
+        "text": "BeForBuild, nom commercial de MIGNOT Sébastien Cyril Alain, Entrepreneur individuel (micro-entreprise). SIREN 829 062 231.",
         "rights": "© 2025 BeForBuild. Tous droits réservés.",
     },
     "legal": {
-        "editor": "Éditeur du site | BeForBuild · Directeur de la publication : Sébastien Mignot · Contact : contact@beforbuild.com · Société en cours d'immatriculation en France.",
-        "hosting": "Hébergement | Cloudflare Pages · cloudflare.com",
+        "editor": "Éditeur du site : BeForBuild, nom commercial de MIGNOT Sébastien Cyril Alain, Entrepreneur individuel (micro-entreprise). SIREN 829 062 231 · SIRET 829 062 231 00057 · Code APE 6201Z (Programmation, conseil et autres activités informatiques). Siège : Lieu-dit Pelven, 56610 Arradon, France. Contact : contact@beforbuild.com. Directeur de la publication : Sébastien Mignot.",
+        "registration": "Registre National des Entreprises (RNE), immatriculé le 4 mai 2026.",
+        "vat": "Franchise en base de TVA (micro-entreprise). TVA non applicable, article 293 B du CGI.",
+        "hosting": "Hébergement | Cloudflare · cloudflare.com",
         "ip": "L'ensemble des contenus présents sur ce site (textes, images, logos, etc.) sont la propriété exclusive de BeForBuild, sauf mention contraire. Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site est interdite sans autorisation écrite préalable.",
     },
     "company": {

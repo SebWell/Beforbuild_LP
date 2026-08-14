@@ -24,7 +24,15 @@ export const LINKS = {
 
 export const COMPANY = {
   brand: "BeForBuild",
-  status: "Société en cours d'immatriculation en France",
+  legalName: "MIGNOT Sébastien Cyril Alain",
+  form: "Entrepreneur individuel (micro-entreprise)",
+  siren: "829 062 231",
+  siret: "829 062 231 00057",
+  ape: "6201Z",
+  apeLabel: "Programmation, conseil et autres activités informatiques",
+  address: "Lieu-dit Pelven, 56610 Arradon, France",
+  rneDate: "4 mai 2026",
+  tva: "Franchise en base de TVA (micro-entreprise). TVA non applicable, article 293 B du CGI.",
   email: "contact@beforbuild.com",
   founder: "Sébastien Mignot",
   founderYears: 17,

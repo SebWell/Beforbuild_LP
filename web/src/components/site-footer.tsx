@@ -11,7 +11,7 @@ export function SiteFooter({
   lang,
 }: {
   footer: { text: string; rights: string };
-  legal: { editor: string; hosting: string; ip: string };
+  legal: { editor: string; hosting: string; ip: string; registration?: string; vat?: string };
   rights: string;
   legalToggle: string;
   lang: string;
@@ -29,6 +29,16 @@ export function SiteFooter({
               <p style={{ margin: "0 0 12px" }}>
                 <strong style={{ color: "var(--accent-fg)" }}>Éditeur du site</strong> | {legal.editor}
               </p>
+              {legal.registration ? (
+                <p style={{ margin: "0 0 12px" }}>
+                  <strong style={{ color: "var(--accent-fg)" }}>Immatriculation</strong> | {legal.registration}
+                </p>
+              ) : null}
+              {legal.vat ? (
+                <p style={{ margin: "0 0 12px" }}>
+                  <strong style={{ color: "var(--accent-fg)" }}>TVA</strong> | {legal.vat}
+                </p>
+              ) : null}
               <p style={{ margin: "0 0 12px" }}>
                 <strong style={{ color: "var(--accent-fg)" }}>Hébergement</strong> | {legal.hosting}
               </p>
