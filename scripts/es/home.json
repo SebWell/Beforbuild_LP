@@ -100,7 +100,7 @@
   "faq.items.4.q": "¿Están seguros mis datos?",
   "faq.items.4.a": "Sí. Servidores alojados en Europa, base de datos PostgreSQL con aislamiento por usuario (Row Level Security), cifrado HTTPS y cabeceras de seguridad estrictas. Cada promotor solo accede a sus propios datos. Sus datos siguen siendo suyos.",
   "faq.items.5.q": "¿Puedo usar un solo módulo?",
-  "faq.items.5.a": "Sí. Los 5 módulos están todos incluidos en la suscripción, pero puede usar solo los que necesite. Comparten la misma base de proyectos, por lo que los datos fluyen de forma natural entre ellos cuando los activa.",
+  "faq.items.5.a": "Sí. Los 5 módulos están todos incluidos en el plan, pero puede usar solo los que necesite. Comparten la misma base de proyectos, por lo que los datos fluyen de forma natural entre ellos cuando los activa.",
   "faq.items.6.q": "¿Sustituye a Excel?",
   "faq.items.6.a": "Sí, módulo a módulo. Su cuenta de resultados Excel se convierte en el módulo <strong>Bilan</strong> con fórmulas automáticas y tesorería en tiempo real. Su seguimiento de contratos se convierte en el módulo <strong>Contrats</strong> con alertas y firmas. Su tabla de precios Excel se convierte en el módulo <strong>Commercial</strong> con CRM de compradores. Migre a su ritmo, un módulo a la vez.",
   "contact.title": "Únase a los promotores que digitalizan sus operaciones",

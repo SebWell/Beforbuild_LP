@@ -100,7 +100,7 @@
   "faq.items.4.q": "Is my data secure?",
   "faq.items.4.a": "Yes. Servers hosted in Europe, PostgreSQL database with per-user isolation (Row Level Security), HTTPS encryption and strict security headers. Each developer only accesses their own data. Your data stays yours.",
   "faq.items.5.q": "Can I use just one module?",
-  "faq.items.5.a": "Yes. All 5 modules are included in the subscription, but you can use only the ones you need. They share the same project base, so data flows naturally between them when you enable them.",
+  "faq.items.5.a": "Yes. All 5 modules are included in the plan, but you can use only the ones you need. They share the same project base, so data flows naturally between them when you enable them.",
   "faq.items.6.q": "Does it replace Excel?",
   "faq.items.6.a": "Yes, module by module. Your Excel profit plan becomes the <strong>Bilan</strong> module with automatic formulas and real-time cash flow. Your contract tracking becomes the <strong>Contrats</strong> module with alerts and signatures. Your Excel price grid becomes the <strong>Commercial</strong> module with a buyer CRM. Migrate at your own pace, one module at a time.",
   "contact.title": "Join the developers digitalising their projects",

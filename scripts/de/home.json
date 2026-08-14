@@ -100,7 +100,7 @@
   "faq.items.4.q": "Sind meine Daten sicher?",
   "faq.items.4.a": "Ja. Server in Europa gehostet, PostgreSQL-Datenbank mit Benutzer-Isolation (Row Level Security), HTTPS-Verschlüsselung und strenge Sicherheits-Header. Jeder Bauträger hat nur Zugriff auf seine eigenen Daten. Ihre Daten bleiben Ihre.",
   "faq.items.5.q": "Kann ich nur ein Modul nutzen?",
-  "faq.items.5.a": "Ja. Alle 5 Module sind im Abonnement enthalten, aber Sie können nur die verwenden, die Sie brauchen. Sie teilen dieselbe Projektbasis, sodass die Daten natürlich zwischen ihnen fließen, wenn Sie sie aktivieren.",
+  "faq.items.5.a": "Ja. Alle 5 Module sind im Plan enthalten, aber Sie können nur die verwenden, die Sie brauchen. Sie teilen dieselbe Projektbasis, sodass die Daten natürlich zwischen ihnen fließen, wenn Sie sie aktivieren.",
   "faq.items.6.q": "Ersetzt es Excel?",
   "faq.items.6.a": "Ja, Modul für Modul. Ihre Excel-Bilanz wird zum Modul <strong>Bilan</strong> mit automatischen Formeln und Echtzeit-Liquidität. Ihr Vertrags-Tracking wird zum Modul <strong>Contrats</strong> mit Warnungen und Signaturen. Ihre Excel-Preistabelle wird zum Modul <strong>Commercial</strong> mit Käufer-CRM. Migrieren Sie in Ihrem Tempo, ein Modul nach dem anderen.",
   "contact.title": "Schließen Sie sich den Bauträgern an, die ihre Projekte digitalisieren",

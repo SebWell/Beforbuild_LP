@@ -100,7 +100,7 @@
   "faq.items.4.q": "Zijn mijn gegevens veilig?",
   "faq.items.4.a": "Ja. Servers gehost in Europa, PostgreSQL-database met isolatie per gebruiker (Row Level Security), HTTPS-versleuteling en strikte beveiligingsheaders. Elke ontwikkelaar heeft alleen toegang tot zijn eigen gegevens. Uw gegevens blijven van u.",
   "faq.items.5.q": "Kan ik slechts één module gebruiken?",
-  "faq.items.5.a": "Ja. Alle 5 modules zijn inbegrepen in het abonnement, maar u kunt alleen de modules gebruiken die u nodig hebt. Ze delen dezelfde projectbasis, waardoor de gegevens vanzelf tussen hen stromen wanneer u ze activeert.",
+  "faq.items.5.a": "Ja. Alle 5 modules zijn inbegrepen in het plan, maar u kunt alleen de modules gebruiken die u nodig hebt. Ze delen dezelfde projectbasis, waardoor de gegevens vanzelf tussen hen stromen wanneer u ze activeert.",
   "faq.items.6.q": "Vervangt het Excel?",
   "faq.items.6.a": "Ja, module per module. Uw Excel-begroting wordt de module <strong>Bilan</strong> met automatische formules en realtime cashflow. Uw contractbeheer wordt de module <strong>Contrats</strong> met waarschuwingen en handtekeningen. Uw Excel-prijstabel wordt de module <strong>Commercial</strong> met kopers-CRM. Migreer op uw tempo, één module tegelijk.",
   "contact.title": "Sluit u aan bij de ontwikkelaars die hun projecten digitaliseren",
