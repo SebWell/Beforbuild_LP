@@ -82,7 +82,10 @@ export function PricingSection({
           })}
         </div>
 
-        <p className="pricing-disclaimer">{pricing.disclaimer}</p>
+        <p
+          className="pricing-disclaimer"
+          dangerouslySetInnerHTML={{ __html: pricing.disclaimer }}
+        />
 
         <div className="pricing-custom">
           <p

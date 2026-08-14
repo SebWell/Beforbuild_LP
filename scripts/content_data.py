@@ -501,7 +501,7 @@ HOME = {
                 "badge": "Le plus complet",
             },
         ],
-        "disclaimer": "Vous souhaitez que vos données soient complètement contrôlées et souveraines ? Demandez-nous une solution autohébergée : nous mettons en place une solution personnalisée à vos besoins.",
+        "disclaimer": "Vous souhaitez que vos données soient complètement contrôlées et souveraines ? <strong>Demandez-nous une solution autohébergée</strong> : nous mettons en place une solution personnalisée à vos besoins.",
         "custom": {
             "text": "<strong>Plus de 10 projets actifs ou besoin d'un accompagnement dédié ?</strong> Bénéficiez d'un onboarding personnalisé avec notre équipe, adapté à votre organisation.",
             "cta": "Parler à l'équipe",
