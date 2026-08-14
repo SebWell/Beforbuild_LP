@@ -183,5 +183,6 @@
   "tarifs.faqs.4.1": "Die angezeigten Preise sind <strong>zzgl. MwSt.</strong>. Die französische MwSt. von 20 % wird hinzugerechnet.",
   "tarifs.faqs.5.0": "Wie aktiviere ich mein Projekt?",
   "tarifs.faqs.5.1": "Die Online-Registrierung wird überarbeitet. <strong>Fragen Sie eine Demo an</strong> oder kontaktieren Sie uns, um Ihr Projekt auf dem Plan Ihrer Wahl zu aktivieren.",
-  "pricing.tiers.1.includes.5": "Vorrangiger Support"
+  "pricing.tiers.1.includes.5": "Vorrangiger Support",
+  "pricing.tiers.0.includes.5": "Vorrangiger Support"
 }

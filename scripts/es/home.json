@@ -183,5 +183,6 @@
   "tarifs.faqs.4.1": "Los precios mostrados son <strong>sin IVA</strong>. Se añade el IVA francés del 20 % al importe.",
   "tarifs.faqs.5.0": "¿Cómo activo mi proyecto?",
   "tarifs.faqs.5.1": "El registro en línea está en remodelación. <strong>Solicite una demo</strong> o contáctenos para activar su proyecto en el plan que elija.",
-  "pricing.tiers.1.includes.5": "Soporte prioritario"
+  "pricing.tiers.1.includes.5": "Soporte prioritario",
+  "pricing.tiers.0.includes.5": "Soporte prioritario"
 }

@@ -473,6 +473,7 @@ HOME = {
                     "100 signatures par projet",
                     "Membres internes & externes illimités par projet",
                     "Utilisation illimitée dans le temps",
+                    "Support prioritaire",
                 ],
                 "highlights": [3, 4],
                 "cta": "Demander une démo",

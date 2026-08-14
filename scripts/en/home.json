@@ -183,5 +183,6 @@
   "tarifs.faqs.4.1": "Displayed prices are <strong>excl. VAT</strong>. French VAT of 20% is added to the amount.",
   "tarifs.faqs.5.0": "How do I activate my project?",
   "tarifs.faqs.5.1": "Online sign-up is being redesigned. <strong>Request a demo</strong> or contact us to activate your project on the plan of your choice.",
-  "pricing.tiers.1.includes.5": "Priority support"
+  "pricing.tiers.1.includes.5": "Priority support",
+  "pricing.tiers.0.includes.5": "Priority support"
 }

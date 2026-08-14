@@ -183,5 +183,6 @@
   "tarifs.faqs.4.1": "I prezzi mostrati sono <strong>IVA esclusa</strong>. Si aggiunge l'IVA francese del 20 % all'importo.",
   "tarifs.faqs.5.0": "Come attivo il mio progetto?",
   "tarifs.faqs.5.1": "La registrazione online è in rifacimento. <strong>Richiedete una demo</strong> o contattateci per attivare il vostro progetto sul piano scelto.",
-  "pricing.tiers.1.includes.5": "Supporto prioritario"
+  "pricing.tiers.1.includes.5": "Supporto prioritario",
+  "pricing.tiers.0.includes.5": "Supporto prioritario"
 }
