@@ -37,7 +37,7 @@ export async function LandingSlugPage({
           "@type": "Offer",
           priceCurrency: "EUR",
           description: dict.module_offer_desc,
-          url: `${LINKS.site}/#pricing`,
+          url: `${LINKS.site}/tarifs`,
         },
       },
       {

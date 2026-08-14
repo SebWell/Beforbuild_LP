@@ -1,19 +1,25 @@
 export const SITE_URL = "https://beforbuild.com";
 
+// L'inscription / paiement en ligne (Stripe) est temporairement désactivée.
+// Les CTA d'inscription et de forfait renvoient vers la démo (cal), en attendant
+// la refonte du tunnel de paiement. `register*` pointe tous vers le calendrier.
+const CAL_DEMO = "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com";
+const CAL_DEMO_EN = "https://cal.com/sebastien-mignot/discovery-appointment-with-beforbuild.com";
+
 export const LINKS = {
   site: "https://beforbuild.com",
   app: "https://app.beforbuild.com",
-  register: "https://app.beforbuild.com/register",
-  cal: "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
-  calEn: "https://cal.com/sebastien-mignot/discovery-appointment-with-beforbuild.com",
+  register: CAL_DEMO,
+  cal: CAL_DEMO,
+  calEn: CAL_DEMO_EN,
   email: "contact@beforbuild.com",
   api: "https://api.beforbuild.com",
   mcp: "https://mcp.beforbuild.com/mcp",
   mcpHealth: "https://mcp.beforbuild.com/health",
-  registerDiscovery: "https://app.beforbuild.com/register?trial=discovery",
-  registerSolo: "https://app.beforbuild.com/register?tier=solo",
-  registerTeam: "https://app.beforbuild.com/register?tier=team",
-  registerPro: "https://app.beforbuild.com/register?tier=pro",
+  registerDiscovery: CAL_DEMO,
+  registerSolo: CAL_DEMO,
+  registerTeam: CAL_DEMO,
+  registerPro: CAL_DEMO,
 };
 
 export const COMPANY = {

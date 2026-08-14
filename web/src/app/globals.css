@@ -873,10 +873,10 @@ h3 {
 
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   align-items: start;
-  max-width: 1100px;
+  max-width: 820px;
   margin: 40px auto 0;
 }
 

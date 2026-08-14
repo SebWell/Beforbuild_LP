@@ -35,7 +35,7 @@ export async function ModuleSlugPage({
       "@type": "Offer",
       name: "BeForBuild",
       description: dict.module_offer_desc,
-      url: `${LINKS.site}/#pricing`,
+      url: `${LINKS.site}/tarifs`,
     },
     featureList: d.features.map((f) => f.title),
   };

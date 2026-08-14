@@ -38,7 +38,7 @@ export function LandingPage({
             <p className="subtitle">{d.lead}</p>
             <p className="desc">{d.desc}</p>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-              <a href={withLang(LINKS.register, lang)} className="btn-primary">
+              <a href={calFor(lang)} className="btn-primary">
                 {dict.nav_cta}
                 <Icon name="arrow-right" size={14} />
               </a>
@@ -149,7 +149,7 @@ export function LandingPage({
               <h2 className="cta-title">{d.cta.title}</h2>
               <p className="cta-desc">{d.cta.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={withLang(LINKS.register, lang)} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {dict.nav_cta}
                   <Icon name="arrow-right" size={14} />
                 </a>

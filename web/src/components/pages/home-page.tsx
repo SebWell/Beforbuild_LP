@@ -4,8 +4,8 @@ import { loadHome, loadModuleCards, loadPrices, loadSettings } from "@/lib/db";
 import { NavBar } from "@/components/nav-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { Home, type HomeData } from "@/components/home";
-import { getDict, OG_LOCALE, withLang, type Lang } from "@/lib/i18n";
-import { SITE_URL, LINKS, COMPANY } from "@/lib/site";
+import { getDict, OG_LOCALE, type Lang } from "@/lib/i18n";
+import { SITE_URL, COMPANY, calFor } from "@/lib/site";
 
 // Page d'accueil (partagée entre FR et les groupes /en /es /it /de /nl).
 export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
@@ -19,11 +19,10 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
   const dict = getDict(lang);
   const nav = settings.nav ?? { links: [], cta: dict.nav_cta };
 
-  // Noms des offres : tirés du contenu D1 localisé (eyebrow découverte + noms tiers).
+  // Noms des offres : tirés du contenu D1 localisé (2 forfaits paiement unique).
   const pricing = (d as HomeData).pricing;
   const offerName = (i: number) =>
-    pricing?.tiers?.[i]?.name ?? ["Solo", "Team", "Pro"][i] ?? "";
-  const discoveryName = pricing?.discovery?.eyebrow ?? "Offre découverte";
+    pricing?.tiers?.[i]?.name ?? ["Team", "Pro"][i] ?? "";
 
   const softwareDesc = dict.software_desc
     .replace("{count}", String(modules.length))
@@ -45,16 +44,14 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "EUR",
-          lowPrice: String(prices.get("discovery")?.amount ?? 1),
-          highPrice: String(prices.get("pro")?.amount ?? 199),
-          offerCount: "4",
+          lowPrice: String(prices.get("team")?.amount ?? 1990),
+          highPrice: String(prices.get("pro")?.amount ?? 4990),
+          offerCount: "2",
           description: dict.aggregate_offer_desc,
-          url: `${SITE_URL}/#pricing`,
+          url: `${SITE_URL}/tarifs`,
           offers: [
-            { "@type": "Offer", name: discoveryName, price: String(prices.get("discovery")?.amount ?? 1), priceCurrency: "EUR", description: dict.offer_discovery_desc, url: withLang(LINKS.registerDiscovery, lang) },
-            { "@type": "Offer", name: offerName(0), price: String(prices.get("solo")?.amount ?? 29), priceCurrency: "EUR", description: dict.offer_solo_desc, url: withLang(LINKS.registerSolo, lang) },
-            { "@type": "Offer", name: offerName(1), price: String(prices.get("team")?.amount ?? 69), priceCurrency: "EUR", description: dict.offer_team_desc, url: withLang(LINKS.registerTeam, lang) },
-            { "@type": "Offer", name: offerName(2), price: String(prices.get("pro")?.amount ?? 199), priceCurrency: "EUR", description: dict.offer_pro_desc, url: withLang(LINKS.registerPro, lang) },
+            { "@type": "Offer", name: offerName(0), price: String(prices.get("team")?.amount ?? 1990), priceCurrency: "EUR", description: dict.offer_team_desc, url: calFor(lang) },
+            { "@type": "Offer", name: offerName(1), price: String(prices.get("pro")?.amount ?? 4990), priceCurrency: "EUR", description: dict.offer_pro_desc, url: calFor(lang) },
           ],
         },
         featureList: modules.map((m) => `${m.name} : ${m.subtitle}`),

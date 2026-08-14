@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Accordion } from "@/components/accordion";
 import { PricingSection } from "@/components/pricing-section";
 import { getDict, OG_LOCALE, type Lang } from "@/lib/i18n";
-import { SITE_URL, LINKS, COMPANY } from "@/lib/site";
+import { SITE_URL, COMPANY } from "@/lib/site";
 
 // Page Tarifs (FR à la racine, /en /es /it /de /nl en langues).
 // Réutilise la grille pricing de la home (contenu D1) + les libellés DICT.
@@ -32,9 +32,10 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
         "@type": "OfferCatalog",
         name: dict.tarifs_offer_catalog,
         itemListElement: (d.pricing?.tiers ?? []).map(
-          (tier: { name: string; price_monthly: string; price_annual: string }, i: number) => ({
+          (tier: { name: string; price: string; detail: string }, i: number) => ({
             "@type": "Offer",
             name: tier.name,
+            price: tier.price.replace(/[^\d]/g, ""),
             priceCurrency: "EUR",
             description: dict.tarifs_offer_desc.replace("{tier}", tier.name),
             url: `${SITE_URL}/tarifs`,
@@ -67,9 +68,6 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
             </div>
             <PricingSection
               pricing={d.pricing}
-              periodLabelMonthly={dict.pricing_monthly}
-              periodLabelAnnual={dict.pricing_annual}
-              discountLabel={dict.pricing_discount}
               periodSuffix={dict.pricing_suffix}
               lang={lang}
             />

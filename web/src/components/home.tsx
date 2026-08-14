@@ -36,16 +36,12 @@ export type HomeData = {
   pricing: {
     header_title: string;
     header_desc: string;
-    discovery: { eyebrow: string; title: string; desc: string; cta: string; href: string };
-    toggle_label: string;
     tiers: {
       key: string;
       name: string;
       tagline: string;
-      price_monthly: string;
-      price_annual: string;
-      detail_monthly: string;
-      detail_annual: string;
+      price: string;
+      detail: string;
       includes: string[];
       cta: string;
       highlighted: boolean;
@@ -82,7 +78,7 @@ export function Home({
               <p className="hero-subtitle">{d.hero.subtitle}</p>
               <p className="hero-desc">{d.hero.desc}</p>
               <div className="hero-btns">
-                <a href={withLang(LINKS.register, lang)} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {dict.nav_cta}
                   <Icon name="arrow-right" size={14} />
                 </a>
@@ -393,9 +389,6 @@ export function Home({
       {/* PRICING */}
       <PricingSection
         pricing={d.pricing}
-        periodLabelMonthly={dict.pricing_monthly}
-        periodLabelAnnual={dict.pricing_annual}
-        discountLabel={dict.pricing_discount}
         periodSuffix={dict.pricing_suffix}
         lang={lang}
       />
@@ -422,7 +415,7 @@ export function Home({
               <h2 className="cta-title">{d.contact.title}</h2>
               <p className="cta-desc">{d.contact.desc}</p>
               <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                <a href={withLang(LINKS.register, lang)} className="btn-primary">
+                <a href={calFor(lang)} className="btn-primary">
                   {dict.nav_cta}
                   <Icon name="arrow-right" size={14} />
                 </a>

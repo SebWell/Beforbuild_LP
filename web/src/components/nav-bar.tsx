@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type JSX } from "react";
 import { Icon } from "@/components/icons";
 import { localizedPath, LANG_NAME, LANG_COOKIE, withLang, type Lang } from "@/lib/i18n";
-import { LINKS } from "@/lib/site";
+import { LINKS, calFor } from "@/lib/site";
 
 export function NavBar({
   navLinks,
@@ -24,7 +24,7 @@ export function NavBar({
   const [scrolled, setScrolled] = useState(false);
   const navRef = useRef<HTMLElement>(null);
 
-  const signupHref = withLang(LINKS.register, lang);
+  const signupHref = calFor(lang);
   const loginHref = withLang(LINKS.app, lang);
 
   useEffect(() => {
