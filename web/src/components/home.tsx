@@ -43,6 +43,7 @@ export type HomeData = {
       price: string;
       detail: string;
       includes: string[];
+      highlights?: number[];
       cta: string;
       highlighted: boolean;
       badge?: string;
@@ -389,7 +390,6 @@ export function Home({
       {/* PRICING */}
       <PricingSection
         pricing={d.pricing}
-        periodSuffix={dict.pricing_suffix}
         lang={lang}
       />
 

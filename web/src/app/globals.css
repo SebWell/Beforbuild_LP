@@ -926,7 +926,7 @@ h3 {
   color: var(--fg);
   letter-spacing: -0.03em;
   line-height: 1;
-  margin-bottom: 4px;
+  margin-bottom: 8px;
 }
 
 .pricing-price .period {
@@ -936,8 +936,9 @@ h3 {
 }
 
 .pricing-price-detail {
-  font-size: 13px;
-  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand);
   margin-bottom: 20px;
   min-height: 18px;
 }
@@ -962,6 +963,15 @@ h3 {
   gap: 10px;
   font-size: 14px;
   line-height: 1.5;
+}
+
+.pack-item-highlight {
+  font-weight: 600;
+  color: var(--brand-dark);
+}
+
+.pack-item-highlight svg {
+  color: var(--brand);
 }
 
 .pack-item svg {

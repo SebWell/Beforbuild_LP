@@ -104,7 +104,7 @@ const DICT = {
     pricing_monthly: "Mensuel",
     pricing_annual: "Annuel",
     pricing_discount: "-15 %",
-    pricing_suffix: "TTC · paiement unique par projet",
+    pricing_suffix: "HT · paiement unique par projet",
     org_area_served: ["France"],
     person_job: "Fondateur",
     person_knows: ["promotion immobilière", "gestion de projets immobiliers", "bilan promoteur"],
@@ -116,18 +116,18 @@ const DICT = {
     website_desc:
       "Logiciel promoteur immobilier avec agents IA intégrés : Bilan, Contrats, Planning, Documents, Commercial. Signature électronique. Demandez une démo.",
     aggregate_offer_desc:
-      "Deux forfaits en paiement unique par projet : Team 1 990 € et Pro 4 990 €, prix TTC. Membres internes et externes illimités par projet, sans abonnement récurrent.",
+      "Deux forfaits en paiement unique par projet : Team 1 990 € HT et Pro 4 990 € HT, TVA en sus. Membres internes et externes illimités par projet, sans abonnement récurrent.",
     offer_discovery_desc:
       "Forfait Team : paiement unique 1 990 € par projet. 5 modules, 3 000 requêtes IA, 100 signatures, membres illimités.",
     offer_solo_desc:
       "Forfait Team : 5 modules + signature électronique, 3 000 requêtes IA par projet, 100 signatures, membres internes et externes illimités.",
     offer_team_desc:
-      "Forfait Team : paiement unique 1 990 € par projet. 5 modules, 3 000 requêtes IA, 100 signatures, membres illimités.",
+      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 3 000 requêtes IA, 100 signatures, membres illimités.",
     offer_pro_desc:
-      "Forfait Pro : paiement unique 4 990 € par projet. Requêtes IA illimitées, 300 signatures, membres illimités, support prioritaire.",
-    module_offer_desc: "Paiement unique par projet, prix TTC. Module inclus avec les autres modules.",
+      "Forfait Pro : paiement unique 4 990 € HT par projet. 20 000 requêtes IA, 300 signatures, membres illimités, support prioritaire.",
+    module_offer_desc: "Paiement unique par projet, prix HT. Module inclus avec les autres modules.",
     tarifs_offer_catalog: "Forfaits BeForBuild : Team, Pro",
-    tarifs_offer_desc: "Forfait {tier} en paiement unique par projet, prix TTC.",
+    tarifs_offer_desc: "Forfait {tier} en paiement unique par projet, prix HT.",
   },
   en: {
     nav_modules: "Modules",
@@ -148,7 +148,7 @@ const DICT = {
     pricing_monthly: "Monthly",
     pricing_annual: "Annual",
     pricing_discount: "-15 %",
-    pricing_suffix: "incl. VAT · one-off payment per project",
+    pricing_suffix: "excl. VAT · one-off payment per project",
     org_area_served: ["United States", "United Kingdom", "Ireland", "Australia", "Canada"],
     person_job: "Founder",
     person_knows: ["property development", "real estate project management", "developer financial plan"],
@@ -160,18 +160,18 @@ const DICT = {
     website_desc:
       "Property developer software with built-in AI agents: Bilan, Contrats, Planning, Documents, Commercial. Electronic signature. Request a demo.",
     aggregate_offer_desc:
-      "Two plans with one-off payment per project: Team €1,990 and Pro €4,990, incl. VAT. Unlimited internal and external members per project, no recurring subscription.",
+      "Two plans with one-off payment per project: Team €1,990 and Pro €4,990, excl. VAT. Unlimited internal and external members per project, no recurring subscription.",
     offer_discovery_desc:
       "Team plan: one-off payment €1,990 per project. 5 modules, 3,000 AI requests, 100 signatures, unlimited members.",
     offer_solo_desc:
       "Team plan: 5 modules + e-signature, 3,000 AI requests per project, 100 signatures, unlimited internal and external members.",
     offer_team_desc:
-      "Team plan: one-off payment €1,990 per project. 5 modules, 3,000 AI requests, 100 signatures, unlimited members.",
+      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 3,000 AI requests, 100 signatures, unlimited members.",
     offer_pro_desc:
-      "Pro plan: one-off payment €4,990 per project. Unlimited AI requests, 300 signatures, unlimited members, priority support.",
-    module_offer_desc: "One-off payment per project, incl. VAT. Module included with the other modules.",
+      "Pro plan: one-off payment €4,990 excl. VAT per project. 20,000 AI requests, 300 signatures, unlimited members, priority support.",
+    module_offer_desc: "One-off payment per project, excl. VAT. Module included with the other modules.",
     tarifs_offer_catalog: "BeForBuild plans: Team, Pro",
-    tarifs_offer_desc: "{tier} plan, one-off payment per project, incl. VAT.",
+    tarifs_offer_desc: "{tier} plan, one-off payment per project, excl. VAT.",
   },
   es: {
     nav_modules: "Módulos",
@@ -192,7 +192,7 @@ const DICT = {
     pricing_monthly: "Mensual",
     pricing_annual: "Anual",
     pricing_discount: "-15 %",
-    pricing_suffix: "IVA incl. · pago único por proyecto",
+    pricing_suffix: "IVA no incl. · pago único por proyecto",
     org_area_served: ["España"],
     person_job: "Fundador",
     person_knows: ["promoción inmobiliaria", "gestión de proyectos inmobiliarios", "cuenta de resultados del promotor"],
@@ -204,18 +204,18 @@ const DICT = {
     website_desc:
       "Software para promotores inmobiliarios con agentes IA integrados: Bilan, Contrats, Planning, Documents, Commercial. Firma electrónica. Solicite una demo.",
     aggregate_offer_desc:
-      "Dos planes con pago único por proyecto: Team 1.990 € y Pro 4.990 €, IVA incl. Miembros internos y externos ilimitados por proyecto, sin suscripción recurrente.",
+      "Dos planes con pago único por proyecto: Team 1.990 € y Pro 4.990 €, IVA no incl. Miembros internos y externos ilimitados por proyecto, sin suscripción recurrente.",
     offer_discovery_desc:
       "Plan Team: pago único de 1.990 € por proyecto. 5 módulos, 3.000 consultas IA, 100 firmas, miembros ilimitados.",
     offer_solo_desc:
       "Plan Team: 5 módulos + firma electrónica, 3.000 consultas IA por proyecto, 100 firmas, miembros internos y externos ilimitados.",
     offer_team_desc:
-      "Plan Team: pago único de 1.990 € por proyecto. 5 módulos, 3.000 consultas IA, 100 firmas, miembros ilimitados.",
+      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 3.000 consultas IA, 100 firmas, miembros ilimitados.",
     offer_pro_desc:
-      "Plan Pro: pago único de 4.990 € por proyecto. Consultas IA ilimitadas, 300 firmas, miembros ilimitados, soporte prioritario.",
-    module_offer_desc: "Pago único por proyecto, IVA incl. Módulo incluido con los demás módulos.",
+      "Plan Pro: pago único de 4.990 € sin IVA por proyecto. 20.000 consultas IA, 300 firmas, miembros ilimitados, soporte prioritario.",
+    module_offer_desc: "Pago único por proyecto, IVA no incl. Módulo incluido con los demás módulos.",
     tarifs_offer_catalog: "Planes BeForBuild: Team, Pro",
-    tarifs_offer_desc: "Plan {tier} con pago único por proyecto, precio con IVA.",
+    tarifs_offer_desc: "Plan {tier} con pago único por proyecto, precio sin IVA.",
   },
   it: {
     nav_modules: "Moduli",
@@ -236,7 +236,7 @@ const DICT = {
     pricing_monthly: "Mensile",
     pricing_annual: "Annuale",
     pricing_discount: "-15 %",
-    pricing_suffix: "IVA incl. · pagamento unico per progetto",
+    pricing_suffix: "IVA esclusa · pagamento unico per progetto",
     org_area_served: ["Italia"],
     person_job: "Fondatore",
     person_knows: ["promozione immobiliare", "gestione di progetti immobiliari", "bilancio di progetto"],
@@ -248,18 +248,18 @@ const DICT = {
     website_desc:
       "Software per promotori immobiliari con agenti IA integrati: Bilan, Contrats, Planning, Documents, Commercial. Firma elettronica. Richiedi una demo.",
     aggregate_offer_desc:
-      "Due piani con pagamento unico per progetto: Team 1.990 € e Pro 4.990 €, IVA inclusa. Membri interni ed esterni illimitati per progetto, senza abbonamento ricorrente.",
+      "Due piani con pagamento unico per progetto: Team 1.990 € e Pro 4.990 €, IVA esclusa. Membri interni ed esterni illimitati per progetto, senza abbonamento ricorrente.",
     offer_discovery_desc:
       "Piano Team: pagamento unico di 1.990 € per progetto. 5 moduli, 3.000 richieste IA, 100 firme, membri illimitati.",
     offer_solo_desc:
       "Piano Team: 5 moduli + firma elettronica, 3.000 richieste IA per progetto, 100 firme, membri interni ed esterni illimitati.",
     offer_team_desc:
-      "Piano Team: pagamento unico di 1.990 € per progetto. 5 moduli, 3.000 richieste IA, 100 firme, membri illimitati.",
+      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 3.000 richieste IA, 100 firme, membri illimitati.",
     offer_pro_desc:
-      "Piano Pro: pagamento unico di 4.990 € per progetto. Richieste IA illimitate, 300 firme, membri illimitati, supporto prioritario.",
-    module_offer_desc: "Pagamento unico per progetto, IVA inclusa. Modulo incluso con gli altri moduli.",
+      "Piano Pro: pagamento unico di 4.990 € IVA esclusa per progetto. 20.000 richieste IA, 300 firme, membri illimitati, supporto prioritario.",
+    module_offer_desc: "Pagamento unico per progetto, IVA esclusa. Modulo incluso con gli altri moduli.",
     tarifs_offer_catalog: "Piani BeForBuild: Team, Pro",
-    tarifs_offer_desc: "Piano {tier} con pagamento unico per progetto, prezzo IVA inclusa.",
+    tarifs_offer_desc: "Piano {tier} con pagamento unico per progetto, prezzo IVA esclusa.",
   },
   de: {
     nav_modules: "Module",
@@ -280,7 +280,7 @@ const DICT = {
     pricing_monthly: "Monatlich",
     pricing_annual: "Jährlich",
     pricing_discount: "-15 %",
-    pricing_suffix: "inkl. MwSt. · einmalige Zahlung pro Projekt",
+    pricing_suffix: "zzgl. MwSt. · einmalige Zahlung pro Projekt",
     org_area_served: ["Deutschland", "Österreich"],
     person_job: "Gründer",
     person_knows: ["Projektentwicklung", "Immobilienprojektmanagement", "Bauträger-Bilanz"],
@@ -292,18 +292,18 @@ const DICT = {
     website_desc:
       "Software für Bauträger mit integrierten KI-Agenten: Bilan, Contrats, Planning, Documents, Commercial. Elektronische Signatur. Demo anfragen.",
     aggregate_offer_desc:
-      "Zwei Pläne mit einmaliger Zahlung pro Projekt: Team 1.990 € und Pro 4.990 €, inkl. MwSt. Unbegrenzte interne und externe Mitglieder pro Projekt, ohne wiederkehrendes Abo.",
+      "Zwei Pläne mit einmaliger Zahlung pro Projekt: Team 1.990 € und Pro 4.990 €, zzgl. MwSt. Unbegrenzte interne und externe Mitglieder pro Projekt, ohne wiederkehrendes Abo.",
     offer_discovery_desc:
       "Team-Plan: einmalige Zahlung 1.990 € pro Projekt. 5 Module, 3.000 KI-Anfragen, 100 Signaturen, unbegrenzte Mitglieder.",
     offer_solo_desc:
       "Team-Plan: 5 Module + elektronische Signatur, 3.000 KI-Anfragen pro Projekt, 100 Signaturen, unbegrenzte interne und externe Mitglieder.",
     offer_team_desc:
-      "Team-Plan: einmalige Zahlung 1.990 € pro Projekt. 5 Module, 3.000 KI-Anfragen, 100 Signaturen, unbegrenzte Mitglieder.",
+      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 3.000 KI-Anfragen, 100 Signaturen, unbegrenzte Mitglieder.",
     offer_pro_desc:
-      "Pro-Plan: einmalige Zahlung 4.990 € pro Projekt. Unbegrenzte KI-Anfragen, 300 Signaturen, unbegrenzte Mitglieder, vorrangiger Support.",
-    module_offer_desc: "Einmalige Zahlung pro Projekt, inkl. MwSt. Modul ist in den anderen Modulen enthalten.",
+      "Pro-Plan: einmalige Zahlung 4.990 € zzgl. MwSt. pro Projekt. 20.000 KI-Anfragen, 300 Signaturen, unbegrenzte Mitglieder, vorrangiger Support.",
+    module_offer_desc: "Einmalige Zahlung pro Projekt, zzgl. MwSt. Modul ist in den anderen Modulen enthalten.",
     tarifs_offer_catalog: "BeForBuild-Pläne: Team, Pro",
-    tarifs_offer_desc: "{tier}-Plan mit einmaliger Zahlung pro Projekt, Preis inkl. MwSt.",
+    tarifs_offer_desc: "{tier}-Plan mit einmaliger Zahlung pro Projekt, Preis zzgl. MwSt.",
   },
   nl: {
     nav_modules: "Modules",
@@ -324,7 +324,7 @@ const DICT = {
     pricing_monthly: "Maandelijks",
     pricing_annual: "Jaarlijks",
     pricing_discount: "-15 %",
-    pricing_suffix: "incl. btw · eenmalige betaling per project",
+    pricing_suffix: "excl. btw · eenmalige betaling per project",
     org_area_served: ["Nederland"],
     person_job: "Oprichter",
     person_knows: ["vastgoedontwikkeling", "beheer van vastgoedprojecten", "ontwikkelaarsbegroting"],
@@ -336,18 +336,18 @@ const DICT = {
     website_desc:
       "Software voor projectontwikkelaars met geïntegreerde AI-agenten: Bilan, Contrats, Planning, Documents, Commercial. Elektronische handtekening. Demo aanvragen.",
     aggregate_offer_desc:
-      "Twee abonnementen met eenmalige betaling per project: Team €1.990 en Pro €4.990, incl. btw. Onbeperkt interne en externe leden per project, zonder terugkerend abonnement.",
+      "Twee abonnementen met eenmalige betaling per project: Team €1.990 en Pro €4.990, excl. btw. Onbeperkt interne en externe leden per project, zonder terugkerend abonnement.",
     offer_discovery_desc:
       "Team-abonnement: eenmalige betaling €1.990 per project. 5 modules, 3.000 AI-verzoeken, 100 handtekeningen, onbeperkt leden.",
     offer_solo_desc:
       "Team-abonnement: 5 modules + elektronische handtekening, 3.000 AI-verzoeken per project, 100 handtekeningen, onbeperkt interne en externe leden.",
     offer_team_desc:
-      "Team-abonnement: eenmalige betaling €1.990 per project. 5 modules, 3.000 AI-verzoeken, 100 handtekeningen, onbeperkt leden.",
+      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 3.000 AI-verzoeken, 100 handtekeningen, onbeperkt leden.",
     offer_pro_desc:
-      "Pro-abonnement: eenmalige betaling €4.990 per project. Onbeperkt AI-verzoeken, 300 handtekeningen, onbeperkt leden, prioritaire ondersteuning.",
-    module_offer_desc: "Eenmalige betaling per project, incl. btw. Module inbegrepen bij de andere modules.",
+      "Pro-abonnement: eenmalige betaling €4.990 excl. btw per project. 20.000 AI-verzoeken, 300 handtekeningen, onbeperkt leden, prioritaire ondersteuning.",
+    module_offer_desc: "Eenmalige betaling per project, excl. btw. Module inbegrepen bij de andere modules.",
     tarifs_offer_catalog: "BeForBuild-abonnementen: Team, Pro",
-    tarifs_offer_desc: "{tier}-abonnement met eenmalige betaling per project, prijs incl. btw.",
+    tarifs_offer_desc: "{tier}-abonnement met eenmalige betaling per project, prijs excl. btw.",
   },
 } as const;
 

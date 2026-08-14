@@ -68,7 +68,6 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
             </div>
             <PricingSection
               pricing={d.pricing}
-              periodSuffix={dict.pricing_suffix}
               lang={lang}
             />
           </div>
