@@ -115,11 +115,11 @@ const DICT = {
     aggregate_offer_desc:
       "Deux forfaits en paiement unique par projet : Team 1 990 € HT et Pro 4 990 € HT, TVA en sus. Membres internes et externes illimités par projet, sans abonnement récurrent.",
     offer_discovery_desc:
-      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 10 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
+      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 5 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
     offer_solo_desc:
-      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 10 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
+      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 5 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
     offer_team_desc:
-      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 10 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
+      "Forfait Team : paiement unique 1 990 € HT par projet. 5 modules, 5 000 requêtes IA par mois, 100 signatures par projet, membres illimités.",
     offer_pro_desc:
       "Forfait Pro : paiement unique 4 990 € HT par projet. 30 000 requêtes IA par mois, 300 signatures par projet, membres illimités, support prioritaire.",
     module_offer_desc: "Paiement unique par projet, prix HT. Module inclus avec les autres modules.",
@@ -156,11 +156,11 @@ const DICT = {
     aggregate_offer_desc:
       "Two plans with one-off payment per project: Team €1,990 and Pro €4,990, excl. VAT. Unlimited internal and external members per project, no recurring subscription.",
     offer_discovery_desc:
-      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 10,000 AI requests per month, 100 signatures per project, unlimited members.",
+      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 5,000 AI requests per month, 100 signatures per project, unlimited members.",
     offer_solo_desc:
-      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 10,000 AI requests per month, 100 signatures per project, unlimited members.",
+      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 5,000 AI requests per month, 100 signatures per project, unlimited members.",
     offer_team_desc:
-      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 10,000 AI requests per month, 100 signatures per project, unlimited members.",
+      "Team plan: one-off payment €1,990 excl. VAT per project. 5 modules, 5,000 AI requests per month, 100 signatures per project, unlimited members.",
     offer_pro_desc:
       "Pro plan: one-off payment €4,990 excl. VAT per project. 30,000 AI requests per month, 300 signatures per project, unlimited members, priority support.",
     module_offer_desc: "One-off payment per project, excl. VAT. Module included with the other modules.",
@@ -197,11 +197,11 @@ const DICT = {
     aggregate_offer_desc:
       "Dos planes con pago único por proyecto: Team 1.990 € y Pro 4.990 €, IVA no incl. Miembros internos y externos ilimitados por proyecto, sin suscripción recurrente.",
     offer_discovery_desc:
-      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 10.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
+      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 5.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
     offer_solo_desc:
-      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 10.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
+      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 5.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
     offer_team_desc:
-      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 10.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
+      "Plan Team: pago único de 1.990 € sin IVA por proyecto. 5 módulos, 5.000 consultas IA por mes, 100 firmas por proyecto, miembros ilimitados.",
     offer_pro_desc:
       "Plan Pro: pago único de 4.990 € sin IVA por proyecto. 30.000 consultas IA por mes, 300 firmas por proyecto, miembros ilimitados, soporte prioritario.",
     module_offer_desc: "Pago único por proyecto, IVA no incl. Módulo incluido con los demás módulos.",
@@ -238,11 +238,11 @@ const DICT = {
     aggregate_offer_desc:
       "Due piani con pagamento unico per progetto: Team 1.990 € e Pro 4.990 €, IVA esclusa. Membri interni ed esterni illimitati per progetto, senza abbonamento ricorrente.",
     offer_discovery_desc:
-      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 10.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
+      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 5.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
     offer_solo_desc:
-      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 10.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
+      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 5.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
     offer_team_desc:
-      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 10.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
+      "Piano Team: pagamento unico di 1.990 € IVA esclusa per progetto. 5 moduli, 5.000 richieste IA al mese, 100 firme per progetto, membri illimitati.",
     offer_pro_desc:
       "Piano Pro: pagamento unico di 4.990 € IVA esclusa per progetto. 30.000 richieste IA al mese, 300 firme per progetto, membri illimitati, supporto prioritario.",
     module_offer_desc: "Pagamento unico per progetto, IVA esclusa. Modulo incluso con gli altri moduli.",
@@ -279,11 +279,11 @@ const DICT = {
     aggregate_offer_desc:
       "Zwei Pläne mit einmaliger Zahlung pro Projekt: Team 1.990 € und Pro 4.990 €, zzgl. MwSt. Unbegrenzte interne und externe Mitglieder pro Projekt, ohne wiederkehrendes Abo.",
     offer_discovery_desc:
-      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 10.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
+      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 5.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
     offer_solo_desc:
-      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 10.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
+      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 5.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
     offer_team_desc:
-      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 10.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
+      "Team-Plan: einmalige Zahlung 1.990 € zzgl. MwSt. pro Projekt. 5 Module, 5.000 KI-Anfragen pro Monat, 100 Signaturen pro Projekt, unbegrenzte Mitglieder.",
     offer_pro_desc:
       "Pro-Plan: einmalige Zahlung 4.990 € zzgl. MwSt. pro Projekt. 30.000 KI-Anfragen pro Monat, 300 Signaturen pro Projekt, unbegrenzte Mitglieder, vorrangiger Support.",
     module_offer_desc: "Einmalige Zahlung pro Projekt, zzgl. MwSt. Modul ist in den anderen Modulen enthalten.",
@@ -320,11 +320,11 @@ const DICT = {
     aggregate_offer_desc:
       "Twee abonnementen met eenmalige betaling per project: Team €1.990 en Pro €4.990, excl. btw. Onbeperkt interne en externe leden per project, zonder terugkerend abonnement.",
     offer_discovery_desc:
-      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 10.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
+      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 5.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
     offer_solo_desc:
-      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 10.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
+      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 5.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
     offer_team_desc:
-      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 10.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
+      "Team-abonnement: eenmalige betaling €1.990 excl. btw per project. 5 modules, 5.000 AI-verzoeken per maand, 100 handtekeningen per project, onbeperkt leden.",
     offer_pro_desc:
       "Pro-abonnement: eenmalige betaling €4.990 excl. btw per project. 30.000 AI-verzoeken per maand, 300 handtekeningen per project, onbeperkt leden, prioritaire ondersteuning.",
     module_offer_desc: "Eenmalige betaling per project, excl. btw. Module inbegrepen bij de andere modules.",
