@@ -22,7 +22,7 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
   // Noms des offres : tirés du contenu D1 localisé (2 forfaits paiement unique).
   const pricing = (d as HomeData).pricing;
   const offerName = (i: number) =>
-    pricing?.tiers?.[i]?.name ?? ["Team", "Pro"][i] ?? "";
+    pricing?.tiers?.[i]?.name ?? ["Pro", "Scale"][i] ?? "";
 
   const softwareDesc = dict.software_desc
     .replace("{count}", String(modules.length))

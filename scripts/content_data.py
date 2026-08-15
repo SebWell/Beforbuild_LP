@@ -34,6 +34,7 @@ LINKS = {
     "register_solo": "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
     "register_team": "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
     "register_pro": "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
+    "register_scale": "https://cal.com/sebastien-mignot/rendez-vous-decouverte-avec-beforbuild.com",
 }
 
 # ── Prix (montant en EUR + affichage). Clé utilisée par les jetons {{prix:cle}} ──
@@ -465,7 +466,7 @@ HOME = {
         "tiers": [
             {
                 "key": "team",
-                "name": "Team",
+                "name": "Pro",
                 "tagline": "Usage IA modéré",
                 "price": "1 990 € HT",
                 "detail": "paiement unique par projet",
@@ -484,12 +485,12 @@ HOME = {
             },
             {
                 "key": "pro",
-                "name": "Pro",
+                "name": "Scale",
                 "tagline": "Usage IA intensif",
                 "price": "4 990 € HT",
                 "detail": "paiement unique par projet",
                 "includes": [
-                    "Tout Team, plus :",
+                    "Tout Pro, plus :",
                     "Études de faisabilité illimitées (module Bilan)",
                     "30 000 requêtes IA par mois",
                     "300 signatures par projet",
@@ -525,15 +526,15 @@ HOME = {
     },
     "tarifs": {
         "title": "Tarifs BeForBuild : paiement unique par projet",
-        "meta_desc": "Tarifs BeForBuild : paiement unique par projet. Forfait Team 1 990 € HT et Pro 4 990 € HT, sans abonnement. Membres internes et externes illimités par projet. L'inscription en ligne arrive, contactez-nous.",
+        "meta_desc": "Tarifs BeForBuild : paiement unique par projet. Forfait Pro 1 990 € HT et Scale 4 990 € HT, sans abonnement. Membres internes et externes illimités par projet. L'inscription en ligne arrive, contactez-nous.",
         "intro": "Un <strong>paiement unique par projet</strong>, sans abonnement. Vous payez une fois et vous utilisez la plateforme sans limite de durée : membres internes et externes illimités par projet. Prix hors taxes.",
         "faq_title": "Questions fréquentes · Tarifs",
         "faqs": [
-            ["Quel est le prix de BeForBuild ?", "BeForBuild facture un <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Team, 4 990 € HT pour le forfait Pro. Une seule fois, pour toute la durée du projet. Sans abonnement récurrent."],
+            ["Quel est le prix de BeForBuild ?", "BeForBuild facture un <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Pro, 4 990 € HT pour le forfait Scale. Une seule fois, pour toute la durée du projet. Sans abonnement récurrent."],
             ["Puis-je faire des études de faisabilité avant d'acheter un projet ?", "Oui. Dès le <strong>premier projet signé</strong>, créez vos <strong>études de faisabilité en illimité</strong> avec le module Bilan seul, sans coût supplémentaire. Un promoteur peut ainsi tester des opportunités librement : dès qu'une faisabilité est validée, elle bascule en projet."],
             ["Le prix est-il par utilisateur ?", "Non, le paiement est <strong>par projet</strong>, pas par utilisateur. Toute l'équipe et les intervenants externes sont illimités et inclus dans le prix, sur le même projet."],
             ["Y a-t-il un abonnement mensuel ou annuel ?", "Non. BeForBuild fonctionne désormais en <strong>paiement unique</strong>. Vous payez une fois et l'utilisation de la plateforme sur ce projet est illimitée dans le temps."],
-            ["Quelle est la différence entre Team et Pro ?", "Les deux forfaits incluent les 5 modules, la signature électronique, des membres illimités par projet et le support prioritaire. Ils ne diffèrent que par l'<strong>intensité d'usage de l'IA</strong> : le nombre de requêtes IA <strong>par mois</strong> (5 000 en Team, 30 000 en Pro) et le nombre de signatures par projet (100 en Team, 300 en Pro)."],
+            ["Quelle est la différence entre Pro et Scale ?", "Les deux forfaits incluent les 5 modules, la signature électronique, des membres illimités par projet et le support prioritaire. Ils ne diffèrent que par l'<strong>intensité d'usage de l'IA</strong> : le nombre de requêtes IA <strong>par mois</strong> (5 000 en Pro, 30 000 en Scale) et le nombre de signatures par projet (100 en Pro, 300 en Scale)."],
             ["Les prix sont-ils TTC ?", "Les prix affichés sont <strong>hors taxes</strong> (HT). La TVA française de 20 % s'ajoute au montant."],
             ["Comment activer mon projet ?", "L'inscription en ligne est en cours de refonte. <strong>Demandez une démo</strong> ou contactez-nous pour activer votre projet sur le forfait de votre choix."],
         ],
@@ -609,7 +610,7 @@ LANDINGS = [
         "faqs": [
             ["Qu'est-ce qu'un logiciel promoteur immobilier ?", "Un logiciel promoteur immobilier est un outil qui centralise le pilotage d'une opération de promotion : bilan financier, suivi des contrats et marchés, planning de chantier, gestion documentaire et commercialisation. BeForBuild réunit ces fonctions dans une plateforme unique, avec des agents IA intégrés."],
             ["Quelles sont les fonctionnalités d'un logiciel promoteur immobilier ?", "Les fonctionnalités essentielles : bilan d'opération et trésorerie, suivi contractuel (contrats, avenants, OS/OF, signatures), planning de chantier (Gantt, jalons, alertes), gestion documentaire avec IA, et commercialisation (grille de prix, CRM acquéreurs)."],
-            ["Quel est le prix d'un logiciel promoteur immobilier ?", "BeForBuild fonctionne en <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Team, 4 990 € HT pour le forfait Pro. Sans abonnement récurrent. Membres internes et externes illimités par projet. <a href=\"/tarifs\">Découvrez tous les tarifs</a>."],
+            ["Quel est le prix d'un logiciel promoteur immobilier ?", "BeForBuild fonctionne en <strong>paiement unique par projet</strong> : 1 990 € HT pour le forfait Pro, 4 990 € HT pour le forfait Scale. Sans abonnement récurrent. Membres internes et externes illimités par projet. <a href=\"/tarifs\">Découvrez tous les tarifs</a>."],
             ["Un logiciel promoteur immobilier remplace-t-il Excel ?", "Oui, module par module. Votre bilan Excel devient le module Bilan, votre suivi de contrats devient le module Contrats, votre grille de prix devient le module Commercial. Vous importez vos données et migrez à votre rythme."],
             ["À qui s'adresse un logiciel promoteur immobilier ?", "Aux promoteurs immobiliers de moins de 50 salariés : indépendants, PME et sociétés de promotion qui pilotent leurs opérations sur Excel et des outils disjoints."],
         ],
