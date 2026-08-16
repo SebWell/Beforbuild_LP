@@ -82,7 +82,7 @@ export const HookScene: React.FC = () => {
             marginTop: 12,
           }}
         >
-          Bilan · Contrats · Planning · Documents · Commercial
+          Financials · Contracts · Planning · Documents · Sales
         </div>
       </div>
     </AbsoluteFill>

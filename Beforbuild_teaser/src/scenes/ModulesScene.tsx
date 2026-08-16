@@ -23,47 +23,47 @@ import { MockupDocuments2 } from "../components/MockupDocuments2";
 import { MockupCommercial2 } from "../components/MockupCommercial2";
 
 const MOCKUP1: Record<string, React.FC> = {
-  Bilan: MockupBilan,
-  Contrats: MockupContrats,
-  Planning: MockupPlanning,
-  Documents: MockupDocuments,
-  Commercial: MockupCommercial,
+  bilan: MockupBilan,
+  contrats: MockupContrats,
+  planning: MockupPlanning,
+  documents: MockupDocuments,
+  commercial: MockupCommercial,
 };
 
 const MOCKUP2: Record<string, React.FC> = {
-  Bilan: MockupBilan2,
-  Contrats: MockupContrats2,
-  Planning: MockupPlanning2,
-  Documents: MockupDocuments2,
-  Commercial: MockupCommercial2,
+  bilan: MockupBilan2,
+  contrats: MockupContrats2,
+  planning: MockupPlanning2,
+  documents: MockupDocuments2,
+  commercial: MockupCommercial2,
 };
 
 const BULLET_POINTS: Record<string, string[]> = {
-  Bilan: [
+  bilan: [
     "Standardized developer profit plan",
     "Automatic revenue, expenses & margin",
     "Monthly cash-flow forecast",
     "Financial simulations & scenarios",
   ],
-  Contrats: [
+  contrats: [
     "Full lifecycle from template to signature",
     "Contract amendments & service orders",
     "Electronic signatures everywhere",
     "Synchronized with the planning",
   ],
-  Planning: [
+  planning: [
     "Interactive Gantt chart with dependencies",
     "Milestones & automatic delay detection",
     "Task matrix per stakeholder",
     "Reusable planning templates",
   ],
-  Documents: [
+  documents: [
     "Drag & drop upload (PDF, DWG, ZIP)",
     "Automatic OCR & AI indexing",
     "Contextual AI chat on your documents",
     "4 views (grid, list, tree)",
   ],
-  Commercial: [
+  commercial: [
     "Dynamic unit price grid",
     "Buyer CRM pipeline",
     "VEFA reservation tracking",
@@ -71,8 +71,8 @@ const BULLET_POINTS: Record<string, string[]> = {
   ],
 };
 
-const MID = (mod: (typeof MODULES)[number]["name"]) =>
-  Math.floor(SCENE_DURATIONS[mod.toLowerCase() as "bilan"] / 2);
+const MID = (mod: (typeof MODULES)[number]["key"]) =>
+  Math.floor(SCENE_DURATIONS[mod] / 2);
 
 const ModuleScene: React.FC<{
   module: (typeof MODULES)[number];
@@ -81,10 +81,10 @@ const ModuleScene: React.FC<{
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const Mockup1 = MOCKUP1[module.name];
-  const Mockup2 = MOCKUP2[module.name];
-  const bullets = BULLET_POINTS[module.name];
-  const mid = MID(module.name);
+  const Mockup1 = MOCKUP1[module.key];
+  const Mockup2 = MOCKUP2[module.key];
+  const bullets = BULLET_POINTS[module.key];
+  const mid = MID(module.key);
 
   // --- Title animations (appear once, stay) ---
   const labelOpacity = fadeIn(frame, 5, 12);
@@ -284,11 +284,11 @@ export const ModulesScene: React.FC = () => {
     <AbsoluteFill>
       {MODULES.map((module, i) => {
         const from = offset;
-        offset += SCENE_DURATIONS[module.name.toLowerCase() as "bilan"];
+        offset += SCENE_DURATIONS[module.key];
         return (
-          <Sequence key={i} from={from} durationInFrames={SCENE_DURATIONS[module.name.toLowerCase() as "bilan"]}>
+          <Sequence key={i} from={from} durationInFrames={SCENE_DURATIONS[module.key]}>
             <ModuleScene module={module} index={i} />
-            <Audio src={staticFile(`voiceover/${module.name.toLowerCase()}.mp3`)} />
+            <Audio src={staticFile(`voiceover/${module.key}.mp3`)} />
           </Sequence>
         );
       })}

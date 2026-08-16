@@ -32,7 +32,7 @@ export const MockupPlanning: React.FC = () => {
       {/* Header */}
       <div style={{ padding: "14px 20px", borderBottom: `1px solid ${COLORS.borderLight}`, display: "flex", alignItems: "center", gap: 10 }}>
         <span style={{ fontSize: 18, fontWeight: 700, color: COLORS.text }}>Gantt planning</span>
-        <span style={{ fontSize: 14, color: COLORS.textMuted, marginLeft: "auto" }}>Résidence Parc · 2026</span>
+        <span style={{ fontSize: 14, color: COLORS.textMuted, marginLeft: "auto" }}>Parc Residence · 2026</span>
       </div>
 
       {/* Month headers */}

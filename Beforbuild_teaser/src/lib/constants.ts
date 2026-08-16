@@ -58,27 +58,32 @@ export const MODULE_SLIDE_DURATION = (mod: (typeof MODULE_SCENES)[number]) =>
 
 export const MODULES = [
   {
-    name: "Bilan",
+    key: "bilan",
+    name: "Financials",
     subtitle: "Financial tracking & simulations",
     subtitle2: "Standardized profit plan & real-time cash flow",
   },
   {
-    name: "Contrats",
+    key: "contrats",
+    name: "Contracts",
     subtitle: "Contract management & signatures",
     subtitle2: "Amendments, service orders & e-signatures",
   },
   {
+    key: "planning",
     name: "Planning",
     subtitle: "Gantt planning & milestones",
     subtitle2: "Critical path & proactive alerts",
   },
   {
+    key: "documents",
     name: "Documents",
     subtitle: "Smart document management & AI",
     subtitle2: "Automatic OCR & AI indexing",
   },
   {
-    name: "Commercial",
+    key: "commercial",
+    name: "Sales",
     subtitle: "CRM & VEFA reservations",
     subtitle2: "Dynamic price grid & buyer pipeline",
   },

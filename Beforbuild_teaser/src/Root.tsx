@@ -1,6 +1,6 @@
 import { Composition } from "remotion";
 import { BeForBuildTeaser } from "./Composition";
-import { LinkedInBanner } from "./scenes/LinkedInBanner";
+import { LinkedInBanner, LinkedInBannerEn } from "./scenes/LinkedInBanner";
 import { FPS } from "./lib/constants";
 
 // Logo(60) + Hook(268) + Modules(1471) + IA(249) + CTA(175) − 4×15 transitions
@@ -20,6 +20,14 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="LinkedInBanner"
         component={LinkedInBanner}
+        durationInFrames={1}
+        fps={FPS}
+        width={1584}
+        height={396}
+      />
+      <Composition
+        id="LinkedInBannerEn"
+        component={LinkedInBannerEn}
         durationInFrames={1}
         fps={FPS}
         width={1584}

@@ -8,7 +8,7 @@ const CONTRATS = [
   {
     numero: "CT-2026-001",
     type: "Architect",
-    objet: "Full MOE mission · Résidence Parc",
+    objet: "Full MOE mission · Parc Residence",
     partie: "Archi & Associates Studio",
     montant: "€185,000",
     statut: "Signed",
