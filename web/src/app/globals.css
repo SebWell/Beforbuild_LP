@@ -867,11 +867,6 @@ h3 {
   margin-top: 24px;
 }
 
-.pricing-grid-single {
-  grid-template-columns: 1fr;
-  max-width: 640px;
-}
-
 .pricing-signatures {
   font-size: 13px;
   font-weight: 600;
@@ -963,6 +958,11 @@ h3 {
   align-items: start;
   max-width: 820px;
   margin: 40px auto 0;
+}
+
+.pricing-grid-single {
+  grid-template-columns: 1fr;
+  max-width: 640px;
 }
 
 .pricing-card {
