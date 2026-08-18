@@ -178,15 +178,17 @@
   "tarifs.faqs.0.0": "How much does BeForBuild cost?",
   "tarifs.faqs.0.1": "BeForBuild offers <strong>one single plan per project</strong>: the one-off lifetime payment at €1,490 excl. VAT, or the annual subscription at €690 excl. VAT. No more monthly subscription. All modules are included and members are unlimited per project.",
   "tarifs.faqs.1.0": "What is the difference between the one-off payment and annual?",
-  "tarifs.faqs.1.1": "The <strong>one-off lifetime payment</strong> (€1,490 excl. VAT) is yours forever: 150 electronic signatures included and unlimited use over time. The <strong>annual subscription</strong> (€690 excl. VAT/year) renews access each year and includes 50 signatures per year.",
+  "tarifs.faqs.1.1": "The <strong>one-off lifetime payment</strong> (€1,490 excl. VAT) is yours forever: 150 electronic signatures included, €100 of AI credits included and unlimited use over time. The <strong>annual subscription</strong> (€690 excl. VAT/year) renews access each year and includes 50 signatures per year, with €100 of AI credits included each year.",
   "tarifs.faqs.2.0": "Can I run feasibility studies before buying a project?",
   "tarifs.faqs.2.1": "Yes. From your <strong>first signed project</strong>, create <strong>unlimited feasibility studies</strong> with the Bilan module only, at no extra cost. A developer can test opportunities freely: as soon as a feasibility is validated, it becomes a project.",
   "tarifs.faqs.3.0": "Is the price per user?",
   "tarifs.faqs.3.1": "No, the price is <strong>per project</strong>, not per user. Internal and external members are <strong>unlimited</strong> and included, on the same project.",
   "tarifs.faqs.4.0": "How do AI credits and signatures work?",
-  "tarifs.faqs.4.1": "<strong>AI credits</strong> are sold in optional packs of €200, €500 or €1,000. <strong>Signature refills</strong> (50 signatures) cost €100. Both add to the plan according to your needs.",
+  "tarifs.faqs.4.1": "<strong>AI credits</strong> are sold in optional packs of €200, €500 or €1,000, billed at real usage cost. <strong>€100 of AI credits are included</strong> with the licence (once for the one-off payment, every year for the annual plan) to test AI at no cost from activation. <strong>Signature refills</strong> (50 signatures) cost €100.",
   "tarifs.faqs.5.0": "Are prices VAT included?",
   "tarifs.faqs.5.1": "Displayed prices are <strong>excl. VAT</strong>. French VAT of 20% is added to the amount.",
   "tarifs.faqs.6.0": "How do I activate my project?",
-  "tarifs.faqs.6.1": "Online sign-up is being redesigned. <strong>Request a demo</strong> or contact us to activate your project on the plan of your choice."
+  "tarifs.faqs.6.1": "Online sign-up is being redesigned. <strong>Request a demo</strong> or contact us to activate your project on the plan of your choice.",
+  "pricing.plan.credits_gift_onetime": "€100 of AI credits included",
+  "pricing.plan.credits_gift_annual": "€100 of AI credits included each year"
 }

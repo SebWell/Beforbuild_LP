@@ -114,7 +114,7 @@ const DICT = {
     website_desc:
       "Logiciel promoteur immobilier avec agents IA intégrés : Bilan, Contrats, Planning, Documents, Commercial. Signature électronique. Demandez une démo.",
     aggregate_offer_desc:
-      "Une seule offre par projet : paiement unique à vie 1 490 € HT ou abonnement annuel 690 € HT, TVA en sus. Membres illimités, tous les modules inclus.",
+      "Une seule offre par projet : paiement unique à vie 1 490 € HT ou abonnement annuel 690 € HT, TVA en sus. 100 € de crédits IA offerts, membres illimités, tous les modules inclus.",
     offer_discovery_desc:
       "Offre Pro par projet : paiement unique à vie 1 490 € HT. Tous les modules, 150 signatures, membres illimités, utilisation illimitée dans le temps.",
     offer_solo_desc:
@@ -122,8 +122,8 @@ const DICT = {
     offer_team_desc:
       "Offre Pro par projet : paiement unique à vie 1 490 € HT. Tous les modules, 150 signatures, membres illimités, utilisation illimitée dans le temps.",
     offer_pro_desc:
-      "Offre Pro par projet : paiement unique à vie 1 490 € HT. Tous les modules, 150 signatures, membres illimités, utilisation illimitée dans le temps.",
-    offer_pro_annual_desc: "Offre Pro par projet : abonnement annuel 690 € HT/an. Tous les modules, 50 signatures par an, membres illimités.",
+      "Offre Pro par projet : paiement unique à vie 1 490 € HT. Tous les modules, 150 signatures, 100 € de crédits IA offerts, membres illimités.",
+    offer_pro_annual_desc: "Offre Pro par projet : abonnement annuel 690 € HT/an. Tous les modules, 50 signatures par an, 100 € de crédits IA offerts par an, membres illimités.",
     module_offer_desc: "Paiement unique par projet, prix HT. Module inclus avec les autres modules.",
     tarifs_offer_catalog: "Offre BeForBuild : Pro",
     tarifs_offer_desc: "Forfait {tier} en paiement unique par projet, prix HT.",
@@ -157,7 +157,7 @@ const DICT = {
     website_desc:
       "Property developer software with built-in AI agents: Bilan, Contrats, Planning, Documents, Commercial. Electronic signature. Request a demo.",
     aggregate_offer_desc:
-      "A single plan per project: one-off lifetime payment €1,490 excl. VAT or annual subscription €690 excl. VAT. Unlimited members, all modules included.",
+      "A single plan per project: one-off lifetime payment €1,490 excl. VAT or annual subscription €690 excl. VAT. €100 of AI credits included, unlimited members, all modules included.",
     offer_discovery_desc:
       "Pro plan per project: one-off lifetime payment €1,490 excl. VAT. All modules, 150 signatures, unlimited members, unlimited use over time.",
     offer_solo_desc:
@@ -165,8 +165,8 @@ const DICT = {
     offer_team_desc:
       "Pro plan per project: one-off lifetime payment €1,490 excl. VAT. All modules, 150 signatures, unlimited members, unlimited use over time.",
     offer_pro_desc:
-      "Pro plan per project: one-off lifetime payment €1,490 excl. VAT. All modules, 150 signatures, unlimited members, unlimited use over time.",
-    offer_pro_annual_desc: "Pro plan per project: annual subscription €690 excl. VAT/year. All modules, 50 signatures per year, unlimited members.",
+      "Pro plan per project: one-off lifetime payment €1,490 excl. VAT. All modules, 150 signatures, €100 of AI credits included, unlimited members.",
+    offer_pro_annual_desc: "Pro plan per project: annual subscription €690 excl. VAT/year. All modules, 50 signatures per year, €100 of AI credits included each year, unlimited members.",
     module_offer_desc: "One-off payment per project, excl. VAT. Module included with the other modules.",
     tarifs_offer_catalog: "BeForBuild plan: Pro",
     tarifs_offer_desc: "{tier} plan, one-off payment per project, excl. VAT.",
@@ -200,7 +200,7 @@ const DICT = {
     website_desc:
       "Software para promotores inmobiliarios con agentes IA integrados: Bilan, Contrats, Planning, Documents, Commercial. Firma electrónica. Solicite una demo.",
     aggregate_offer_desc:
-      "Un único plan por proyecto: pago único de por vida 1.490 € sin IVA o suscripción anual 690 € sin IVA. Miembros ilimitados, todos los módulos incluidos.",
+      "Un único plan por proyecto: pago único de por vida 1.490 € sin IVA o suscripción anual 690 € sin IVA. 100 € de créditos IA incluidos, miembros ilimitados, todos los módulos incluidos.",
     offer_discovery_desc:
       "Plan Pro por proyecto: pago único de por vida 1.490 € sin IVA. Todos los módulos, 150 firmas, miembros ilimitados, uso ilimitado en el tiempo.",
     offer_solo_desc:
@@ -208,8 +208,8 @@ const DICT = {
     offer_team_desc:
       "Plan Pro por proyecto: pago único de por vida 1.490 € sin IVA. Todos los módulos, 150 firmas, miembros ilimitados, uso ilimitado en el tiempo.",
     offer_pro_desc:
-      "Plan Pro por proyecto: pago único de por vida 1.490 € sin IVA. Todos los módulos, 150 firmas, miembros ilimitados, uso ilimitado en el tiempo.",
-    offer_pro_annual_desc: "Plan Pro por proyecto: suscripción anual 690 € sin IVA/año. Todos los módulos, 50 firmas por año, miembros ilimitados.",
+      "Plan Pro por proyecto: pago único de por vida 1.490 € sin IVA. Todos los módulos, 150 firmas, 100 € de créditos IA incluidos, miembros ilimitados.",
+    offer_pro_annual_desc: "Plan Pro por proyecto: suscripción anual 690 € sin IVA/año. Todos los módulos, 50 firmas por año, 100 € de créditos IA incluidos cada año, miembros ilimitados.",
     module_offer_desc: "Pago único por proyecto, IVA no incl. Módulo incluido con los demás módulos.",
     tarifs_offer_catalog: "Plan de BeForBuild: Pro",
     tarifs_offer_desc: "Plan {tier} con pago único por proyecto, precio sin IVA.",
@@ -243,7 +243,7 @@ const DICT = {
     website_desc:
       "Software per promotori immobiliari con agenti IA integrati: Bilan, Contrats, Planning, Documents, Commercial. Firma elettronica. Richiedi una demo.",
     aggregate_offer_desc:
-      "Un solo piano per progetto: pagamento unico a vita 1.490 € IVA esclusa o abbonamento annuale 690 € IVA esclusa. Membri illimitati, tutti i moduli inclusi.",
+      "Un solo piano per progetto: pagamento unico a vita 1.490 € IVA esclusa o abbonamento annuale 690 € IVA esclusa. 100 € di crediti IA inclusi, membri illimitati, tutti i moduli inclusi.",
     offer_discovery_desc:
       "Piano Pro per progetto: pagamento unico a vita 1.490 € IVA esclusa. Tutti i moduli, 150 firme, membri illimitati, utilizzo illimitato nel tempo.",
     offer_solo_desc:
@@ -251,8 +251,8 @@ const DICT = {
     offer_team_desc:
       "Piano Pro per progetto: pagamento unico a vita 1.490 € IVA esclusa. Tutti i moduli, 150 firme, membri illimitati, utilizzo illimitato nel tempo.",
     offer_pro_desc:
-      "Piano Pro per progetto: pagamento unico a vita 1.490 € IVA esclusa. Tutti i moduli, 150 firme, membri illimitati, utilizzo illimitato nel tempo.",
-    offer_pro_annual_desc: "Piano Pro per progetto: abbonamento annuale 690 € IVA esclusa/anno. Tutti i moduli, 50 firme all'anno, membri illimitati.",
+      "Piano Pro per progetto: pagamento unico a vita 1.490 € IVA esclusa. Tutti i moduli, 150 firme, 100 € di crediti IA inclusi, membri illimitati.",
+    offer_pro_annual_desc: "Piano Pro per progetto: abbonamento annuale 690 € IVA esclusa/anno. Tutti i moduli, 50 firme all'anno, 100 € di crediti IA inclusi ogni anno, membri illimitati.",
     module_offer_desc: "Pagamento unico per progetto, IVA esclusa. Modulo incluso con gli altri moduli.",
     tarifs_offer_catalog: "Piano di BeForBuild: Pro",
     tarifs_offer_desc: "Piano {tier} con pagamento unico per progetto, prezzo IVA esclusa.",
@@ -286,7 +286,7 @@ const DICT = {
     website_desc:
       "Software für Bauträger mit integrierten KI-Agenten: Bilan, Contrats, Planning, Documents, Commercial. Elektronische Signatur. Demo anfragen.",
     aggregate_offer_desc:
-      "Ein einziger Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. oder Jahresabo 690 € zzgl. MwSt. Unbegrenzte Mitglieder, alle Module enthalten.",
+      "Ein einziger Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. oder Jahresabo 690 € zzgl. MwSt. 100 € KI-Credits inklusive, unbegrenzte Mitglieder, alle Module enthalten.",
     offer_discovery_desc:
       "Pro-Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. Alle Module, 150 Signaturen, unbegrenzte Mitglieder, unbegrenzte Nutzung.",
     offer_solo_desc:
@@ -294,8 +294,8 @@ const DICT = {
     offer_team_desc:
       "Pro-Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. Alle Module, 150 Signaturen, unbegrenzte Mitglieder, unbegrenzte Nutzung.",
     offer_pro_desc:
-      "Pro-Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. Alle Module, 150 Signaturen, unbegrenzte Mitglieder, unbegrenzte Nutzung.",
-    offer_pro_annual_desc: "Pro-Plan pro Projekt: Jahresabo 690 € zzgl. MwSt./Jahr. Alle Module, 50 Signaturen pro Jahr, unbegrenzte Mitglieder.",
+      "Pro-Plan pro Projekt: einmalige Lebenszahlung 1.490 € zzgl. MwSt. Alle Module, 150 Signaturen, 100 € KI-Credits inklusive, unbegrenzte Mitglieder.",
+    offer_pro_annual_desc: "Pro-Plan pro Projekt: Jahresabo 690 € zzgl. MwSt./Jahr. Alle Module, 50 Signaturen pro Jahr, 100 € KI-Credits pro Jahr, unbegrenzte Mitglieder.",
     module_offer_desc: "Einmalige Zahlung pro Projekt, zzgl. MwSt. Modul ist in den anderen Modulen enthalten.",
     tarifs_offer_catalog: "BeForBuild-Plan: Pro",
     tarifs_offer_desc: "{tier}-Plan mit einmaliger Zahlung pro Projekt, Preis zzgl. MwSt.",
@@ -329,7 +329,7 @@ const DICT = {
     website_desc:
       "Software voor projectontwikkelaars met geïntegreerde AI-agenten: Bilan, Contrats, Planning, Documents, Commercial. Elektronische handtekening. Demo aanvragen.",
     aggregate_offer_desc:
-      "Eén enkel plan per project: eenmalige levenslange betaling €1.490 excl. btw of jaarlijks abonnement €690 excl. btw. Onbeperkt leden, alle modules inbegrepen.",
+      "Eén enkel plan per project: eenmalige levenslange betaling €1.490 excl. btw of jaarlijks abonnement €690 excl. btw. €100 AI-credits inbegrepen, onbeperkt leden, alle modules inbegrepen.",
     offer_discovery_desc:
       "Pro-plan per project: eenmalige levenslange betaling €1.490 excl. btw. Alle modules, 150 handtekeningen, onbeperkt leden, onbeperkt gebruik.",
     offer_solo_desc:
@@ -337,8 +337,8 @@ const DICT = {
     offer_team_desc:
       "Pro-plan per project: eenmalige levenslange betaling €1.490 excl. btw. Alle modules, 150 handtekeningen, onbeperkt leden, onbeperkt gebruik.",
     offer_pro_desc:
-      "Pro-plan per project: eenmalige levenslange betaling €1.490 excl. btw. Alle modules, 150 handtekeningen, onbeperkt leden, onbeperkt gebruik.",
-    offer_pro_annual_desc: "Pro-abonnement per project: jaarlijks abonnement €690 excl. btw/jaar. Alle modules, 50 handtekeningen per jaar, onbeperkt leden.",
+      "Pro-plan per project: eenmalige levenslange betaling €1.490 excl. btw. Alle modules, 150 handtekeningen, €100 AI-credits inbegrepen, onbeperkt leden.",
+    offer_pro_annual_desc: "Pro-abonnement per project: jaarlijks abonnement €690 excl. btw/jaar. Alle modules, 50 handtekeningen per jaar, €100 AI-credits elk jaar, onbeperkt leden.",
     module_offer_desc: "Eenmalige betaling per project, excl. btw. Module inbegrepen bij de andere modules.",
     tarifs_offer_catalog: "BeForBuild-abonnement: Pro",
     tarifs_offer_desc: "{tier}-abonnement met eenmalige betaling per project, prijs excl. btw.",

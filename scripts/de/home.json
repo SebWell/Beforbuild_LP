@@ -178,15 +178,17 @@
   "tarifs.faqs.0.0": "Was kostet BeForBuild?",
   "tarifs.faqs.0.1": "BeForBuild bietet <strong>einen einzigen Plan pro Projekt</strong>: die einmalige Lebenszahlung von 1.490 € zzgl. MwSt. oder das Jahresabo von 690 € zzgl. MwSt. Kein monatliches Abo mehr. Alle Module sind enthalten und die Mitglieder sind unbegrenzt pro Projekt.",
   "tarifs.faqs.1.0": "Was ist der Unterschied zwischen einmaliger Zahlung und Jahresabo?",
-  "tarifs.faqs.1.1": "Die <strong>einmalige Lebenszahlung</strong> (1.490 € zzgl. MwSt.) gehört Ihnen für immer: 150 elektronische Signaturen enthalten und unbegrenzte Nutzung. Das <strong>Jahresabo</strong> (690 € zzgl. MwSt./Jahr) verlängert den Zugang jedes Jahr und enthält 50 Signaturen pro Jahr.",
+  "tarifs.faqs.1.1": "Die <strong>einmalige Lebenszahlung</strong> (1.490 € zzgl. MwSt.) gehört Ihnen für immer: 150 elektronische Signaturen enthalten, 100 € KI-Credits enthalten und unbegrenzte Nutzung. Das <strong>Jahresabo</strong> (690 € zzgl. MwSt./Jahr) verlängert den Zugang jedes Jahr und enthält 50 Signaturen pro Jahr, mit 100 € KI-Credits pro Jahr.",
   "tarifs.faqs.2.0": "Kann ich vor dem Kauf eines Projekts Machbarkeitsstudien erstellen?",
   "tarifs.faqs.2.1": "Ja. Ab dem <strong>ersten unterschriebenen Projekt</strong> erstellen Sie <strong>unbegrenzte Machbarkeitsstudien</strong> mit dem Bilan-Modul allein, ohne zusätzliche Kosten. Ein Bauträger kann Chancen frei testen: Sobald eine Studie validiert ist, wird sie zum Projekt.",
   "tarifs.faqs.3.0": "Ist der Preis pro Nutzer?",
   "tarifs.faqs.3.1": "Nein, der Preis ist <strong>pro Projekt</strong>, nicht pro Nutzer. Interne und externe Mitglieder sind <strong>unbegrenzt</strong> und enthalten, auf demselben Projekt.",
   "tarifs.faqs.4.0": "Wie funktionieren KI-Credits und Signaturen?",
-  "tarifs.faqs.4.1": "Die <strong>KI-Credits</strong> werden in optionalen Packs von 200 €, 500 € oder 1.000 € verkauft. <strong>Signatur-Aufladungen</strong> (50 Signaturen) kosten 100 €. Beide ergänzen den Plan je nach Bedarf.",
+  "tarifs.faqs.4.1": "Die <strong>KI-Credits</strong> werden in optionalen Packs von 200 €, 500 € oder 1.000 € verkauft, abgerechnet zum tatsächlichen Verbrauch. <strong>100 € KI-Credits sind enthalten</strong> mit der Lizenz (einmal bei der Einmalzahlung, jedes Jahr beim Jahresplan), um KI ab Aktivierung ohne Kosten zu testen. <strong>Signatur-Aufladungen</strong> (50 Signaturen) kosten 100 €.",
   "tarifs.faqs.5.0": "Sind die Preise inkl. MwSt.?",
   "tarifs.faqs.5.1": "Die angezeigten Preise sind <strong>zzgl. MwSt.</strong>. Die französische MwSt. von 20 % wird hinzugerechnet.",
   "tarifs.faqs.6.0": "Wie aktiviere ich mein Projekt?",
-  "tarifs.faqs.6.1": "Die Online-Registrierung wird überarbeitet. <strong>Fragen Sie eine Demo an</strong> oder kontaktieren Sie uns, um Ihr Projekt auf dem Plan Ihrer Wahl zu aktivieren."
+  "tarifs.faqs.6.1": "Die Online-Registrierung wird überarbeitet. <strong>Fragen Sie eine Demo an</strong> oder kontaktieren Sie uns, um Ihr Projekt auf dem Plan Ihrer Wahl zu aktivieren.",
+  "pricing.plan.credits_gift_onetime": "100 € KI-Credits inklusive",
+  "pricing.plan.credits_gift_annual": "100 € KI-Credits pro Jahr inklusive"
 }

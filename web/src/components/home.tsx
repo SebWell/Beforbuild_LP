@@ -47,6 +47,8 @@ export type HomeData = {
       highlights?: number[];
       signatures_onetime: string;
       signatures_annual: string;
+      credits_gift_onetime: string;
+      credits_gift_annual: string;
       cta_onetime: string;
       cta_annual: string;
     };

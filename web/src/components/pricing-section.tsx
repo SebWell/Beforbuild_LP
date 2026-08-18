@@ -20,6 +20,8 @@ type Plan = {
   highlights?: number[];
   signatures_onetime: string;
   signatures_annual: string;
+  credits_gift_onetime: string;
+  credits_gift_annual: string;
   cta_onetime: string;
   cta_annual: string;
 };
@@ -98,6 +100,10 @@ export function PricingSection({
             </p>
             <p className="pricing-signatures">
               {isOnetime ? plan.signatures_onetime : plan.signatures_annual}
+            </p>
+            <p className="pricing-credits-gift">
+              <Icon name="check" size={16} />
+              {isOnetime ? plan.credits_gift_onetime : plan.credits_gift_annual}
             </p>
             <div className="pack-includes">
               {plan.includes.map((item, i) => (

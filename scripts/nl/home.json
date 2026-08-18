@@ -178,15 +178,17 @@
   "tarifs.faqs.0.0": "Wat kost BeForBuild?",
   "tarifs.faqs.0.1": "BeForBuild biedt <strong>één enkel plan per project</strong>: de eenmalige levenslange betaling van €1.490 excl. btw, of het jaarlijkse abonnement van €690 excl. btw. Geen maandelijks abonnement meer. Alle modules zijn inbegrepen en leden zijn onbeperkt per project.",
   "tarifs.faqs.1.0": "Wat is het verschil tussen de eenmalige betaling en het jaarlijkse abonnement?",
-  "tarifs.faqs.1.1": "De <strong>eenmalige levenslange betaling</strong> (€1.490 excl. btw) is voor altijd van u: 150 elektronische handtekeningen inbegrepen en onbeperkt gebruik. Het <strong>jaarlijkse abonnement</strong> (€690 excl. btw/jaar) verlengt de toegang elk jaar en bevat 50 handtekeningen per jaar.",
+  "tarifs.faqs.1.1": "De <strong>eenmalige levenslange betaling</strong> (€1.490 excl. btw) is voor altijd van u: 150 elektronische handtekeningen inbegrepen, €100 AI-credits inbegrepen en onbeperkt gebruik. Het <strong>jaarlijkse abonnement</strong> (€690 excl. btw/jaar) verlengt de toegang elk jaar en bevat 50 handtekeningen per jaar, met €100 AI-credits elk jaar.",
   "tarifs.faqs.2.0": "Kan ik haalbaarheidsstudies doen voor ik een project koop?",
   "tarifs.faqs.2.1": "Ja. Vanaf het <strong>eerste ondertekende project</strong> maakt u <strong>onbeperkt haalbaarheidsstudies</strong> met alleen de Bilan-module, zonder extra kosten. Een projectontwikkelaar kan kansen vrij testen: zodra een studie is gevalideerd, wordt ze een project.",
   "tarifs.faqs.3.0": "Is de prijs per gebruiker?",
   "tarifs.faqs.3.1": "Nee, de prijs is <strong>per project</strong>, niet per gebruiker. Interne en externe leden zijn <strong>onbeperkt</strong> en inbegrepen, op hetzelfde project.",
   "tarifs.faqs.4.0": "Hoe werken AI-credits en handtekeningen?",
-  "tarifs.faqs.4.1": "De <strong>AI-credits</strong> worden verkocht in optionele pakketten van €200, €500 of €1.000. <strong>Handtekeningenaanvullingen</strong> (50 handtekeningen) kosten €100. Beide vullen het plan aan volgens uw behoeften.",
+  "tarifs.faqs.4.1": "De <strong>AI-credits</strong> worden verkocht in optionele pakketten van €200, €500 of €1.000, aangerekend tegen de werkelijke gebruikskost. <strong>€100 AI-credits zijn inbegrepen</strong> met de licentie (eenmalig voor de eenmalige betaling, elk jaar voor het jaarlijkse plan) om AI vanaf activatie zonder kosten te testen. <strong>Handtekeningenaanvullingen</strong> (50 handtekeningen) kosten €100.",
   "tarifs.faqs.5.0": "Zijn de prijzen inclusief btw?",
   "tarifs.faqs.5.1": "De getoonde prijzen zijn <strong>excl. btw</strong>. De Franse btw van 20 % wordt bij het bedrag opgeteld.",
   "tarifs.faqs.6.0": "Hoe activeer ik mijn project?",
-  "tarifs.faqs.6.1": "De online inschrijving wordt herwerkt. <strong>Vraag een demo aan</strong> of contacteer ons om uw project te activeren op het plan van uw keuze."
+  "tarifs.faqs.6.1": "De online inschrijving wordt herwerkt. <strong>Vraag een demo aan</strong> of contacteer ons om uw project te activeren op het plan van uw keuze.",
+  "pricing.plan.credits_gift_onetime": "€100 AI-credits inbegrepen",
+  "pricing.plan.credits_gift_annual": "€100 AI-credits elk jaar inbegrepen"
 }

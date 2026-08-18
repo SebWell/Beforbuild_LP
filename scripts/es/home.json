@@ -178,15 +178,17 @@
   "tarifs.faqs.0.0": "¿Cuánto cuesta BeForBuild?",
   "tarifs.faqs.0.1": "BeForBuild ofrece <strong>un único plan por proyecto</strong>: el pago único de por vida a 1.490 € sin IVA, o la suscripción anual a 690 € sin IVA. Ya no hay suscripción mensual. Todos los módulos están incluidos y los miembros son ilimitados por proyecto.",
   "tarifs.faqs.1.0": "¿Cuál es la diferencia entre el pago único y el anual?",
-  "tarifs.faqs.1.1": "El <strong>pago único de por vida</strong> (1.490 € sin IVA) es suyo para siempre: 150 firmas electrónicas incluidas y uso ilimitado en el tiempo. La <strong>suscripción anual</strong> (690 € sin IVA/año) renueva el acceso cada año e incluye 50 firmas al año.",
+  "tarifs.faqs.1.1": "El <strong>pago único de por vida</strong> (1.490 € sin IVA) es suyo para siempre: 150 firmas electrónicas incluidas, 100 € de créditos IA incluidos y uso ilimitado en el tiempo. La <strong>suscripción anual</strong> (690 € sin IVA/año) renueva el acceso cada año e incluye 50 firmas al año, con 100 € de créditos IA incluidos cada año.",
   "tarifs.faqs.2.0": "¿Puedo hacer estudios de viabilidad antes de comprar un proyecto?",
   "tarifs.faqs.2.1": "Sí. Desde el <strong>primer proyecto firmado</strong>, cree <strong>estudios de viabilidad ilimitados</strong> con solo el módulo Bilan, sin coste adicional. Un promotor puede probar oportunidades libremente: cuando un estudio se valida, se convierte en proyecto.",
   "tarifs.faqs.3.0": "¿El precio es por usuario?",
   "tarifs.faqs.3.1": "No, el precio es <strong>por proyecto</strong>, no por usuario. Los miembros internos y externos son <strong>ilimitados</strong> e incluidos, en el mismo proyecto.",
   "tarifs.faqs.4.0": "¿Cómo funcionan los créditos IA y las firmas?",
-  "tarifs.faqs.4.1": "Los <strong>créditos IA</strong> se venden en packs opcionales de 200 €, 500 € o 1.000 €. Las <strong>recargas de firmas</strong> (50 firmas) cuestan 100 €. Ambos se añaden al plan según sus necesidades.",
+  "tarifs.faqs.4.1": "Los <strong>créditos IA</strong> se venden en packs opcionales de 200 €, 500 € o 1.000 €, con débito al coste real de uso. <strong>Se incluyen 100 € de créditos IA</strong> con la licencia (una vez para el pago único, cada año para el plan anual) para probar la IA sin coste desde la activación. Las <strong>recargas de firmas</strong> (50 firmas) cuestan 100 €.",
   "tarifs.faqs.5.0": "¿Los precios incluyen el IVA?",
   "tarifs.faqs.5.1": "Los precios mostrados son <strong>sin IVA</strong>. Se añade el IVA francés del 20 % al importe.",
   "tarifs.faqs.6.0": "¿Cómo activo mi proyecto?",
-  "tarifs.faqs.6.1": "El registro en línea está en remodelación. <strong>Solicite una demo</strong> o contáctenos para activar su proyecto en el plan que elija."
+  "tarifs.faqs.6.1": "El registro en línea está en remodelación. <strong>Solicite una demo</strong> o contáctenos para activar su proyecto en el plan que elija.",
+  "pricing.plan.credits_gift_onetime": "100 € de créditos IA incluidos",
+  "pricing.plan.credits_gift_annual": "100 € de créditos IA incluidos cada año"
 }

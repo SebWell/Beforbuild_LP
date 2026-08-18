@@ -44,7 +44,7 @@ const L: Record<Lang, Record<string, string>> = {
     f_3: "3. Pilotez vos opérations · Dashboards temps réel, alertes automatiques, IA à votre service.",
     tarification: "## Tarification",
     tarif_intro: "Une offre unique par projet, hors taxes (TVA française de 20 % en sus). Sans abonnement mensuel : paiement unique à vie ou abonnement annuel, au choix.",
-    tarif_all: "L'offre Pro inclut les {count} modules ({modules}), la signature électronique, l'agent IA transversal et l'hébergement sécurisé en France (Supabase EU + Cloudflare). Membres internes et externes illimités par projet, et études de faisabilité illimitées (module Bilan seul) dès le premier projet signé. Paiement unique à vie ou abonnement annuel, au choix.",
+    tarif_all: "L'offre Pro inclut les {count} modules ({modules}), la signature électronique, l'agent IA transversal et l'hébergement sécurisé en France (Supabase EU + Cloudflare). Membres internes et externes illimités par projet, et études de faisabilité illimitées (module Bilan seul) dès le premier projet signé. 100 € de crédits IA offerts. Paiement unique à vie ou abonnement annuel, au choix.",
     inscription: "Activation sur rendez-vous : offre Pro. Plus de 10 projets actifs ou besoin d'un accompagnement dédié : démonstration personnalisée via {cal}",
     expertise: "## Expertise",
     exp_1: "17 ans d'expérience terrain en promotion immobilière",
@@ -101,7 +101,7 @@ price_suffix: "HT, paiement unique par projet",
     f_3: "3. Run your projects · Real-time dashboards, automatic alerts, AI at your service.",
     tarification: "## Pricing",
     tarif_intro: "One single plan per project, excl. VAT (French VAT 20% added). No monthly subscription: one-off lifetime payment or annual subscription, your choice.",
-    tarif_all: "The Pro plan includes the {count} modules ({modules}), the electronic signature, the cross-module AI agent and secure hosting in France (Supabase EU + Cloudflare). Unlimited internal and external members per project, and unlimited feasibility studies (Bilan module only) from your first signed project. One-off lifetime payment or annual subscription, your choice.",
+    tarif_all: "The Pro plan includes the {count} modules ({modules}), the electronic signature, the cross-module AI agent and secure hosting in France (Supabase EU + Cloudflare). Unlimited internal and external members per project, and unlimited feasibility studies (Bilan module only) from your first signed project. €100 of AI credits included. One-off lifetime payment or annual subscription, your choice.",
     inscription: "Activation by appointment: Pro plan. More than 10 active projects or need dedicated support: personalised demonstration via {cal}",
     expertise: "## Expertise",
     exp_1: "17 years of hands-on experience in property development",
@@ -158,7 +158,7 @@ price_suffix: "excl. VAT, one-off payment per project",
     f_3: "3. Dirija sus operaciones · Paneles en tiempo real, alertas automáticas, IA a su servicio.",
     tarification: "## Precios",
     tarif_intro: "Un único plan por proyecto, sin IVA (se añade el IVA francés del 20 %). Sin suscripción mensual: pago único de por vida o suscripción anual, a elegir.",
-    tarif_all: "El plan Pro incluye los {count} módulos ({modules}), la firma electrónica, el agente IA transversal y el alojamiento seguro en Francia (Supabase EU + Cloudflare). Miembros internos y externos ilimitados por proyecto, y estudios de viabilidad ilimitados (solo módulo Bilan) desde el primer proyecto firmado. Pago único de por vida o suscripción anual, a elegir.",
+    tarif_all: "El plan Pro incluye los {count} módulos ({modules}), la firma electrónica, el agente IA transversal y el alojamiento seguro en Francia (Supabase EU + Cloudflare). Miembros internos y externos ilimitados por proyecto, y estudios de viabilidad ilimitados (solo módulo Bilan) desde el primer proyecto firmado. 100 € de créditos IA incluidos. Pago único de por vida o suscripción anual, a elegir.",
     inscription: "Activación con cita previa: plan Pro. Más de 10 proyectos activos o necesita acompañamiento dedicado: demostración personalizada vía {cal}",
     expertise: "## Experiencia",
     exp_1: "17 años de experiencia sobre el terreno en promoción inmobiliaria",
@@ -215,7 +215,7 @@ price_suffix: "IVA no incl., pago único por proyecto",
     f_3: "3. Gestite le vostre operazioni · Dashboard in tempo reale, alert automatici, IA al vostro servizio.",
     tarification: "## Prezzi",
     tarif_intro: "Un unico piano per progetto, IVA esclusa (IVA francese 20 % aggiunta). Senza abbonamento mensile: pagamento unico a vita o abbonamento annuale, a scelta.",
-    tarif_all: "Il piano Pro include i {count} moduli ({modules}), la firma elettronica, l'agente IA trasversale e l'hosting sicuro in Francia (Supabase EU + Cloudflare). Membri interni ed esterni illimitati per progetto, e studi di fattibilità illimitati (solo modulo Bilan) dal primo progetto firmato. Pagamento unico a vita o abbonamento annuale, a scelta.",
+    tarif_all: "Il piano Pro include i {count} moduli ({modules}), la firma elettronica, l'agente IA trasversale e l'hosting sicuro in Francia (Supabase EU + Cloudflare). Membri interni ed esterni illimitati per progetto, e studi di fattibilità illimitati (solo modulo Bilan) dal primo progetto firmato. 100 € di crediti IA inclusi. Pagamento unico a vita o abbonamento annuale, a scelta.",
     inscription: "Attivazione su appuntamento: piano Pro. Più di 10 progetti attivi o serve un accompagnamento dedicato: dimostrazione personalizzata via {cal}",
     expertise: "## Esperienza",
     exp_1: "17 anni di esperienza sul campo nella promozione immobiliare",
@@ -272,7 +272,7 @@ price_suffix: "IVA esclusa, pagamento unico per progetto",
     f_3: "3. Projekte steuern · Echtzeit-Dashboards, automatische Warnungen, KI zu Ihren Diensten.",
     tarification: "## Preise",
     tarif_intro: "Ein einziger Plan pro Projekt, zzgl. MwSt. (französische MwSt. 20 %). Kein monatliches Abo: einmalige Lebenszahlung oder Jahresabo, nach Wahl.",
-    tarif_all: "Der Pro-Plan umfasst die {count} Module ({modules}), die elektronische Signatur, den übergreifenden KI-Agenten und sicheres Hosting in Frankreich (Supabase EU + Cloudflare). Unbegrenzte interne und externe Mitglieder pro Projekt und unbegrenzte Machbarkeitsstudien (nur Bilan-Modul) ab dem ersten unterschriebenen Projekt. Einmalige Lebenszahlung oder Jahresabo, nach Wahl.",
+    tarif_all: "Der Pro-Plan umfasst die {count} Module ({modules}), die elektronische Signatur, den übergreifenden KI-Agenten und sicheres Hosting in Frankreich (Supabase EU + Cloudflare). Unbegrenzte interne und externe Mitglieder pro Projekt und unbegrenzte Machbarkeitsstudien (nur Bilan-Modul) ab dem ersten unterschriebenen Projekt. 100 € KI-Credits inklusive. Einmalige Lebenszahlung oder Jahresabo, nach Wahl.",
     inscription: "Aktivierung nach Termin: Pro-Plan. Mehr als 10 aktive Projekte oder Bedarf an begleiteter Einführung: persönliche Demonstration über {cal}",
     expertise: "## Erfahrung",
     exp_1: "17 Jahre Praxiserfahrung in der Projektentwicklung",
@@ -329,7 +329,7 @@ price_suffix: "zzgl. MwSt., einmalige Zahlung pro Projekt",
     f_3: "3. Stuur uw projecten · Realtime dashboards, automatische waarschuwingen, AI tot uw dienst.",
     tarification: "## Prijzen",
     tarif_intro: "Eén enkel plan per project, excl. btw (Franse btw 20 %). Geen maandelijks abonnement: eenmalige levenslange betaling of jaarlijks abonnement, naar keuze.",
-    tarif_all: "Het Pro-abonnement omvat de {count} modules ({modules}), de elektronische handtekening, de transversale AI-agent en veilige hosting in Frankrijk (Supabase EU + Cloudflare). Onbeperkt interne en externe leden per project, en onbeperkt haalbaarheidsstudies (alleen Bilan-module) vanaf het eerste ondertekende project. Eenmalige levenslange betaling of jaarlijks abonnement, naar keuze.",
+    tarif_all: "Het Pro-abonnement omvat de {count} modules ({modules}), de elektronische handtekening, de transversale AI-agent en veilige hosting in Frankrijk (Supabase EU + Cloudflare). Onbeperkt interne en externe leden per project, en onbeperkt haalbaarheidsstudies (alleen Bilan-module) vanaf het eerste ondertekende project. €100 AI-credits inbegrepen. Eenmalige levenslange betaling of jaarlijks abonnement, naar keuze.",
     inscription: "Activatie op afspraak: Pro-abonnement. Meer dan 10 actieve projecten of behoefte aan begeleide implementatie: gepersonaliseerde demonstratie via {cal}",
     expertise: "## Ervaring",
     exp_1: "17 jaar praktijkervaring in vastgoedontwikkeling",
@@ -396,15 +396,16 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     plan?: {
       name?: string; tagline?: string; price_onetime?: string; price_annual?: string;
       detail_onetime?: string; detail_annual?: string;
-      signatures_onetime?: string; signatures_annual?: string; includes?: string[];
+      signatures_onetime?: string; signatures_annual?: string;
+      credits_gift_onetime?: string; credits_gift_annual?: string; includes?: string[];
     };
     consumables?: { name?: string; price?: string }[];
     disclaimer?: string;
   };
   const plan = pricing.plan ?? {};
   const planLines = [
-    `- **${plan.name ?? "Pro"}** · paiement unique à vie ${plan.price_onetime ?? ""} (${plan.detail_onetime ?? ""}). ${plan.tagline ?? ""}. ${(plan.includes ?? []).join(", ")}. ${plan.signatures_onetime ?? ""}.`,
-    `- **${plan.name ?? "Pro"}** · annuel ${plan.price_annual ?? ""} (${plan.detail_annual ?? ""}). ${(plan.includes ?? []).join(", ")}. ${plan.signatures_annual ?? ""}.`,
+    `- **${plan.name ?? "Pro"}** · paiement unique à vie ${plan.price_onetime ?? ""} (${plan.detail_onetime ?? ""}). ${plan.tagline ?? ""}. ${(plan.includes ?? []).join(", ")}. ${plan.signatures_onetime ?? ""}. ${plan.credits_gift_onetime ?? ""}.`,
+    `- **${plan.name ?? "Pro"}** · annuel ${plan.price_annual ?? ""} (${plan.detail_annual ?? ""}). ${(plan.includes ?? []).join(", ")}. ${plan.signatures_annual ?? ""}. ${plan.credits_gift_annual ?? ""}.`,
     ...(pricing.consumables ?? []).map(
       (c) => `- **${c.name ?? ""}** · ${c.price ?? ""} (optionnel)`,
     ),
