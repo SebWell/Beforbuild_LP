@@ -873,6 +873,7 @@ h3 {
   color: var(--brand-dark);
   background: var(--brand-light);
   padding: 8px 12px;
+  text-align: right;
   border-radius: 6px;
   margin-bottom: 16px;
 }
@@ -880,6 +881,7 @@ h3 {
 .pricing-credits-gift {
   display: flex;
   align-items: flex-start;
+  justify-content: flex-end;
   gap: 8px;
   font-size: 14px;
   font-weight: 700;
@@ -890,6 +892,7 @@ h3 {
   border-radius: 6px;
   margin-bottom: 16px;
   line-height: 1.4;
+  text-align: right;
 }
 
 .pricing-credits-gift svg {
@@ -1012,6 +1015,7 @@ h3 {
   letter-spacing: -0.03em;
   line-height: 1;
   margin-bottom: 8px;
+  text-align: right;
 }
 
 .pricing-price .period {
@@ -1026,6 +1030,7 @@ h3 {
   color: var(--brand);
   margin-bottom: 20px;
   min-height: 18px;
+  text-align: right;
 }
 
 .pricing-cta {
