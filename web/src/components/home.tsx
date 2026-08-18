@@ -36,18 +36,22 @@ export type HomeData = {
   pricing: {
     header_title: string;
     header_desc: string;
-    tiers: {
-      key: string;
+    plan: {
       name: string;
       tagline: string;
-      price: string;
-      detail: string;
+      price_onetime: string;
+      price_annual: string;
+      detail_onetime: string;
+      detail_annual: string;
       includes: string[];
       highlights?: number[];
-      cta: string;
-      highlighted: boolean;
-      badge?: string;
-    }[];
+      signatures_onetime: string;
+      signatures_annual: string;
+      cta_onetime: string;
+      cta_annual: string;
+    };
+    consumables_title: string;
+    consumables: { name: string; price: string }[];
     disclaimer: string;
     custom: { text: string; cta: string };
   };
@@ -390,6 +394,9 @@ export function Home({
       {/* PRICING */}
       <PricingSection
         pricing={d.pricing}
+        onetimeLabel={dict.pricing_onetime}
+        annualLabel={dict.pricing_annual}
+        consumablesTitle={d.pricing.consumables_title}
         lang={lang}
       />
 

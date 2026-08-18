@@ -43,9 +43,9 @@ const L: Record<Lang, Record<string, string>> = {
     f_2: "2. Importez vos projets · Documents, bilans, paramétrage. La plateforme s'adapte à votre organisation.",
     f_3: "3. Pilotez vos opérations · Dashboards temps réel, alertes automatiques, IA à votre service.",
     tarification: "## Tarification",
-    tarif_intro: "Paiement unique par projet, hors taxes (TVA française de 20 % en sus). Sans abonnement récurrent : vous payez une fois et l'utilisation de la plateforme sur le projet est illimitée dans le temps.",
-    tarif_all: "Les deux forfaits incluent les {count} modules ({modules}), la signature électronique, l'agent IA transversal et l'hébergement sécurisé en France (Supabase EU + Cloudflare). Membres internes et externes illimités par projet, et études de faisabilité illimitées (module Bilan seul) dès le premier projet signé. Ils diffèrent par le nombre de requêtes IA et de signatures.",
-    inscription: "Activation sur rendez-vous : forfaits Pro et Scale. Plus de 10 projets actifs ou besoin d'un accompagnement dédié : démonstration personnalisée via {cal}",
+    tarif_intro: "Une offre unique par projet, hors taxes (TVA française de 20 % en sus). Sans abonnement mensuel : paiement unique à vie ou abonnement annuel, au choix.",
+    tarif_all: "L'offre Pro inclut les {count} modules ({modules}), la signature électronique, l'agent IA transversal et l'hébergement sécurisé en France (Supabase EU + Cloudflare). Membres internes et externes illimités par projet, et études de faisabilité illimitées (module Bilan seul) dès le premier projet signé. Paiement unique à vie ou abonnement annuel, au choix.",
+    inscription: "Activation sur rendez-vous : offre Pro. Plus de 10 projets actifs ou besoin d'un accompagnement dédié : démonstration personnalisée via {cal}",
     expertise: "## Expertise",
     exp_1: "17 ans d'expérience terrain en promotion immobilière",
     exp_2: "Secteur cible : promoteurs immobiliers, PME < 50 salariés, indépendants",
@@ -100,9 +100,9 @@ price_suffix: "HT, paiement unique par projet",
     f_2: "2. Import your projects · Documents, financial plans, configuration. The platform adapts to your organisation.",
     f_3: "3. Run your projects · Real-time dashboards, automatic alerts, AI at your service.",
     tarification: "## Pricing",
-    tarif_intro: "One-off payment per project, excl. VAT (French VAT 20% added). No recurring subscription: you pay once and the platform is usable on the project for as long as you need.",
-    tarif_all: "Both plans include the {count} modules ({modules}), the electronic signature, the cross-module AI agent and secure hosting in France (Supabase EU + Cloudflare). Unlimited internal and external members per project, and unlimited feasibility studies (Bilan module only) from your first signed project. They differ in the number of AI requests and signatures.",
-    inscription: "Activation by appointment: Pro and Scale plans. More than 10 active projects or need dedicated support: personalised demonstration via {cal}",
+    tarif_intro: "One single plan per project, excl. VAT (French VAT 20% added). No monthly subscription: one-off lifetime payment or annual subscription, your choice.",
+    tarif_all: "The Pro plan includes the {count} modules ({modules}), the electronic signature, the cross-module AI agent and secure hosting in France (Supabase EU + Cloudflare). Unlimited internal and external members per project, and unlimited feasibility studies (Bilan module only) from your first signed project. One-off lifetime payment or annual subscription, your choice.",
+    inscription: "Activation by appointment: Pro plan. More than 10 active projects or need dedicated support: personalised demonstration via {cal}",
     expertise: "## Expertise",
     exp_1: "17 years of hands-on experience in property development",
     exp_2: "Target market: property developers, SMEs < 50 employees, independents",
@@ -157,9 +157,9 @@ price_suffix: "excl. VAT, one-off payment per project",
     f_2: "2. Importe sus proyectos · Documentos, cuentas de resultados, configuración. La plataforma se adapta a su organización.",
     f_3: "3. Dirija sus operaciones · Paneles en tiempo real, alertas automáticas, IA a su servicio.",
     tarification: "## Precios",
-    tarif_intro: "Pago único por proyecto, sin IVA (se añade el IVA francés del 20 %). Sin suscripción recurrente: paga una vez y la plataforma es utilizable en el proyecto durante todo el tiempo que necesite.",
-    tarif_all: "Ambos planes incluyen los {count} módulos ({modules}), la firma electrónica, el agente IA transversal y el alojamiento seguro en Francia (Supabase EU + Cloudflare). Miembros internos y externos ilimitados por proyecto, y estudios de viabilidad ilimitados (solo módulo Bilan) desde el primer proyecto firmado. Se diferencian en el número de consultas IA y firmas.",
-    inscription: "Activación con cita previa: planes Pro y Scale. Más de 10 proyectos activos o necesita acompañamiento dedicado: demostración personalizada vía {cal}",
+    tarif_intro: "Un único plan por proyecto, sin IVA (se añade el IVA francés del 20 %). Sin suscripción mensual: pago único de por vida o suscripción anual, a elegir.",
+    tarif_all: "El plan Pro incluye los {count} módulos ({modules}), la firma electrónica, el agente IA transversal y el alojamiento seguro en Francia (Supabase EU + Cloudflare). Miembros internos y externos ilimitados por proyecto, y estudios de viabilidad ilimitados (solo módulo Bilan) desde el primer proyecto firmado. Pago único de por vida o suscripción anual, a elegir.",
+    inscription: "Activación con cita previa: plan Pro. Más de 10 proyectos activos o necesita acompañamiento dedicado: demostración personalizada vía {cal}",
     expertise: "## Experiencia",
     exp_1: "17 años de experiencia sobre el terreno en promoción inmobiliaria",
     exp_2: "Mercado objetivo: promotores inmobiliarios, pymes < 50 empleados, independientes",
@@ -214,9 +214,9 @@ price_suffix: "IVA no incl., pago único por proyecto",
     f_2: "2. Importate i vostri progetti · Documenti, bilanci, configurazione. La piattaforma si adatta alla vostra organizzazione.",
     f_3: "3. Gestite le vostre operazioni · Dashboard in tempo reale, alert automatici, IA al vostro servizio.",
     tarification: "## Prezzi",
-    tarif_intro: "Pagamento unico per progetto, IVA esclusa (IVA francese 20 % aggiunta). Senza abbonamento ricorrente: si paga una volta e la piattaforma è utilizzabile sul progetto per tutto il tempo necessario.",
-    tarif_all: "Entrambi i piani includono i {count} moduli ({modules}), la firma elettronica, l'agente IA trasversale e l'hosting sicuro in Francia (Supabase EU + Cloudflare). Membri interni ed esterni illimitati per progetto, e studi di fattibilità illimitati (solo modulo Bilan) dal primo progetto firmato. Si differenziano per numero di richieste IA e firme.",
-    inscription: "Attivazione su appuntamento: piani Pro e Scale. Più di 10 progetti attivi o serve un accompagnamento dedicato: dimostrazione personalizzata via {cal}",
+    tarif_intro: "Un unico piano per progetto, IVA esclusa (IVA francese 20 % aggiunta). Senza abbonamento mensile: pagamento unico a vita o abbonamento annuale, a scelta.",
+    tarif_all: "Il piano Pro include i {count} moduli ({modules}), la firma elettronica, l'agente IA trasversale e l'hosting sicuro in Francia (Supabase EU + Cloudflare). Membri interni ed esterni illimitati per progetto, e studi di fattibilità illimitati (solo modulo Bilan) dal primo progetto firmato. Pagamento unico a vita o abbonamento annuale, a scelta.",
+    inscription: "Attivazione su appuntamento: piano Pro. Più di 10 progetti attivi o serve un accompagnamento dedicato: dimostrazione personalizzata via {cal}",
     expertise: "## Esperienza",
     exp_1: "17 anni di esperienza sul campo nella promozione immobiliare",
     exp_2: "Mercato di riferimento: promotori immobiliari, PMI < 50 dipendenti, indipendenti",
@@ -271,9 +271,9 @@ price_suffix: "IVA esclusa, pagamento unico per progetto",
     f_2: "2. Projekte importieren · Dokumente, Bilanzen, Konfiguration. Die Plattform passt sich Ihrer Organisation an.",
     f_3: "3. Projekte steuern · Echtzeit-Dashboards, automatische Warnungen, KI zu Ihren Diensten.",
     tarification: "## Preise",
-    tarif_intro: "Einmalige Zahlung pro Projekt, zzgl. MwSt. (französische MwSt. 20 %). Keine wiederkehrende Abo-Gebühr: Sie zahlen einmal und die Plattform ist auf dem Projekt beliebig lange nutzbar.",
-    tarif_all: "Beide Pläne umfassen die {count} Module ({modules}), die elektronische Signatur, den übergreifenden KI-Agenten und sicheres Hosting in Frankreich (Supabase EU + Cloudflare). Unbegrenzte interne und externe Mitglieder pro Projekt und unbegrenzte Machbarkeitsstudien (nur Bilan-Modul) ab dem ersten unterschriebenen Projekt. Sie unterscheiden sich bei KI-Anfragen und Signaturen.",
-    inscription: "Aktivierung nach Termin: Pro- und Scale-Pläne. Mehr als 10 aktive Projekte oder Bedarf an begleiteter Einführung: persönliche Demonstration über {cal}",
+    tarif_intro: "Ein einziger Plan pro Projekt, zzgl. MwSt. (französische MwSt. 20 %). Kein monatliches Abo: einmalige Lebenszahlung oder Jahresabo, nach Wahl.",
+    tarif_all: "Der Pro-Plan umfasst die {count} Module ({modules}), die elektronische Signatur, den übergreifenden KI-Agenten und sicheres Hosting in Frankreich (Supabase EU + Cloudflare). Unbegrenzte interne und externe Mitglieder pro Projekt und unbegrenzte Machbarkeitsstudien (nur Bilan-Modul) ab dem ersten unterschriebenen Projekt. Einmalige Lebenszahlung oder Jahresabo, nach Wahl.",
+    inscription: "Aktivierung nach Termin: Pro-Plan. Mehr als 10 aktive Projekte oder Bedarf an begleiteter Einführung: persönliche Demonstration über {cal}",
     expertise: "## Erfahrung",
     exp_1: "17 Jahre Praxiserfahrung in der Projektentwicklung",
     exp_2: "Zielgruppe: Bauträger, KMU < 50 Mitarbeiter, Selbstständige",
@@ -328,9 +328,9 @@ price_suffix: "zzgl. MwSt., einmalige Zahlung pro Projekt",
     f_2: "2. Importeer uw projecten · Documenten, begrotingen, configuratie. Het platform past zich aan uw organisatie aan.",
     f_3: "3. Stuur uw projecten · Realtime dashboards, automatische waarschuwingen, AI tot uw dienst.",
     tarification: "## Prijzen",
-    tarif_intro: "Eenmalige betaling per project, excl. btw (Franse btw 20 %). Geen terugkerend abonnement: u betaalt eenmaal en de platform is op het project onbeperkt bruikbaar.",
-    tarif_all: "Beide abonnementen omvatten de {count} modules ({modules}), de elektronische handtekening, de transversale AI-agent en veilige hosting in Frankrijk (Supabase EU + Cloudflare). Onbeperkt interne en externe leden per project, en onbeperkt haalbaarheidsstudies (alleen Bilan-module) vanaf het eerste ondertekende project. Ze verschillen in het aantal AI-verzoeken en handtekeningen.",
-    inscription: "Activatie op afspraak: Pro- en Scale-abonnementen. Meer dan 10 actieve projecten of behoefte aan begeleide implementatie: gepersonaliseerde demonstratie via {cal}",
+    tarif_intro: "Eén enkel plan per project, excl. btw (Franse btw 20 %). Geen maandelijks abonnement: eenmalige levenslange betaling of jaarlijks abonnement, naar keuze.",
+    tarif_all: "Het Pro-abonnement omvat de {count} modules ({modules}), de elektronische handtekening, de transversale AI-agent en veilige hosting in Frankrijk (Supabase EU + Cloudflare). Onbeperkt interne en externe leden per project, en onbeperkt haalbaarheidsstudies (alleen Bilan-module) vanaf het eerste ondertekende project. Eenmalige levenslange betaling of jaarlijks abonnement, naar keuze.",
+    inscription: "Activatie op afspraak: Pro-abonnement. Meer dan 10 actieve projecten of behoefte aan begeleide implementatie: gepersonaliseerde demonstratie via {cal}",
     expertise: "## Ervaring",
     exp_1: "17 jaar praktijkervaring in vastgoedontwikkeling",
     exp_2: "Doelgroep: projectontwikkelaars, kmo's < 50 werknemers, zelfstandigen",
@@ -391,15 +391,24 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     .map((l) => `- ${l.h1}: ${SITE_URL}${l.path}`)
     .join("\n");
 
-  // Tarification depuis le contenu D1 localisé (tiers en paiement unique).
+  // Tarification depuis le contenu D1 localisé (offre unique Pro + consommables).
   const pricing = (home.pricing ?? {}) as {
-    tiers?: { name?: string; price?: string; tagline?: string; detail?: string; includes?: string[] }[];
+    plan?: {
+      name?: string; tagline?: string; price_onetime?: string; price_annual?: string;
+      detail_onetime?: string; detail_annual?: string;
+      signatures_onetime?: string; signatures_annual?: string; includes?: string[];
+    };
+    consumables?: { name?: string; price?: string }[];
     disclaimer?: string;
   };
-  const tierLines = (pricing.tiers ?? []).map(
-    (t) =>
-      `- **${t.name ?? ""}** · ${t.price ?? ""} (${t.detail ?? d.price_suffix}). ${t.tagline ?? ""}. ${(t.includes ?? []).join(", ")}.`,
-  );
+  const plan = pricing.plan ?? {};
+  const planLines = [
+    `- **${plan.name ?? "Pro"}** · paiement unique à vie ${plan.price_onetime ?? ""} (${plan.detail_onetime ?? ""}). ${plan.tagline ?? ""}. ${(plan.includes ?? []).join(", ")}. ${plan.signatures_onetime ?? ""}.`,
+    `- **${plan.name ?? "Pro"}** · annuel ${plan.price_annual ?? ""} (${plan.detail_annual ?? ""}). ${(plan.includes ?? []).join(", ")}. ${plan.signatures_annual ?? ""}.`,
+    ...(pricing.consumables ?? []).map(
+      (c) => `- **${c.name ?? ""}** · ${c.price ?? ""} (optionnel)`,
+    ),
+  ];
 
   return [
     d.h1,
@@ -445,7 +454,7 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
     "",
     d.tarif_intro,
     "",
-    ...tierLines,
+    ...planLines,
     "",
     fill(d.tarif_all, vars),
     "",

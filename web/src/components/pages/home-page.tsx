@@ -19,10 +19,9 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
   const dict = getDict(lang);
   const nav = settings.nav ?? { links: [], cta: dict.nav_cta };
 
-  // Noms des offres : tirés du contenu D1 localisé (2 forfaits paiement unique).
+  // Offre unique « Pro » par projet : paiement unique à vie OU annuel.
   const pricing = (d as HomeData).pricing;
-  const offerName = (i: number) =>
-    pricing?.tiers?.[i]?.name ?? ["Pro", "Scale"][i] ?? "";
+  const planName = pricing?.plan?.name ?? "Pro";
 
   const softwareDesc = dict.software_desc
     .replace("{count}", String(modules.length))
@@ -44,14 +43,14 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "EUR",
-          lowPrice: String(prices.get("team")?.amount ?? 1990),
-          highPrice: String(prices.get("pro")?.amount ?? 4990),
+          lowPrice: String(prices.get("pro_annual")?.amount ?? 690),
+          highPrice: String(prices.get("pro_onetime")?.amount ?? 1490),
           offerCount: "2",
           description: dict.aggregate_offer_desc,
           url: `${SITE_URL}/tarifs`,
           offers: [
-            { "@type": "Offer", name: offerName(0), price: String(prices.get("team")?.amount ?? 1990), priceCurrency: "EUR", description: dict.offer_team_desc, url: calFor(lang) },
-            { "@type": "Offer", name: offerName(1), price: String(prices.get("pro")?.amount ?? 4990), priceCurrency: "EUR", description: dict.offer_pro_desc, url: calFor(lang) },
+            { "@type": "Offer", name: planName, price: String(prices.get("pro_onetime")?.amount ?? 1490), priceCurrency: "EUR", description: dict.offer_pro_desc, url: calFor(lang) },
+            { "@type": "Offer", name: planName, price: String(prices.get("pro_annual")?.amount ?? 690), priceCurrency: "EUR", description: dict.offer_pro_annual_desc, url: calFor(lang) },
           ],
         },
         featureList: modules.map((m) => `${m.name} : ${m.subtitle}`),

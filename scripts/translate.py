@@ -38,7 +38,7 @@ DUMP_DIR = ROOT / "scripts" / "_dump"
 PROTECTED_LEAF = {
     "href", "src", "icon", "num", "key", "highlighted",
     "captions_src", "captions_lang", "captions_label",
-    "price_monthly", "price_annual", "price",
+    "price_monthly", "price_annual", "price", "price_onetime",
     "name", "mailto_subject", "cta_subject",
     "subject", "theme_color", "slug", "path",
 }

@@ -18,6 +18,8 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
   const nav = settings.nav ?? { links: [], cta: dict.nav_cta };
   const modules = await loadModuleCards(lang);
 
+  const plan = d.pricing?.plan;
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -31,16 +33,26 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
       {
         "@type": "OfferCatalog",
         name: dict.tarifs_offer_catalog,
-        itemListElement: (d.pricing?.tiers ?? []).map(
-          (tier: { name: string; price: string; detail: string }, i: number) => ({
-            "@type": "Offer",
-            name: tier.name,
-            price: tier.price.replace(/[^\d]/g, ""),
-            priceCurrency: "EUR",
-            description: dict.tarifs_offer_desc.replace("{tier}", tier.name),
-            url: `${SITE_URL}/tarifs`,
-          }),
-        ),
+        itemListElement: plan
+          ? [
+              {
+                "@type": "Offer",
+                name: plan.name,
+                price: plan.price_onetime.replace(/[^\d]/g, ""),
+                priceCurrency: "EUR",
+                description: dict.offer_pro_desc,
+                url: `${SITE_URL}/tarifs`,
+              },
+              {
+                "@type": "Offer",
+                name: plan.name,
+                price: plan.price_annual.replace(/[^\d]/g, ""),
+                priceCurrency: "EUR",
+                description: dict.offer_pro_annual_desc,
+                url: `${SITE_URL}/tarifs`,
+              },
+            ]
+          : [],
       },
     ],
   };
@@ -68,6 +80,9 @@ export async function TarifsPage({ lang }: { lang: Lang }): Promise<JSX.Element>
             </div>
             <PricingSection
               pricing={d.pricing}
+              onetimeLabel={dict.pricing_onetime}
+              annualLabel={dict.pricing_annual}
+              consumablesTitle={d.pricing?.consumables_title}
               lang={lang}
             />
           </div>

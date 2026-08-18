@@ -861,6 +861,70 @@ h3 {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
+.pricing-toggle-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.pricing-grid-single {
+  grid-template-columns: 1fr;
+  max-width: 640px;
+}
+
+.pricing-signatures {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-dark);
+  background: var(--brand-light);
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.pricing-consumables {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.pricing-consumables-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--fg);
+  margin-bottom: 16px;
+}
+
+.consumables-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.consumable-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 12px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.consumable-name {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.consumable-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+
 .badge-discount {
   font-size: 11px;
   font-weight: 600;
@@ -1392,6 +1456,15 @@ h3 {
 
   .container {
     padding: 0 20px;
+  }
+
+  .consumables-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 420px;
+  }
+
+  .pricing-grid-single {
+    max-width: none;
   }
 
   .navbar-inner {
