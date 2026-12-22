@@ -1,5 +1,6 @@
 import { Composition } from "remotion";
 import { BeForBuildTeaser } from "./Composition";
+import { FontFilm, FONT_FILM_DURATION } from "./FontFilm";
 import { LinkedInBanner, LinkedInBannerEn } from "./scenes/LinkedInBanner";
 import { FPS } from "./lib/constants";
 
@@ -13,6 +14,14 @@ export const RemotionRoot: React.FC = () => {
         id="BeForBuildTeaser"
         component={BeForBuildTeaser}
         durationInFrames={TOTAL_DURATION}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="FontFilm"
+        component={FontFilm}
+        durationInFrames={FONT_FILM_DURATION}
         fps={FPS}
         width={1920}
         height={1080}
