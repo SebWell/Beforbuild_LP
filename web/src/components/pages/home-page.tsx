@@ -59,7 +59,7 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
         "@type": "Organization",
         name: COMPANY.brand,
         url: SITE_URL,
-        logo: `${SITE_URL}/photos/logo/beforbuild.webp`,
+        logo: `${SITE_URL}/photos/logo/beforbuild.png`,
         founder: { "@id": "#sebastien-mignot" },
         contactPoint: { "@type": "ContactPoint", email: COMPANY.email, contactType: "sales" },
         areaServed: dict.org_area_served.map((name) => ({ "@type": "Country", name })),

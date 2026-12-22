@@ -54,7 +54,7 @@ export function NavBar({
       <nav className="navbar" ref={navRef} aria-label="Navigation principale">
         <div className="navbar-inner">
           <a href={prefix || "/"} className="navbar-logo">
-            <img src="/photos/logo/beforbuild.webp" alt={logoAlt} width="404" height="127" />
+            <img src="/photos/logo/beforbuild.svg" alt={logoAlt} width="513" height="128" />
           </a>
           <ul className="navbar-links">
             {navLinks.map(([href, label]) => (
