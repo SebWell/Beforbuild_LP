@@ -474,14 +474,21 @@ HOME = {
             "price_annual": "690 € HT",
             "detail_onetime": "paiement unique à vie, par projet",
             "detail_annual": "par an, par projet",
-            "includes": [
+            "includes_onetime": [
                 "Tous les modules inclus (Bilan, Planning, Documents+RAG, Contrats+signature, Commercial, Assistant IA, API)",
                 "Études de faisabilité illimitées (module Bilan)",
                 "Membres internes & externes illimités par projet",
                 "Utilisation illimitée dans le temps",
                 "Support prioritaire",
             ],
-            "highlights": [2, 3],
+            "includes_annual": [
+                "Tous les modules inclus (Bilan, Planning, Documents+RAG, Contrats+signature, Commercial, Assistant IA, API)",
+                "Études de faisabilité illimitées (module Bilan)",
+                "Membres internes & externes illimités par projet",
+                "Support prioritaire",
+            ],
+            "highlights_onetime": [2, 3],
+            "highlights_annual": [2],
             "signatures_onetime": "150 signatures électroniques incluses",
             "signatures_annual": "50 signatures électroniques incluses",
             "credits_gift_onetime": "100 € de crédits IA offerts",

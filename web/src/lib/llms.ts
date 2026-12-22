@@ -397,15 +397,16 @@ export async function buildLlmsIndex(lang: Lang): Promise<string> {
       name?: string; tagline?: string; price_onetime?: string; price_annual?: string;
       detail_onetime?: string; detail_annual?: string;
       signatures_onetime?: string; signatures_annual?: string;
-      credits_gift_onetime?: string; credits_gift_annual?: string; includes?: string[];
+      credits_gift_onetime?: string; credits_gift_annual?: string;
+      includes_onetime?: string[]; includes_annual?: string[];
     };
     consumables?: { name?: string; price?: string }[];
     disclaimer?: string;
   };
   const plan = pricing.plan ?? {};
   const planLines = [
-    `- **${plan.name ?? "Pro"}** · paiement unique à vie ${plan.price_onetime ?? ""} (${plan.detail_onetime ?? ""}). ${plan.tagline ?? ""}. ${(plan.includes ?? []).join(", ")}. ${plan.signatures_onetime ?? ""}. ${plan.credits_gift_onetime ?? ""}.`,
-    `- **${plan.name ?? "Pro"}** · annuel ${plan.price_annual ?? ""} (${plan.detail_annual ?? ""}). ${(plan.includes ?? []).join(", ")}. ${plan.signatures_annual ?? ""}. ${plan.credits_gift_annual ?? ""}.`,
+    `- **${plan.name ?? "Pro"}** · paiement unique à vie ${plan.price_onetime ?? ""} (${plan.detail_onetime ?? ""}). ${plan.tagline ?? ""}. ${(plan.includes_onetime ?? []).join(", ")}. ${plan.signatures_onetime ?? ""}. ${plan.credits_gift_onetime ?? ""}.`,
+    `- **${plan.name ?? "Pro"}** · annuel ${plan.price_annual ?? ""} (${plan.detail_annual ?? ""}). ${(plan.includes_annual ?? []).join(", ")}. ${plan.signatures_annual ?? ""}. ${plan.credits_gift_annual ?? ""}.`,
     ...(pricing.consumables ?? []).map(
       (c) => `- **${c.name ?? ""}** · ${c.price ?? ""} (optionnel)`,
     ),

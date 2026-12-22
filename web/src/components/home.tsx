@@ -43,8 +43,10 @@ export type HomeData = {
       price_annual: string;
       detail_onetime: string;
       detail_annual: string;
-      includes: string[];
-      highlights?: number[];
+      includes_onetime: string[];
+      includes_annual: string[];
+      highlights_onetime?: number[];
+      highlights_annual?: number[];
       signatures_onetime: string;
       signatures_annual: string;
       credits_gift_onetime: string;
@@ -101,10 +103,10 @@ export function Home({
             </div>
             <div className="hero-photo-wrap">
               <img
-                src="/photos/logo/beforbuild.webp"
+                src="/photos/logo/beforbuild.svg"
                 alt={d.hero.photo_alt}
-                width={280}
-                height={88}
+                width={513}
+                height={128}
               />
             </div>
           </FadeIn>

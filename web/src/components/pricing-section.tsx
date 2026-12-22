@@ -16,8 +16,10 @@ type Plan = {
   price_annual: string;
   detail_onetime: string;
   detail_annual: string;
-  includes: string[];
-  highlights?: number[];
+  includes_onetime: string[];
+  includes_annual: string[];
+  highlights_onetime?: number[];
+  highlights_annual?: number[];
   signatures_onetime: string;
   signatures_annual: string;
   credits_gift_onetime: string;
@@ -52,7 +54,9 @@ export function PricingSection({
   const [mode, setMode] = useState<"onetime" | "annual">("onetime");
   const plan = pricing.plan;
   const isOnetime = mode === "onetime";
-  const highlights = plan.highlights ?? [];
+  const highlights = isOnetime
+    ? plan.highlights_onetime ?? []
+    : plan.highlights_annual ?? [];
 
   return (
     <section id="pricing" className="section fade-in visible">
@@ -106,7 +110,7 @@ export function PricingSection({
               {isOnetime ? plan.credits_gift_onetime : plan.credits_gift_annual}
             </p>
             <div className="pack-includes">
-              {plan.includes.map((item, i) => (
+              {(isOnetime ? plan.includes_onetime : plan.includes_annual).map((item, i) => (
                 <div
                   key={i}
                   className={`pack-item${highlights.includes(i) ? " pack-item-highlight" : ""}`}
