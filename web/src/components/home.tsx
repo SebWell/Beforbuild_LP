@@ -127,7 +127,7 @@ export function Home({
         <div className="container" style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
           <TeaserVideo
             src={d.video.src}
-            poster="/photos/og-image-2026.png"
+            poster="/photos/og-image-2026.png?v=2"
             captionsSrc={d.video.captions_src}
             captionsLang={d.video.captions_lang}
             captionsLabel={d.video.captions_label}

@@ -38,7 +38,7 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
         inLanguage: OG_LOCALE[lang],
         description: softwareDesc,
         url: SITE_URL,
-        image: `${SITE_URL}/photos/og-image-2026.png`,
+        image: `${SITE_URL}/photos/og-image-2026.png?v=2`,
         author: { "@id": "#sebastien-mignot" },
         offers: {
           "@type": "AggregateOffer",
@@ -78,7 +78,7 @@ export async function HomePage({ lang }: { lang: Lang }): Promise<JSX.Element> {
         name: dict.video_name,
         description: dict.video_desc,
         contentUrl: `${SITE_URL}/teaser.mp4`,
-        thumbnailUrl: `${SITE_URL}/photos/og-image-2026.png`,
+        thumbnailUrl: `${SITE_URL}/photos/og-image-2026.png?v=2`,
         uploadDate: "2026-03-18",
       },
       {
